@@ -1,9 +1,60 @@
 [
   {
+    "slug": "supplier-evidence-pack-ro-cee",
+    "title": "Supplier Evidence Pack RO/CEE",
+    "score": 78,
+    "status": "Sell one dossier first",
+    "aliases": ["PPAP", "PPF", "8D", "supplier quality", "CoA", "industrial evidence pack"],
+    "buyer": "Furnizor industrial RO/CEE cu 20–250 angajați, clienți mari și documentație PPAP/8D recurentă.",
+    "problem": "Cerințele, reviziile, măsurătorile, CoA-urile și aprobările sunt împrăștiate în PDF, XLS, email și foldere.",
+    "wedge": "Dosar bilingv client-ready în 48h, cu index, lipsuri, contradicții, citate și aprobare umană; nu QMS și nu decizie de conformitate.",
+    "test": "Demo sintetic către 10 quality managers și cinci consultanți IATF; pilot la 490 EUR setup sau 250 EUR/dosar.",
+    "gate": "Trei conversații, un pachet anonimizat și avans 250 EUR până la 1 decembrie; altfel nu construi.",
+    "risk": "QMS/PPAP mature acoperă funcțiile, documentele conțin IP sensibil, iar fiecare OEM are cerințe specifice.",
+    "next": "Un dosar real anonimizat și un avans de 250 EUR",
+    "related": ["radar/oportunitati-2026-11-29.html"],
+    "tags": ["manufacturing", "supplier quality", "PPAP", "8D", "Romania", "CEE"],
+    "scoreDate": "2026-11-29"
+  },
+  {
+    "slug": "handoverchain",
+    "title": "HandoverChain",
+    "score": 74,
+    "status": "Validate white-label",
+    "aliases": ["apartament nou", "snagging", "defecte", "garantie", "handover"],
+    "buyer": "Inspector tehnic de apartamente noi care livrează rapoarte white-label.",
+    "problem": "Defectele, fotografiile, responsabilul, termenul și dovada remedierii sunt urmărite fragmentat.",
+    "wedge": "Checklist și raport probatoriu white-label pentru inspectori, fără expertiză tehnică sau juridică automată.",
+    "test": "Raport clicabil către 10 inspectori; pilot cu avans 250 lei.",
+    "gate": "Trei procese Word/Excel confirmate și un avans.",
+    "risk": "Inspectorii locali au deja raport și relație cu clientul și pot refuza software separat.",
+    "next": "Un inspector plătește pilotul white-label",
+    "related": ["radar/oportunitati-2026-11-29.html"],
+    "tags": ["proptech", "apartamente", "inspectie", "garantie", "Romania"],
+    "scoreDate": "2026-11-29"
+  },
+  {
+    "slug": "visitproof-horeca",
+    "title": "VisitProof HoReCa",
+    "score": 69,
+    "status": "Watch; attribution test",
+    "aliases": ["restaurant attribution", "pay per visit", "wallet pass", "QR restaurant"],
+    "buyer": "Restaurant independent sau grup mic care vrea trafic incremental în intervale slabe.",
+    "problem": "Restaurantul nu poate separa vizitele incrementale aduse de campanie de clienții care ar fi venit oricum.",
+    "wedge": "Pass/QR validat la masă și taxă numai pentru vizita atribuită; fără POS sau meniu nou.",
+    "test": "Trei restaurante, o ofertă de interval slab și 30 de pass-uri.",
+    "gate": "Două restaurante acceptă modelul și cinci vizite sunt atribuite fără dispută.",
+    "risk": "Concurenții au loyalty și distribuție, iar atribuirea poate fi contestată.",
+    "next": "Cinci vizite incrementale facturabile",
+    "related": ["radar/oportunitati-2026-11-29.html"],
+    "tags": ["HoReCa", "restaurants", "attribution", "Romania"],
+    "scoreDate": "2026-11-29"
+  },
+  {
     "slug": "utilaj-passport-ro-cee",
     "title": "Utilaj Passport RO/CEE",
-    "score": 71,
-    "status": "Sell one dossier first",
+    "score": 66,
+    "status": "Paused after unproven gate",
     "aliases": [
       "utilaje second hand",
       "dosar tranzactie utilaj",
@@ -17,8 +68,9 @@
     "test": "Contactează 20 de dealeri și cinci experți; oferă un dosar pilot la 750 EUR, cu avans 375 EUR.",
     "gate": "Trei dosare anonimizate și un avans până la 29 noiembrie; altfel închide înainte de build.",
     "risk": "CONSPIME și dealerii maturi acoperă deja inspecția și exportul; frecvența poate fi mică, iar decizia TVA/e-Transport aparține profesionistului.",
-    "next": "Un avans de 375 EUR și trei dosare reale anonimizate",
+    "next": "Reia numai cu un avans de 375 EUR și trei dosare reale anonimizate",
     "related": [
+      "radar/oportunitati-2026-11-29.html",
       "radar/oportunitati-2026-11-27.html"
     ],
     "tags": [
@@ -29,13 +81,13 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-11-27"
+    "scoreDate": "2026-11-29"
   },
   {
     "slug": "slotconfirm-ro-cee",
     "title": "SlotConfirm RO/CEE",
-    "score": 63,
-    "status": "Paused after unproven gate",
+    "score": 62,
+    "status": "Closed provisionally after unproven gate",
     "aliases": ["delivery appointment WhatsApp", "livrări voluminoase", "confirmare slot livrare", "bulky delivery", "reprogramare livrare"],
     "buyer": "Magazin regional de mobilă sau electrocasnice, atelier ori distribuitor cu 30–300 livrări programate lunar.",
     "problem": "Dispecerul confirmă manual intervalele, află prea târziu că destinatarul nu este disponibil și pierde timp cu apeluri și reprogramări.",
@@ -44,9 +96,9 @@
     "gate": "Două CSV-uri anonimizate și un avans în 48 de ore; altfel închide înainte de build.",
     "risk": "Funcțiile există în Urbantz, Bumbal, ReturnGrid, Track-POD și Onfleet; WhatsApp este commodity, iar onboarding-ul poate consuma abonamentul.",
     "next": "Un avans de 245 EUR și două exporturi CSV reale",
-    "related": ["radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html"],
+    "related": ["radar/oportunitati-2026-11-29.html", "radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html"],
     "tags": ["last mile", "logistics", "WhatsApp", "furniture", "Romania", "CEE"],
-    "scoreDate": "2026-11-27"
+    "scoreDate": "2026-11-29"
   },
   {
     "slug": "japan-paywall-sprint",
@@ -68,7 +120,7 @@
   {
     "slug": "pid-bridge-eu",
     "title": "PID Bridge EU",
-    "score": 64,
+    "score": 63,
     "status": "Watchlist; feed before build",
     "aliases": ["M-PID", "NS-PID", "S-PID", "C127", "C128", "C129", "identificatori produs vamă", "H7 PID"],
     "buyer": "3PL, broker vamal, integrator e-commerce sau merchant non-UE care livrează către consumatori din România și UE.",
@@ -78,9 +130,9 @@
     "gate": "Două feed-uri anonimizate, o definiție comună a erorii și un pilot plătit în 14 zile.",
     "risk": "Platformele de shipping au deja câmpurile PID, toleranța de tranziție se termină la începutul lui 2027, iar identificatorii nu pot fi inventați.",
     "next": "Un feed real și un pilot plătit de 490 EUR",
-    "related": ["radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html", "radar/oportunitati-2026-11-23.html", "radar/oportunitati-2026-11-21.html"],
+    "related": ["radar/oportunitati-2026-11-29.html", "radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html", "radar/oportunitati-2026-11-23.html", "radar/oportunitati-2026-11-21.html"],
     "tags": ["customs", "ecommerce", "product data", "logistics", "Romania", "EU"],
-    "scoreDate": "2026-11-27"
+    "scoreDate": "2026-11-29"
   },
   {
     "slug": "bilet-clar",
@@ -356,6 +408,7 @@
     "risk": "Cabinetul poate primi documentele doar după plată. Produsele consacrate verifică deja furnizorii; diferențierea trebuie să fie distribuția și fluxul local multi-client.",
     "next": "Un audit de proces la €490; CFO/AP trebuie să vadă schimbarea înainte de plată.",
     "related": [
+      "radar/oportunitati-2026-11-29.html",
       "radar/oportunitati-2026-11-27.html",
       "radar/oportunitati-2026-11-25.html",
       "radar/oportunitati-2026-11-23.html",
@@ -371,7 +424,7 @@
       "contabilitate",
       "securitate"
     ],
-    "scoreDate": "2026-11-27"
+    "scoreDate": "2026-11-29"
   },
   {
     "slug": "hospital-back-office-agents",
