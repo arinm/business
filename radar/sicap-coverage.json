@@ -1973,11 +1973,36 @@
     "note": "Două anunțuri WATCH: un contract Ghidfalău și două poziții de catalog SPFL, fără a dubla 97.520,67 lei. Metadatele nu sunt dosare analizate."
   },
   "publication": {
-    "state": "pending_post_publish_verification",
+    "state": "published_deploy_verified_live_unverified",
     "branch": "main",
     "report": "radar/sicap-2026-11-30.html",
     "expected_base": "75849b0e6a810d67d6c254083a0282999250f835",
-    "verification": "Verificarea commitului, deploy-ului și paginii live se execută după actualizarea main. Întreruperea mediului local nu închide restanțele cercetării."
+    "verification": "Commitul și toate cele patru fișiere au fost verificate exact; ambele fluxuri Pages au succes. Verificarea directă a paginii live rămâne restantă.",
+    "report_commit": "5a20a936f020ea35a1f54281c8a3da80dd7c7291",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-11-30 07:49:52 UTC",
+    "workflows": [
+      {
+        "id": 46376608017,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/46376608017"
+      },
+      {
+        "id": 46376607455,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/46376607455"
+      }
+    ],
+    "live_url": "https://arinm.github.io/business/radar/sicap-2026-11-30.html",
+    "live_verification": {
+      "status": "unavailable",
+      "reason": "Browserul și mediul de execuție s-au întrerupt; două încercări prin serviciul web au raportat URL inaccesibil. Nu reprezintă dovadă că pagina este indisponibilă public.",
+      "attempts": 2
+    }
   },
   "run_history": [
     {
