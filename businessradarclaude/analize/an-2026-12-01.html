@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 1 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 19 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Marți, 1 decembrie 2026</span><span>Ediția analizată: nr. 19</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 19, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-01.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Auditul „gata pentru agenți AI” are loc liber în România, dar cererea nu există încă. Pre-check-ul de rambursare TVA și recuperarea facturilor din e-Factura merg ca nișe locale. În afara României și a Europei de Est, toate trei sunt deja ocupate</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Loc liber (RO)</b><span>Audit „gata pentru agenți AI” pentru magazinele online, vândut și prin agenții</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Pre-check al decontului de TVA cu sumă de rambursat, pe criteriile din Ordinul ANAF 1.425/2026</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO, CEE)</b><span>Recuperare de facturi B2B, de la e-Factura până la ordonanța de plată, cu scoring din bilanț</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Agenți AI:</strong> n-am găsit nicio agenție din România care să vândă un test real de cumpărare cu un agent și verificarea regulilor anti-bot. În Marea Britanie, doar 12% din primele 100 de magazine erau pregătite. Riscul e momentul: Muse și cumpărăturile din ChatGPT nu sunt lansate în UE.</li>
+    <li><strong>Rambursare TVA:</strong> reconcilierea SAF-T–D300 e deja acoperită gratuit de ANAF și de AnalizaFiscala, Latitude și Big4. Rămâne liber stratul specific rambursării: maparea pe criteriile ordinului, riscul furnizorilor și dosarul pentru inspector. 21.408 deconturi negative erau nesoluționate la final de 2025.</li>
+    <li><strong>Recuperare facturi:</strong> reminderele vin gratis în SmartBill. Nimeni nu leagă la un loc e-Factura, somația, ordonanța de plată și scoringul. În vestul Europei sunt cel puțin 10 jucători, iar în Japonia recuperarea contra cost e rezervată avocaților și firmelor licențiate.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Audit „gata pentru agenți AI” pentru magazinele online din România</h2>
+  <p class="dek">Test de cumpărare cu un agent AI real, reguli anti-bot care lasă agenții legitimi să treacă, date structurate de produs, politici de livrare și retur pe care un agent le poate citi. Cine plătește: magazinele online medii, direct sau prin agențiile de e-commerce care revând auditul. Vine din semnalul <a href="../editii/ed-2026-12-01.html#ro-eu">„Cumpărătorii-agenți: magazinele online românești nu sunt pregătite pentru ce a arătat Cyber Week”</a> (04 · Oportunități RO/UE) și din mișcarea 5 a ediției.</p>
+
+  <div class="item"><h3>Ce spun datele despre cerere</h3>
+    <p>Forter raportează pentru Cyber Week 2026 de 113 ori mai multe comenzi plasate de agenți decât în 2025, cu un coș mediu de 224 $ față de 99 $. În săptămâna din 16 noiembrie, 80% din aceste comenzi au trecut prin checkout-ul obișnuit al magazinului (raportat). Sursa nu dă nicio defalcare pentru UE, iar baza din 2025 e mică. Pentru România, sondajul PayU/Reveal din iunie 2026 arată că 31% dintre cumpărători ar lăsa un AI să finalizeze singur o plată, dar doar 3% peste 1.500 lei.</p>
+    <p class="src"><a href="https://fourweekmba.com/ai-forter-ai-agent-orders-hit-113x-in-cyber-week-224-vs-99/">FourWeekMBA (date Forter)</a> · <a href="https://www.wall-street.ro/articol/ecommerce/au-romanii-incredere-in-ai-l-ar-lasa-sa-se-ocupe-de-cumparaturilor-lor.html">Wall-Street (PayU/Reveal)</a></p></div>
+
+  <div class="opp"><h3>România: loc liber</h3><dl>
+    <dt>Cine o face deja</dt><dd>Optimizarea pentru căutarea cu AI a apărut deja: GEOflux.ai măsoară cum apar brandurile în răspunsurile AI (15 clienți plătitori la ~6 săptămâni, raportat), Plum Media a lansat „Vizibilitate AI” în septembrie 2026, iar agențiile SEO adaugă serviciul. MerchantPro și Netopia au lansat în decembrie 2025 „AI Checkout”, plata într-un clic din chatbot. N-am găsit nicio agenție care să vândă explicit auditul de pregătire pentru agenți: cumpărare de test cu un agent real și verificarea regulilor anti-bot.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Comerț online de ~8,1 mld. € în 2025, cu peste 8,5 mld. € estimat pentru 2026 (raportat). Gomag are aproape 5.000 de comercianți activi, MerchantPro peste 2.000 de magazine, deci cel puțin ~7.000 de magazine doar pe cele două platforme (estimare). Peste 51% dintre români folosesc AI ca să compare produse (raportat). Cererea pentru audit e însă latentă: agenții de cumpărare nu sunt lansați la scară în România.</dd>
+    <dt>Prețuri</dt><dd>GEOflux.ai: 100 sau 200 €/lună. O agenție SEO din București: proiect minim de 1.000 $, 25–49 $/oră (raportat). N-am găsit tarife publice în lei pentru audituri SEO sau CRO. Ținta din ediție, 1.500–5.000 lei, e o estimare a redacției.</dd>
+    <dt>Bariere</dt><dd>Cumpărăturile în ChatGPT sunt disponibile doar în SUA, iar Meta Muse nu e lansat în UE. Clientul trebuie convins să plătească pentru un canal care încă nu-i aduce comenzi. Gomag sau MerchantPro pot oferi oricând o verificare gratuită.</dd>
+    <dt>Verdict</dt><dd>Loc liber pentru auditul de agenți, cu cerere imatură. Măsurarea vizibilității în AI începe să se aglomereze, dar testul real de cumpărare și regulile anti-bot nu le oferă nimeni local.</dd></dl>
+    <p class="src"><a href="https://financiarul.ro/actualitate/geoflux-ai-vrea-venituri-de-50-000-de-euro-lunar-cu-optimizarea-pentru-chatgpt/index.html.md">Financiarul (GEOflux)</a> · <a href="https://spotmedia.ro/stiri/media/plum-media-lanseaza-vizibilitate-ai-serviciul-care-analizeaza-cum-apar-companiile-in-raspunsurile-inteligentei-artificiale">Spotmedia (Plum Media)</a> · <a href="https://clutch.co/profile/ssb-servicii-seo-bucuresti">Clutch (SSB)</a> · <a href="https://www.wall-street.ro/articol/ecommerce/parteneriat-merchantpro-si-netopia-payments-incepe-era-platilor-agentice">Wall-Street (MerchantPro + Netopia)</a> · <a href="https://www.economica.net/piata-de-ecommerce-din-romania-ar-putea-depasi-85-miliarde-de-euro-in-2026-dupa-un-avans-de-5-mai-mic-decat-in-2025924159_924159.html">Economica (piața online)</a> · <a href="https://www.zf.ro/business-hi-tech/platforma-comert-electronic-gomag-incheiem-2025-afaceri-5-milioane-22982613">ZF (Gomag)</a> · <a href="https://startupcafe.ro/analiza-piata-online-din-romania-se-apropie-de-85-miliarde-euro-dar-presiunea-marketplace-urilor-si-ai-schimba-regulile-jocului-96489">StartupCafe</a> · <a href="https://chatgpt.com/ro-RO/merchants/">ChatGPT pentru comercianți</a></p></div>
+
+  <div class="opp"><h3>Europa: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Audituri de agenție: Varn (Marea Britanie), Swanky (pe Shopify), EPAM, Domaine, toate cu preț la cerere. Verificarea agenților legitimi o fac Cloudflare (cu Visa, Mastercard și AmEx), Akamai cu Visa și Forter. Shopify activează automat Agentic Storefronts pentru magazinele eligibile. Pe vizibilitatea în AI: Peec AI (Berlin) a luat 21 mil. $ Seria A în noiembrie 2025 și ar fi trecut de 10 mil. $ ARR în 2026 (raportat), iar Bloomreach a cumpărat AthenaHQ pe 16 noiembrie 2026.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Doar 12% din primele 100 de magazine online din Marea Britanie erau pregătite pentru checkout făcut de AI (raportat, Varn, iunie 2026). N-am găsit oferte dedicate în România, Bulgaria sau Ungaria.</dd>
+    <dt>Prețuri</dt><dd>Uneltele de vizibilitate în AI pornesc de la 20 $/lună (Rankscale) și ajung la 300–400 $/lună (Scrunch, Goodie); vezi graficul. Auditurile de agenție au preț la cerere.</dd>
+    <dt>Bariere</dt><dd>Plățile făcute de agenți rămân sub PSD2 și autentificarea strictă; disputele depind de dovada că utilizatorul a autorizat plata. Dreptul consumatorului, GDPR și AI Act sunt zone de risc. În Marea Britanie, cinci bănci mari blochează agenții AI în conturile clienților.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă. Marea Britanie și DACH au agenții și unelte finanțate; Europa de Est nu are, după ce am găsit, oferte dedicate.</dd></dl>
+    <div class="charts"><figure class="chart"><figcaption><strong>Cât costă o unealtă de vizibilitate în AI</strong><span>dolari pe lună, plan de bază, prețuri raportate</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Goodie: 399 $/lună, facturare anuală"><span class="bl">Goodie</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">399 $</span></div><div class="bar" role="listitem" data-tip="Scrunch Starter: 300 $/lună"><span class="bl">Scrunch</span><span class="bt"><i style="--v:75.2%"></i></span><span class="bv">300 $</span></div><div class="bar" role="listitem" data-tip="AthenaHQ Starter: 295 $/lună (cumpărat de Bloomreach)"><span class="bl">AthenaHQ</span><span class="bt"><i style="--v:73.9%"></i></span><span class="bv">295 $</span></div><div class="bar" role="listitem" data-tip="Trakkr Growth: 100 $/lună"><span class="bl">Trakkr</span><span class="bt"><i style="--v:25.1%"></i></span><span class="bv">100 $</span></div><div class="bar" role="listitem" data-tip="Semrush AI Toolkit: 99 $/lună per domeniu"><span class="bl">Semrush AI</span><span class="bt"><i style="--v:24.8%"></i></span><span class="bv">99 $</span></div><div class="bar" role="listitem" data-tip="Peec AI Starter: 95 $/lună"><span class="bl">Peec AI</span><span class="bt"><i style="--v:23.8%"></i></span><span class="bv">95 $</span></div><div class="bar" role="listitem" data-tip="HubSpot AEO: 50 $/lună"><span class="bl">HubSpot AEO</span><span class="bt"><i style="--v:12.5%"></i></span><span class="bv">50 $</span></div><div class="bar" role="listitem" data-tip="Otterly.ai Lite: 29 $/lună"><span class="bl">Otterly.ai</span><span class="bt"><i style="--v:7.3%"></i></span><span class="bv">29 $</span></div><div class="bar" role="listitem" data-tip="Rankscale: 20 $/lună"><span class="bl">Rankscale</span><span class="bt"><i style="--v:5.0%"></i></span><span class="bv">20 $</span></div></div><p class="src">Sursa: <a href="https://resources.rework.com/tools/aeo-ai-visibility/best-peec-ai-alternatives">Rework (comparație de prețuri)</a>. Prețuri raportate, dintr-o singură sursă terță. Uneltele măsoară vizibilitatea în răspunsurile AI, nu testează cumpărarea făcută de un agent.</p></figure></div>
+    <p class="src"><a href="https://varn.co.uk/?p=38168">Varn</a> · <a href="https://swankyagency.com/services/agentic-commerce-readiness/">Swanky</a> · <a href="https://www.epam.com/c/agentic-commerce-activation-assessment">EPAM</a> · <a href="https://domaineworldwide.com/eu/services/strategy/agentic-commerce-accelerator/">Domaine</a> · <a href="https://cmotech.uk/story/only-12-of-uk-ecommerce-brands-ready-for-ai-checkout">CMOtech (12%)</a> · <a href="https://blog.cloudflare.com/secure-agentic-commerce/">Cloudflare</a> · <a href="https://corporate.visa.com/en/sites/visa-perspectives/press-releases/akamai-visa-collaborate-to-build-trust-in-agentic-commerce.html">Visa (Akamai)</a> · <a href="https://www.shopify.com/ch/agentic-storefronts">Shopify</a> · <a href="https://techcrunch.com/2025/11/17/as-ai-search-upends-brand-discovery-peec-ai-hits-4m-arr-and-raises-21m">TechCrunch (Peec AI)</a> · <a href="https://thenextweb.com/news/peec-ai-200m-valuation-geo-ai-search">TNW (Peec AI)</a> · <a href="https://www.cmswire.com/digital-experience/bloomreach-buys-athenahq-to-tie-ai-visibility-to-revenue/">CMSWire</a> · <a href="https://www.osborneclarke.com/insights/agentic-payments-new-challenge-europes-payments-ecosystem">Osborne Clarke</a> · <a href="https://fourweekmba.com/ai-meta-readies-uk-muse-launch-as-5-uk-banks-block-ai-agents/">FourWeekMBA (bănci UK)</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>GMO NIKKO vinde „AIOブースト for EC”, care acoperă exact drumul agentului de la descoperire la cumpărare, plus feed-urile de produs (preț la cerere, contract minim de 6 luni). Hakuhodo a lansat „Agentic Commerce ONE” în iulie 2026. Pentru optimizarea în modelele de limbaj (LLMO) există unelte ca LLM Insight.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Meta Muse e disponibil în Japonia din 23 octombrie 2026, prima piață în afara Americii de Nord, cu integrări în lucru cu Mercari și Ticket Pia. Rakuten are un asistent agentic în aplicație din ianuarie 2026. Amazon a blocat Muse în septembrie, pentru că agentul nu se identifica drept bot: problema regulilor anti-bot e reală.</dd>
+    <dt>Prețuri</dt><dd>LLM Insight: de la 24.800 ¥/lună. Consultanță LLMO: 200.000–500.000 ¥/lună (raportat).</dd>
+    <dt>Bariere</dt><dd>Limba, marketplace-urile (Rakuten, Amazon, Yahoo) care lasă comercianților puțin control, jucătorii mari locali deja intrați și vânzarea bazată pe parteneri.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pentru un jucător din România sau UE. Singura șansă ar fi o unealtă de test white-label pentru agențiile japoneze.</dd></dl>
+    <p class="src"><a href="https://www.koukoku.jp/?p=2020">koukoku.jp (GMO NIKKO)</a> · <a href="https://jinrai.co.jp/?p=5737">Jinrai (LLM Insight)</a> · <a href="https://ecnomikata.com/ecnews/52007/">ECのミカタ (Muse în Japonia)</a> · <a href="https://netshop.impress.co.jp/e/2026/06/10/16036">NetShop Impress (Rakuten)</a> · <a href="https://www.businessinsider.jp/article/2609-amazon-blocks-meta-muse-ai-agent-shopping-site/">Business Insider Japan</a> · <a href="https://media.souzoh-official.com/md/llmo-aio-hiyo.md">Souzoh (prețuri LLMO)</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> în zilele 1–2 rulezi un mini-audit pe 30 de magazine Gomag, MerchantPro sau WooCommerce: încerci cu un agent de tip browser să ajungi până la plată, verifici dacă robots.txt sau firewall-ul blochează agentul și dacă produsele au date structurate și politici de livrare și retur clare. Comenzile reale se fac doar plătite sau cu acordul magazinului. În zilele 3–5 trimiți fiecărui magazin raportul de o pagină, cu oferta de audit complet la 1.500 lei (preț de testat), și scrii la 10 agenții de e-commerce cu oferta white-label. Zilele 6–7: apeluri de urmărire.</p>
+    <p><strong>Ce măsori:</strong> câte magazine se blochează și unde, câte răspund, câte apeluri obții, câte plătesc avans și câte agenții acceptă un pilot. Prag orientativ (estimare): cel puțin 2 audituri plătite sau o agenție cu pilot.</p>
+    <p><strong>Ce ar invalida ideea:</strong> 0 plăți și răspunsuri de tipul „revenim când apare ChatGPT sau Muse în România”; majoritatea magazinelor trec testul fără modificări; Gomag sau MerchantPro anunță o verificare automată gratuită.</p></div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Pre-check al decontului de TVA cu sumă de rambursat, pe criteriile din Ordinul ANAF 1.425/2026</h2>
+  <p class="dek">Testarea criteriilor de risc pe datele din SAF-T, e-Factura și RO e-TVA înainte de depunere, plus un dosar justificativ gata pentru inspector. Cine plătește: cabinetele de contabilitate (abonament per client monitorizat) și firmele cu rambursări recurente: exportatori, firme cu investiții mari, construcții. Vine din semnalul <a href="../editii/ed-2026-12-01.html#ro-eu">„Rambursările de TVA: o singură situație de risc trimite decontul la control, iar consultanții estimează de 3 ori mai multe controale”</a> (04 · Oportunități RO/UE) și din mișcarea 1 a ediției.</p>
+
+  <div class="item"><h3>O corectură la premisă</h3>
+    <p>Ordinul 1.425/2026 (MO 868 din 16 octombrie 2026) are 14 criterii; al 14-lea, despre furnizori, are 10 subcondiții, de unde rezultă cele 23–24 de condiții citate în presă. Criteriile 1–4 se bazează pe baza de date de risc a ANAF, care nu e publică, deci nu pot fi testate de un terț. Din SAF-T, e-Factura și e-TVA se pot testa realist doar criteriile 5–8 și 11–13, iar parțial 9, 10 și 14 (estimare). Estimarea Camerei Consultanților Fiscali despre triplarea controalelor n-a fost găsită în căutări; am găsit doar că CCF numără 24 de indicatori noi.</p>
+    <p class="src"><a href="https://static.anaf.ro/static/10/Anaf/legislatie/OPANAF_1425_2026.pdf">ANAF (textul ordinului)</a> · <a href="https://startupcafe.ro/?p=110604">StartupCafe</a> · <a href="https://financiarul.ro/economie/o-baza-de-date-nepublica-poate-trimite-firmele-la-control-inainte/">Financiarul (baza de date nepublică)</a> · <a href="https://www.wall-street.ro/articol/taxe/firmele-risca-sa-ramana-fara-lichiditati-din-cauza-noilor-reguli-anaf">Wall-Street (CCF)</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>ANAF oferă gratuit două aplicații care compară D406 (SAF-T) cu D300. AnalizaFiscala.ro (Medialogic) face „sute de verificări automate” între D300, D394, D390, SAF-T și e-Factura, cu raport PDF și API (raportat, articol sponsorizat). Latitude App reconciliază SAF-T cu D300 rând cu rând. PwC are „SAF-T cross-check”, iar msg-plaut o aplicație care rulează testele de consistență ale ANAF. Deloitte recomandă public exact acest pre-check, fără un produs numit. În SmartBill, Saga, WinMentor, Nexus, Keez și FGO n-am găsit un modul dedicat criteriilor din ordinul 1.425.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Rambursări plătite în 2025: 19,61 mld. lei, +14,42% față de 2024. La 31 decembrie 2025 erau în curs de soluționare 21.408 deconturi cu sumă negativă, de 8,69 mld. lei (17.855 cu un an înainte), din care 4.424 întârziate, de 2,49 mld. lei (raportat, ANAF). Inspecțiile și verificările documentare au crescut cu 134% în 2025 față de 2020. Aproximativ 870.000 de contribuabili depun SAF-T. Câte deconturi de rambursare se depun pe an: n-am găsit.</dd>
+    <dt>Prețuri</dt><dd>Niciun concurent nu are preț public (AnalizaFiscala are trial gratuit de 15 zile). Ținta din ediție, 1.500–5.000 lei per dosar sau 100–300 lei pe lună per client, e o estimare a redacției.</dd>
+    <dt>Bariere</dt><dd>Criteriile 1–4 nu pot fi testate. ANAF dă gratuit uneltele de bază. Accesul la SPV și e-TVA trece prin contabil, iar un „verde” fals îl expune profesional. Regulile s-au schimbat de mai multe ori în 2026 (Ordinul 1.123, apoi 1.425), deci produsul trebuie întreținut continuu.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă. Reconcilierea generală e deja aglomerată, dar stratul specific rambursării nu îl vinde nimeni ca produs: maparea pe criteriile ordinului, riscul furnizorilor (criteriul 14) și dosarul pentru inspector.</dd></dl>
+    <p class="src"><a href="https://www.fiscalitatea.ro/anaf-lanseaza-doua-aplicatii-gratuite-pentru-verificarea-datelor-raportate-prin-declaratia-d406-saf-t-24986/">Fiscalitatea (aplicațiile ANAF)</a> · <a href="https://www.wall-street.ro/articol/it-and-c/saf-t-intra-intr-o-noua-etapa">Wall-Street (SAF-T, Latitude)</a> · <a href="https://startupcafe.ro/aplicatia-romaneasca-care-iti-verifica-declaratiile-saf-t-inainte-s-o-faca-anaf-103669">StartupCafe (AnalizaFiscala)</a> · <a href="https://www.pwc.ro/en/Store/SAF-T-cross-check.html">PwC</a> · <a href="https://msg-plaut.com/images/RO/SAFT_analytics_and_ANAF_check_Validation_applications.pdf">msg-plaut</a> · <a href="https://www.deloitte.com/ro/ro/our-thinking/articles/rambursarea-tva-si-riscul-fiscal-coerenta-datelor-o-prioritate-pentru-companii.html">Deloitte</a> · <a href="https://startupcafe.ro/wp-content/uploads/2026/07/RAPORT_PERFORMANTA_2025_V6.pdf">Raport de performanță ANAF 2025</a> · <a href="https://static.anaf.ro/static/10/Anaf/Informatii_R/Buletin%20statistic%20fiscal%20nr%204%202025.pdf">Buletin statistic ANAF 4/2025</a> · <a href="https://www.forbes.ro/?p=528879">Forbes (controale)</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat, cu nișă la IMM-urile din CEE</h3><dl>
+    <dt>Cine o face deja</dt><dd>PwC Germania vinde „VAT Data Check” (peste 40 de verificări pe SAP), Deloitte Cehia și Slovacia „VAT Analytics”, Sovos analiza SAF-T, Marosa VATify. În Polonia, KPMG are K-scanner și JPK TOOL, iar statul dă unelte JPK gratuite. Finanțări recente: Fonoa 110 mil. $ (mai 2026, a preluat PwC Indirect Tax Edge), Taxwire 25 mil. $, Yonda Tax 11 mil. £, A-Cube 4 mil. € (raportat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Mare la firmele mari, deservite de Big4 și ERP. Bulgaria a introdus SAF-T cu depuneri din 2026. ViDA aduce raportarea digitală pentru tranzacțiile B2B intra-UE din 1 iulie 2030. Pentru IMM-urile din Polonia și Bulgaria n-am găsit un pre-check de rambursare la preț accesibil.</dd>
+    <dt>Prețuri</dt><dd>PwC VAT Data Check: de la 20.000 €, plată unică. Taxually: ~1.500 $/an per jurisdicție, pentru depunere (cifră de la o terță parte). Restul: la cerere.</dd>
+    <dt>Bariere</dt><dd>Fiecare țară are criterii de risc proprii, deci produsul se reface de la zero pe fiecare piață.</dd>
+    <dt>Verdict</dt><dd>Aglomerat la nivel enterprise și multi-țară. Loc de nișă la IMM-urile din Bulgaria și Polonia, dar fără reutilizarea logicii românești.</dd></dl>
+    <p class="src"><a href="https://store.pwc.de/en/products/vat-data-check">PwC Germania</a> · <a href="https://www.deloitte.com/cz-sk/en/products/vat-analytics.html">Deloitte CZ/SK</a> · <a href="https://sovos.com/vat/products/saf-t/analysis/">Sovos</a> · <a href="https://marosavat.com/product/vatify">Marosa</a> · <a href="https://www.getsphere.com/blog/taxually-pricing">Sphere (Taxually)</a> · <a href="https://kpmg.com/pl/pl/home/services/tax/podatek-vat/podatek-vat-weryfikacja-kontrahentow-k-scanner.html">KPMG Polonia</a> · <a href="https://www.podatki.gov.pl/podatki-firmowe/jednolity-plik-kontrolny/jpk_vat-z-deklaracja/bezplatne-narzedzia">podatki.gov.pl</a> · <a href="https://thenextweb.com/news/fonoa-110m-series-c-pwc-tax-edge">TNW (Fonoa)</a> · <a href="https://fintech.global/2026/07/02/taxwire-lands-25m-to-automate-global-sales-tax/">FinTech Global (Taxwire)</a> · <a href="https://tech.eu/2025/12/11/yonda-tax-raises-ps11m-to-simplify-global-tax-compliance-for-scaling-companies/">Tech.eu (Yonda)</a> · <a href="https://ibsintelligence.com/ibsi-news/a-cube-raises-e4m-to-scale-ai-driven-tax-compliance-platform/">IBS (A-Cube)</a> · <a href="https://taxation-customs.ec.europa.eu/news/adoption-vat-digital-age-package-2025-03-11_en">Comisia Europeană (ViDA)</a> · <a href="https://www.ey.com/en_gl/technical/tax-alerts/bulgaria-officially-introduces-saf-t-with-submissions-beginning-in-2026">EY (Bulgaria)</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Money Forward Cloud verifică automat numărul de înregistrare din facturi prin API-ul NTA și calculează creditul de taxă după regulile sistemului de facturi calificate. freee și Yayoi (cu un program dedicat consultanților fiscali) acoperă restul. Rambursarea taxei de consum (消費税還付) o fac consultanții fiscali licențiați.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>7,6 trilioane ¥ solicitate la rambursare în anul fiscal 2024, față de 4,9 trilioane ¥ în 2020. 5.810 controale la fața locului la solicitanții de rambursare între iulie 2024 și iunie 2025, cu ~31,3 mld. ¥ impozit suplimentar (raportat, NTA).</dd>
+    <dt>Prețuri</dt><dd>freee pentru firme: 5.480–39.780 ¥/lună. Consultanții iau 10–15% din suma rambursată, iar în varianta cu plată la succes 20–30% sau 30.000–100.000 ¥.</dd>
+    <dt>Bariere</dt><dd>Legea consultanților fiscali (art. 52) interzice celor fără licență consultanța fiscală și întocmirea documentelor, chiar gratuit. Japonia nu are SAF-T sau decont precompletat, deci logica produsului nu se transferă.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Nevoia e mare, dar e captată de consultanții licențiați și de cele trei mari softuri; un jucător din România nu are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://www.nta.go.jp/about/introduction/torikumi/report/2026/04_3.htm">NTA (rambursări și controale)</a> · <a href="https://cloud.watch.impress.co.jp/docs/news/1535178.html">Impress (Money Forward)</a> · <a href="https://www.freee.co.jp/accounting/small-medium/pricing/">freee</a> · <a href="https://www.yayoi-kk.co.jp/zeirishi/index.html">Yayoi</a> · <a href="https://www.all-senmonka.jp/guide/97047/">all-senmonka</a> · <a href="https://www.zeiri4.com/c_1076/c_1077/h_409/">zeiri4</a> · <a href="https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa/06.htm">NTA (legea consultanților fiscali)</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Pre-check rambursare TVA pe criteriile din Ordinul 1.425/2026 + dosar pentru inspector”, cu două prețuri de testat (ipoteze, nu cifre din surse): 150–300 lei pe lună per client pentru cabinete și 990 lei per decont pentru firme, plus comandă de pilot plătit. Trimiți mesaje la 100 de cabinete și consultanți fiscali și la 30 de exportatori sau firme cu investiții recente. Faci manual, în Excel, cel puțin 3 piloți pe D406, D300 și e-Factura, mapați pe criteriile testabile, cu dosarul livrat ca PDF înainte de termenul din 21 decembrie.</p>
+    <p><strong>Ce măsori:</strong> rata de răspuns, apelurile, piloții plătiți (ținta: 3), câte deconturi negative are fiecare cabinet pe lună și ce criterii au declanșat efectiv controale la clienții lor.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 2% răspunsuri sau zero piloți plătiți; cabinetele spun că le ajung aplicațiile ANAF sau AnalizaFiscala; controalele sunt declanșate mai ales de criteriile 1–4, netestabile; ANAF schimbă iar criteriile sau publică el însuși un pre-check.</p></div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Recuperarea facturilor restante pentru IMM-urile B2B, de la e-Factura până la ordonanța de plată</h2>
+  <p class="dek">Remindere automate legate de facturile din e-Factura, somații standardizate, ordonanța de plată pregătită cu un avocat partener și scoring al clientului din bilanțul public înainte de a-i da termen. Cine plătește: IMM-urile B2B, prin abonament sau comision din sumele recuperate. Vine din semnalul <a href="../editii/ed-2026-12-01.html#ro-eu">„Facturile se încasează în 98 de zile la IMM-uri, iar peste 40% se plătesc cu întârziere”</a> (04 · Oportunități RO/UE) și din mișcarea 3 a ediției. Se leagă de <a href="an-2026-11-28.html#idee-2">monitorul de parteneri inactivi</a> din analiza trecută, dar aici problema e încasarea, nu statusul fiscal.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>SmartBill trimite până la 3 remindere automate legate de scadență, are rapoarte de neîncasate și o integrare cu Termene.ro pentru verificarea firmelor. Factureaza.ro are notificări de scadență și întârziere. Pentru Oblio și FGO: date insuficiente. Instant Factoring a finanțat peste 3.000 de firme, cu un volum cumulat de peste 350 mil. € (raportat). Colectorii mari (EOS, Kruk, Intrum, Coface) și avocații nu publică prețuri pentru IMM-uri. N-am găsit niciun produs care să lege e-Factura, somația, ordonanța și scoringul.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Termen mediu de încasare de 86 de zile, 98 la IMM-uri, și 22,5% din firmele active cu capitaluri proprii negative (Sierra Quadrant, noiembrie 2026). EOS: 29% din facturi se plătesc cu întârziere sau deloc, față de 24% în medie în cele 11 țări studiate, iar 53% din vânzările B2B se fac pe credit. Atradius: ~83% din firme au facturi restante. ICAP CRIF: 144 de zile în medie pentru plata unei facturi în 2025 (toate raportate).</dd>
+    <dt>Prețuri</dt><dd>SmartBill Facturare: 5,84–9,82 €/lună fără TVA, cu reminderele incluse. Reper regional: inFakt cu firma de avocatură Kaczmarski (Polonia) iau 7–15% din suma recuperată, minimum 50 PLN, ceea ce confirmă intervalul de 5–15% din ediție. Un abonament de 99–499 lei trebuie justificat prin somație, ordonanță și scoring (estimare).</dd>
+    <dt>Bariere</dt><dd>Ordonanța de plată cere somație prealabilă cu 15 zile termen, taxă de timbru de 200 lei, iar instanța are 45 de zile, deci cel puțin ~60 de zile până la ordonanță (estimare). O firmă nu poate reprezenta altă firmă în instanță, deci partea juridică o face avocatul. Plus GDPR, accesul la SPV și teama clientului de a-și strica relația cu cumpărătorul.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă. Reminderele simple sunt o funcție gratuită; liber e fluxul complet până la ordonanță, plus scoringul înainte de a da termen.</dd></dl>
+    <p class="src"><a href="https://contabilul.manager.ro/a/22323/cresterea-ratei-de-incasare-a-facturilor-cu-smart-bill.html">Contabilul (SmartBill)</a> · <a href="https://www.economica.net/smartbill-lanseaza-o-noua-functionalitate-impreuna-cu-termene-ro_186696.html/amp">Economica (SmartBill + Termene)</a> · <a href="https://www.wall-street.ro/articol/it-and-c/cum-sa-ti-automatizezi-facturarea-de-la-emitere-pana-la-incasare.html">Wall-Street (Factureaza)</a> · <a href="https://agerpres.ro/english/2025/11/05/romanian-fintech-draws-financing-structure-of-30-million-euros--1500245">Agerpres (Instant Factoring)</a> · <a href="https://www.forbes.ro/?p=532256">Forbes (Sierra Quadrant)</a> · <a href="https://www.forbes.ro/29-dintre-facturile-companiilor-din-romania-sunt-platite-cu-intarziere-sau-raman-neincasate-529916">Forbes (EOS)</a> · <a href="https://atradius.de/newsroom/reports/b2b-payment-practices-trends-in-romania-2026">Atradius</a> · <a href="https://cursdeguvernare.ro/icap-crif-companiile-din-romania-au-avut-nevoie-in-medie-de-144-de-zile-pentru-plata-unei-facturi-in-2025-diferente-semnificative-intre-domenii-de-activitate.html">Curs de guvernare (ICAP CRIF)</a> · <a href="https://www.infocontact.ro/tarife-smartbill-2026/">Infocontact (tarife SmartBill)</a> · <a href="https://www.infakt.pl/jak-dziala-aplikacja/windykacja-online/">inFakt</a> · <a href="https://e-juridic.manager.ro/articole/procedura-ordonantei-de-plata-conditii-termene-si-efecte-30208.html">e-juridic (ordonanța de plată)</a> · <a href="https://www.fiscalitatea.ro/recuperatorii-de-creante-nu-mai-au-dreptul-sa-reprezinte-in-instanta-institutiile-si-firmele-pentru-care-lucreaza-14213/">Fiscalitatea (reprezentarea)</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat în vest, loc pentru nișă în CEE</h3><dl>
+    <dt>Cine o face deja</dt><dd>Chaser și Kolleno (Marea Britanie), Upflow, Cleavr, LeanPay, Clearnox și Eloficash (Franța), Payt (Olanda), Bilendo (Germania), Recovr. Finanțări în 2026: Cleavr 8 mil. € seed (octombrie), Paraglide 5 mil. $ (ianuarie), sunbay.io din Varșovia 550.000 € (iunie) (raportat). În CEE: inFakt/Kaczmarski în Polonia; niciun jucător dedicat în România.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>62% din firmele europene își plătesc furnizorii cu întârziere pentru că au fost și ele plătite târziu; 83% din furnizorii B2B din CEE raportează întârzieri (raportat). Comisia a scos regulamentul privind plățile întârziate din programul de lucru pe 2027, deci plafonul strict de 30 de zile nu mai vine curând.</dd>
+    <dt>Prețuri</dt><dd>De la ~40 €/lună (Payt) la ~800 €/lună (Bilendo), cu majoritatea planurilor de bază între 130 și 250 €; vezi graficul.</dd>
+    <dt>Bariere</dt><dd>Integrarea cu e-facturarea și programele de contabilitate naționale, regulile de recuperare diferite pe fiecare țară și jucătorii finanțați din vest.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Franța, Marea Britanie și Benelux; loc pentru nișă în România și restul CEE, unde nimeni nu e integrat cu e-facturarea locală.</dd></dl>
+    <div class="charts"><figure class="chart"><figcaption><strong>Cât costă o unealtă de recuperare a facturilor în UE</strong><span>euro pe lună, plan de bază, fără TVA</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Bilendo AR Core (Germania): 799 €/lună, facturare anuală"><span class="bl">Bilendo</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">799 €</span></div><div class="bar" role="listitem" data-tip="Eloficash Standard (Franța): 250 €/lună"><span class="bl">Eloficash</span><span class="bt"><i style="--v:31.3%"></i></span><span class="bv">250 €</span></div><div class="bar" role="listitem" data-tip="LeanPay PME (Franța): 245 €/lună, plată lunară"><span class="bl">LeanPay</span><span class="bt"><i style="--v:30.7%"></i></span><span class="bv">245 €</span></div><div class="bar" role="listitem" data-tip="Chaser Compact (Marea Britanie): 239 €/lună"><span class="bl">Chaser</span><span class="bt"><i style="--v:29.9%"></i></span><span class="bv">239 €</span></div><div class="bar" role="listitem" data-tip="Clearnox Standard (Franța): 134 €/lună"><span class="bl">Clearnox</span><span class="bt"><i style="--v:16.8%"></i></span><span class="bv">134 €</span></div><div class="bar" role="listitem" data-tip="Payt Occasional (Olanda): 39,95 €/lună, până la 30 de facturi"><span class="bl">Payt</span><span class="bt"><i style="--v:5.0%"></i></span><span class="bv">40 €</span></div></div><p class="src">Surse: <a href="https://paytsoftware.com/pricing">Payt</a>, <a href="https://www.lafabriquedunet.fr/logiciels/gestion/logiciel-recouvrement">La Fabrique du Net (Clearnox, Chaser, LeanPay, Eloficash)</a>, <a href="https://bilendo.de/en/pricing-and-packages">Bilendo</a>. Prețuri raportate. Pentru comparație: SmartBill Facturare, cu remindere incluse, costă 5,84–9,82 €/lună.</p></figure></div>
+    <p class="src"><a href="https://tech.eu/2026/10/06/cleavr-bags-eur8m-to-scale-ai-powered-invoice-collection-across-europe/">Tech.eu (Cleavr)</a> · <a href="https://tech.eu/2026/01/27/paraglide-raises-5m-seed-to-reinvent-accounts-receivable-with-agentic-ai/">Tech.eu (Paraglide)</a> · <a href="https://tech.eu/2026/06/11/sunbayio-raises-eur550k-to-automate-invoice-collection-for-finance-teams/">Tech.eu (sunbay.io)</a> · <a href="https://www.forbes.ro/29-dintre-facturile-companiilor-din-romania-sunt-platite-cu-intarziere-sau-raman-neincasate-529916">Forbes (EPR 2026)</a> · <a href="https://www.yrittajat.fi/en/news/intervention-in-late-payment-dropped-from-european-commission-work-programme/">Yrittäjät (regulamentul retras)</a> · <a href="https://kolleno.com/pricing">Kolleno</a> · <a href="https://www.upflow.io/pricing">Upflow</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>請求管理ロボ (ROBOT PAYMENT) trimite automat e-mailuri înainte și după scadență și poate expedia somații prin poștă. Money Forward are un modul de creanțe, iar Misoca e gratuit până la 10 facturi pe lună, cu garanție de încasare opțională. NP掛け払い garantează 100% încasarea și recuperează singur, inclusiv prin avocați, cu un volum cumulat de peste 1.000 mld. ¥ (raportat). Riskmonster vinde verificări de credit la 1.200 ¥ pe interogare.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>10.300 de falimente în 2025, +2,9% (date TSR). Într-un sondaj pe 275 de contabili din IMM-uri, contactarea clientului pentru plată e sarcina cea mai stresantă (sondaj făcut de o firmă de factoring).</dd>
+    <dt>Prețuri</dt><dd>Majoritatea la cerere; Misoca gratuit la volum mic; Riskmonster 1.200 ¥ pe verificare.</dd>
+    <dt>Bariere</dt><dd>Recuperarea creanțelor altora contra cost e rezervată avocaților și firmelor licențiate de Ministerul Justiției (amendă de până la 3 mil. ¥). Escaladarea e treptată și politicoasă. Noua lege care înlocuiește 下請法 din 1 ianuarie 2026 cere plata în maximum 60 de zile.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Modelul dominant e furnizorul care preia riscul de neplată, cu lideri locali și licențe obligatorii.</dd></dl>
+    <p class="src"><a href="https://boxil.jp/service/3328/">Boxil (請求管理ロボ)</a> · <a href="https://saas.imitsu.jp/cate-debts-credits-management/service/5893/price">imitsu (Money Forward)</a> · <a href="https://www.yayoi-kk.co.jp/seikyusho/oyakudachi/invoice-remind/">Yayoi (Misoca, etapele de somare)</a> · <a href="https://corp.netprotections.com/en/news/press/np_kakebarai/20250806/">Net Protections</a> · <a href="https://newscast.jp/smart/news/6828096">Newscast (Riskmonster)</a> · <a href="https://www.nippon.com/ja/japan-data/h02666/">nippon.com (falimente)</a> · <a href="https://www.atpress.ne.jp/news/600296">atpress (sondaj)</a> · <a href="https://www.gov-online.go.jp/article/202511/entry-9983.html">Guvernul Japoniei (noua lege)</a> · <a href="https://biz.moneyforward.com/contract/basic/222/">Money Forward (licențe)</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Recuperăm facturile restante din e-Factura: reminder, somație, ordonanță cu avocat; plătești doar la succes 10%”, cu o variantă de abonament la 199 lei/lună (ambele prețuri sunt ipoteze de testat). Contactezi 100 de IMM-uri B2B din distribuție, construcții și transport, plus 10 contabili cu multe firme. Pe 5–10 facturi restante reale faci totul manual: somație pe un șablon verificat de avocat și verificarea bilanțului debitorului. Fereastra e bună: firmele vor creanțele încasate înainte de bilanțul din 31 decembrie.</p>
+    <p><strong>Ce măsori:</strong> câte firme îți trimit facturi reale (ținta: cel puțin 5 firme și 20.000 lei în total), câte acceptă comisionul sau abonamentul și câte plăți vin în 7 zile de la somație.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 firme dispuse să predea facturi; toate preferă reminderele gratuite din SmartBill sau factoringul; refuzul somației de teama pierderii clientului; avocatul partener nu poate face ordonanța la un cost compatibil cu un comision de 5–15% pe sume mici.</p></div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 1 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din <a href="../editii/ed-2026-12-01.html">ediția nr. 19</a> după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și nu repetă ideile din analizele din <a href="an-2026-11-28.html">28</a> și <a href="an-2026-11-25.html">25 noiembrie</a>. Fiecare cifră are link la sursă. <strong>Verdicte:</strong> „loc liber” = n-am găsit pe nimeni care să facă exact asta pe piața respectivă; „loc pentru nișă sau diferențiere” = există jucători, dar un segment, o limbă sau un model de preț rămân neacoperite; „aglomerat” = mai mulți jucători serviți bine, la prețuri mici; „date insuficiente” = nu există destule surse pentru un verdict. <strong>„Raportat”</strong> = cifră declarată de companie sau de sursă, neauditată. <strong>„Estimare”</strong> = calculul nostru, pornind de la cifrele citate. Prețurile propuse în testele de 7 zile sunt ipoteze, nu cifre din surse.</p>
+  <p>Limitări: estimarea Camerei Consultanților Fiscali despre triplarea controalelor (citată în ediție după Fiscalitatea.ro) nu a fost găsită în căutări. Cifrele Forter vin printr-un agregator (FourWeekMBA); raportul Forter accesibil conținea doar date din 2025. Prețurile uneltelor de vizibilitate în AI vin dintr-o singură sursă terță, iar prețul Taxually de la o terță parte. Nu au putut fi deschise: articolele VATupdate despre Ordinul 1.425 și despre Bulgaria, un PDF NTA cu statistici despre taxa de consum, pagina OpenAI despre cumpărăturile în ChatGPT, articolul Web Tan despre Hakuhodo, pagina aisearchdock.pro (aprobare expirată), paginile TaxDome, Termene.ro, trusted.de și Debtist (eroare de client sau redirect), taxandbytes.de (blocată prin robots.txt) și lista de prețuri ROBOT PAYMENT (aprobare expirată); unde a fost posibil, am folosit surse alternative. Articolul National.ro despre Sierra Quadrant a fost înlocuit cu Forbes.ro. Profit.ro blochează accesul automat. Pentru Oblio și FGO nu am găsit surse despre remindere automate.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 2 cere validare de la un consultant fiscal, ideea 3 de la un avocat (recuperare de creanțe, GDPR), iar la ideea 1 testele de cumpărare se fac doar cu comenzi reale plătite sau cu acordul magazinului.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+</div></div>
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
