@@ -1,10 +1,50 @@
 [
   {
+    "slug": "accounting-practice-risk-queue",
+    "title": "Accounting Practice Risk Queue + e-TVA Explainability",
+    "score": 74,
+    "status": "Validate with accounting practice",
+    "aliases": [
+      "e-TVA explainability",
+      "P300ETVA D300",
+      "TVA risk queue",
+      "rambursare TVA",
+      "accounting risk queue"
+    ],
+    "buyer": "Cabinet contabil cu 30–300 clienți TVA și volum repetitiv de diferențe P300ETVA–D300 / deconturi de rambursare.",
+    "problem": "Cabinetul trebuie să trieze manual diferențe, excepții și controale versionate pe perioadă, fără să confunde reconcilierea cu un scor oficial ANAF.",
+    "wedge": "Coadă multi-client cu reguli versionate, sursă/citat, excepții, reviewer și audit trail; fără predictor oficial de risc ANAF.",
+    "test": "5 cabinete, 2 seturi anonimizate de câte 20 dosare și un audit pilot la 750–1.500 lei.",
+    "gate": "Un pilot plătit și minimum 30% reducere a timpului de triere; altfel scor sub 65 și fără dashboard generic.",
+    "risk": "Suitele contabile pot absorbi reconcilierea; o parte din criteriile ANAF folosesc date inaccesibile cabinetului; textul legal se schimbă.",
+    "next": "Două seturi P300ETVA/D300 anonimizate și un pilot plătit",
+    "related": [
+      "briefings/chatgptANALIZA-2026-11-18.html",
+      "briefings/chatgptANALIZA-2026-11-20.html",
+      "briefings/2026-11-24.html"
+    ],
+    "tags": [
+      "accounting",
+      "e-TVA",
+      "D300",
+      "P300ETVA",
+      "ANAF",
+      "Romania"
+    ],
+    "scoreDate": "2026-11-20"
+  },
+  {
     "slug": "returguard-ro-cee",
     "title": "ReturGuard RO/CEE",
     "score": 81,
     "status": "Sell one dossier first",
-    "aliases": ["chargeback evidence", "friendly fraud", "refund abuse", "Shopify dispute", "Gomag retur"],
+    "aliases": [
+      "chargeback evidence",
+      "friendly fraud",
+      "refund abuse",
+      "Shopify dispute",
+      "Gomag retur"
+    ],
     "buyer": "Magazin Shopify/Gomag cu produse peste 100 EUR și dispute suficient de frecvente pentru a pierde timp sau bani.",
     "problem": "Comanda, plata, AWB-ul, politica și conversațiile sunt împrăștiate, iar comerciantul trebuie să construiască manual un dosar înainte de termen.",
     "wedge": "Upload/forward și surse locale de curier într-o cronologie factuală bilingvă; comerciantul aprobă și trimite.",
@@ -12,8 +52,18 @@
     "gate": "Cinci răspunsuri, trei exporturi reale anonimizate și un depozit 99 EUR până la 3 decembrie; altfel abandonează.",
     "risk": "Chargeflow și RefundSentry sunt concurenți maturi; localizarea nu este moat, iar volumul local poate fi mic.",
     "next": "Trei exporturi reale și un depozit de 99 EUR",
-    "related": ["radar/oportunitati-2026-12-01.html"],
-    "tags": ["ecommerce", "chargeback", "returns", "Shopify", "Gomag", "Romania", "CEE"],
+    "related": [
+      "radar/oportunitati-2026-12-01.html"
+    ],
+    "tags": [
+      "ecommerce",
+      "chargeback",
+      "returns",
+      "Shopify",
+      "Gomag",
+      "Romania",
+      "CEE"
+    ],
     "scoreDate": "2026-12-01"
   },
   {
@@ -21,7 +71,12 @@
     "title": "Wound Handoff RO",
     "score": 79,
     "status": "Clinical validation first",
-    "aliases": ["wound documentation", "home care handoff", "rani cronice", "predare asistenti"],
+    "aliases": [
+      "wound documentation",
+      "home care handoff",
+      "rani cronice",
+      "predare asistenti"
+    ],
     "buyer": "Agenție privată de îngrijire la domiciliu cu cazuri repetate și predări între asistenți.",
     "problem": "Fotografiile, notele, consimțământul și schimbul de tură nu urmează mereu un workflow standardizat.",
     "wedge": "Documentare și handoff în română, conexiune slabă, PDF pentru medic; fără diagnostic sau măsurare automată.",
@@ -29,8 +84,16 @@
     "gate": "Trei interviuri, un workflow real anonimizat, un depozit sau LOI și revizie MDR/GDPR.",
     "risk": "Date medicale speciale, vânzare bazată pe încredere și competitori certificați.",
     "next": "Un pilot de 250 EUR și validare juridică",
-    "related": ["radar/oportunitati-2026-12-01.html"],
-    "tags": ["healthcare", "home care", "wounds", "handoff", "Romania"],
+    "related": [
+      "radar/oportunitati-2026-12-01.html"
+    ],
+    "tags": [
+      "healthcare",
+      "home care",
+      "wounds",
+      "handoff",
+      "Romania"
+    ],
     "scoreDate": "2026-12-01"
   },
   {
@@ -38,7 +101,12 @@
     "title": "BioAudio Evidence Pack",
     "score": 74,
     "status": "Validate buyer budget",
-    "aliases": ["biodiversity audio", "environmental evidence", "bioacoustics", "site monitoring"],
+    "aliases": [
+      "biodiversity audio",
+      "environmental evidence",
+      "bioacoustics",
+      "site monitoring"
+    ],
     "buyer": "Consultant de mediu, operator de parc solar/eolian sau ONG cu monitorizare repetată.",
     "problem": "Fișierele audio, GPS-ul, protocolul și observațiile expertului nu ajung mereu într-un dosar auditabil.",
     "wedge": "Trasabilitatea fișierului și a observației folosind hardware existent; fără certificarea automată a speciilor.",
@@ -46,8 +114,16 @@
     "gate": "Două seturi reale anonimizate și un pilot plătit în 21 zile.",
     "risk": "Sezonalitate, acuratețe și bugete de nișă nevalidate.",
     "next": "Două seturi reale și un pilot plătit",
-    "related": ["radar/oportunitati-2026-12-01.html"],
-    "tags": ["biodiversity", "climate", "audio", "environmental evidence", "Europe"],
+    "related": [
+      "radar/oportunitati-2026-12-01.html"
+    ],
+    "tags": [
+      "biodiversity",
+      "climate",
+      "audio",
+      "environmental evidence",
+      "Europe"
+    ],
     "scoreDate": "2026-12-01"
   },
   {
@@ -55,7 +131,14 @@
     "title": "Supplier Evidence Pack RO/CEE",
     "score": 58,
     "status": "Paused after unproven gate",
-    "aliases": ["PPAP", "PPF", "8D", "supplier quality", "CoA", "industrial evidence pack"],
+    "aliases": [
+      "PPAP",
+      "PPF",
+      "8D",
+      "supplier quality",
+      "CoA",
+      "industrial evidence pack"
+    ],
     "buyer": "Furnizor industrial RO/CEE cu 20–250 angajați, clienți mari și documentație PPAP/8D recurentă.",
     "problem": "Cerințele, reviziile, măsurătorile, CoA-urile și aprobările sunt împrăștiate în PDF, XLS, email și foldere.",
     "wedge": "Dosar bilingv client-ready în 48h, cu index, lipsuri, contradicții, citate și aprobare umană; nu QMS și nu decizie de conformitate.",
@@ -63,8 +146,18 @@
     "gate": "Termenul de 1 decembrie a expirat fără dovadă publică; reia numai cu trei conversații, un pachet real și avans 250 EUR.",
     "risk": "QMS/PPAP mature acoperă funcțiile, documentele conțin IP sensibil, iar fiecare OEM are cerințe specifice.",
     "next": "Reia numai cu un dosar real și un avans de 250 EUR",
-    "related": ["radar/oportunitati-2026-12-01.html", "radar/oportunitati-2026-11-29.html"],
-    "tags": ["manufacturing", "supplier quality", "PPAP", "8D", "Romania", "CEE"],
+    "related": [
+      "radar/oportunitati-2026-12-01.html",
+      "radar/oportunitati-2026-11-29.html"
+    ],
+    "tags": [
+      "manufacturing",
+      "supplier quality",
+      "PPAP",
+      "8D",
+      "Romania",
+      "CEE"
+    ],
     "scoreDate": "2026-12-01"
   },
   {
@@ -72,7 +165,13 @@
     "title": "HandoverChain",
     "score": 69,
     "status": "Watch after unproven gate",
-    "aliases": ["apartament nou", "snagging", "defecte", "garantie", "handover"],
+    "aliases": [
+      "apartament nou",
+      "snagging",
+      "defecte",
+      "garantie",
+      "handover"
+    ],
     "buyer": "Inspector tehnic de apartamente noi care livrează rapoarte white-label.",
     "problem": "Defectele, fotografiile, responsabilul, termenul și dovada remedierii sunt urmărite fragmentat.",
     "wedge": "Checklist și raport probatoriu white-label pentru inspectori, fără expertiză tehnică sau juridică automată.",
@@ -80,8 +179,17 @@
     "gate": "Trei procese Word/Excel confirmate și un avans.",
     "risk": "Inspectorii locali au deja raport și relație cu clientul și pot refuza software separat.",
     "next": "Un inspector plătește pilotul white-label",
-    "related": ["radar/oportunitati-2026-12-01.html", "radar/oportunitati-2026-11-29.html"],
-    "tags": ["proptech", "apartamente", "inspectie", "garantie", "Romania"],
+    "related": [
+      "radar/oportunitati-2026-12-01.html",
+      "radar/oportunitati-2026-11-29.html"
+    ],
+    "tags": [
+      "proptech",
+      "apartamente",
+      "inspectie",
+      "garantie",
+      "Romania"
+    ],
     "scoreDate": "2026-12-01"
   },
   {
@@ -89,7 +197,12 @@
     "title": "VisitProof HoReCa",
     "score": 64,
     "status": "Closed provisionally without buyer proof",
-    "aliases": ["restaurant attribution", "pay per visit", "wallet pass", "QR restaurant"],
+    "aliases": [
+      "restaurant attribution",
+      "pay per visit",
+      "wallet pass",
+      "QR restaurant"
+    ],
     "buyer": "Restaurant independent sau grup mic care vrea trafic incremental în intervale slabe.",
     "problem": "Restaurantul nu poate separa vizitele incrementale aduse de campanie de clienții care ar fi venit oricum.",
     "wedge": "Pass/QR validat la masă și taxă numai pentru vizita atribuită; fără POS sau meniu nou.",
@@ -97,8 +210,16 @@
     "gate": "Două restaurante acceptă modelul și cinci vizite sunt atribuite fără dispută.",
     "risk": "Concurenții au loyalty și distribuție, iar atribuirea poate fi contestată.",
     "next": "Cinci vizite incrementale facturabile",
-    "related": ["radar/oportunitati-2026-12-01.html", "radar/oportunitati-2026-11-29.html"],
-    "tags": ["HoReCa", "restaurants", "attribution", "Romania"],
+    "related": [
+      "radar/oportunitati-2026-12-01.html",
+      "radar/oportunitati-2026-11-29.html"
+    ],
+    "tags": [
+      "HoReCa",
+      "restaurants",
+      "attribution",
+      "Romania"
+    ],
     "scoreDate": "2026-12-01"
   },
   {
@@ -139,7 +260,13 @@
     "title": "SlotConfirm RO/CEE",
     "score": 62,
     "status": "Closed provisionally after unproven gate",
-    "aliases": ["delivery appointment WhatsApp", "livrări voluminoase", "confirmare slot livrare", "bulky delivery", "reprogramare livrare"],
+    "aliases": [
+      "delivery appointment WhatsApp",
+      "livrări voluminoase",
+      "confirmare slot livrare",
+      "bulky delivery",
+      "reprogramare livrare"
+    ],
     "buyer": "Magazin regional de mobilă sau electrocasnice, atelier ori distribuitor cu 30–300 livrări programate lunar.",
     "problem": "Dispecerul confirmă manual intervalele, află prea târziu că destinatarul nu este disponibil și pierde timp cu apeluri și reprogramări.",
     "wedge": "Import CSV sau Shopify, sloturi valide, confirmare și reprogramare pe WhatsApp, reminder ETA și listă de excepții; fără rutare sau TMS.",
@@ -147,8 +274,19 @@
     "gate": "Două CSV-uri anonimizate și un avans în 48 de ore; altfel închide înainte de build.",
     "risk": "Funcțiile există în Urbantz, Bumbal, ReturnGrid, Track-POD și Onfleet; WhatsApp este commodity, iar onboarding-ul poate consuma abonamentul.",
     "next": "Un avans de 245 EUR și două exporturi CSV reale",
-    "related": ["radar/oportunitati-2026-11-29.html", "radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html"],
-    "tags": ["last mile", "logistics", "WhatsApp", "furniture", "Romania", "CEE"],
+    "related": [
+      "radar/oportunitati-2026-11-29.html",
+      "radar/oportunitati-2026-11-27.html",
+      "radar/oportunitati-2026-11-25.html"
+    ],
+    "tags": [
+      "last mile",
+      "logistics",
+      "WhatsApp",
+      "furniture",
+      "Romania",
+      "CEE"
+    ],
     "scoreDate": "2026-11-29"
   },
   {
@@ -156,7 +294,13 @@
     "title": "Japan Paywall Sprint",
     "score": 60,
     "status": "Closed without deposit",
-    "aliases": ["Japan app localization", "RevenueCat paywall", "Japonia ASO", "Coreea paywall", "subscription app localization"],
+    "aliases": [
+      "Japan app localization",
+      "RevenueCat paywall",
+      "Japonia ASO",
+      "Coreea paywall",
+      "subscription app localization"
+    ],
     "buyer": "Fondator consumer european cu 2k–30k USD MRR, trafic organic, retenție observabilă și RevenueCat activ.",
     "problem": "Aplicația are produs și trafic, dar nu știe dacă Japonia/Coreea merită o localizare completă și nu poate izola efectul listingului, paywall-ului și prețului.",
     "wedge": "Sprint cu preț fix: listing, capturi, paywall și preț local, reviewer nativ și dashboard de cohortă pentru un experiment de 21 zile.",
@@ -164,8 +308,19 @@
     "gate": "Două call-uri și un avans în 48 de ore; altfel închide înainte de build.",
     "risk": "Concurent direct la 500 USD, agenții RevenueCat, efect cauzal greu de izolat și risc de a rămâne freelancing.",
     "next": "Un avans de 295 EUR înainte de build",
-    "related": ["radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html", "radar/oportunitati-2026-11-23.html"],
-    "tags": ["consumer apps", "Japan", "Korea", "RevenueCat", "localization", "paywalls"],
+    "related": [
+      "radar/oportunitati-2026-11-27.html",
+      "radar/oportunitati-2026-11-25.html",
+      "radar/oportunitati-2026-11-23.html"
+    ],
+    "tags": [
+      "consumer apps",
+      "Japan",
+      "Korea",
+      "RevenueCat",
+      "localization",
+      "paywalls"
+    ],
     "scoreDate": "2026-11-27"
   },
   {
@@ -173,7 +328,16 @@
     "title": "PID Bridge EU",
     "score": 63,
     "status": "Watchlist; feed before build",
-    "aliases": ["M-PID", "NS-PID", "S-PID", "C127", "C128", "C129", "identificatori produs vamă", "H7 PID"],
+    "aliases": [
+      "M-PID",
+      "NS-PID",
+      "S-PID",
+      "C127",
+      "C128",
+      "C129",
+      "identificatori produs vamă",
+      "H7 PID"
+    ],
     "buyer": "3PL, broker vamal, integrator e-commerce sau merchant non-UE care livrează către consumatori din România și UE.",
     "problem": "Identificatorii există în listing, ERP, factură sau la fabricant, dar nu ajung complet și corect pe fiecare linie la curier și declarant.",
     "wedge": "Un feed murdar devine feed validat și exportabil către un singur transportator, cu proveniență pentru fiecare identificator.",
@@ -181,8 +345,21 @@
     "gate": "Două feed-uri anonimizate, o definiție comună a erorii și un pilot plătit în 14 zile.",
     "risk": "Platformele de shipping au deja câmpurile PID, toleranța de tranziție se termină la începutul lui 2027, iar identificatorii nu pot fi inventați.",
     "next": "Un feed real și un pilot plătit de 490 EUR",
-    "related": ["radar/oportunitati-2026-11-29.html", "radar/oportunitati-2026-11-27.html", "radar/oportunitati-2026-11-25.html", "radar/oportunitati-2026-11-23.html", "radar/oportunitati-2026-11-21.html"],
-    "tags": ["customs", "ecommerce", "product data", "logistics", "Romania", "EU"],
+    "related": [
+      "radar/oportunitati-2026-11-29.html",
+      "radar/oportunitati-2026-11-27.html",
+      "radar/oportunitati-2026-11-25.html",
+      "radar/oportunitati-2026-11-23.html",
+      "radar/oportunitati-2026-11-21.html"
+    ],
+    "tags": [
+      "customs",
+      "ecommerce",
+      "product data",
+      "logistics",
+      "Romania",
+      "EU"
+    ],
     "scoreDate": "2026-11-29"
   },
   {
@@ -190,7 +367,13 @@
     "title": "Bilet Clar",
     "score": 68,
     "status": "Sell pilot before build",
-    "aliases": ["externare accesibilă", "discharge instructions", "patient audio", "QR medical", "instrucțiuni pacient"],
+    "aliases": [
+      "externare accesibilă",
+      "discharge instructions",
+      "patient audio",
+      "QR medical",
+      "instrucțiuni pacient"
+    ],
     "buyer": "Clinică privată cu proceduri de zi repetitive și multe întrebări după externare.",
     "problem": "Pacientul primește instrucțiuni complexe într-un moment de stres și nu le poate reasculta ușor în limba sau formatul potrivit.",
     "wedge": "Un document aprobat devine pagină QR cu text clar, audio și traduceri; clinicianul aprobă fiecare versiune.",
@@ -198,8 +381,19 @@
     "gate": "Trei demonstrații programate și un pilot plătit în 21 zile.",
     "risk": "Vânzare lentă, review clinic obligatoriu, răspundere pentru traducere și competitori internaționali.",
     "next": "Un pilot clinic plătit",
-    "related": ["radar/oportunitati-2026-11-23.html", "radar/oportunitati-2026-11-21.html", "radar/oportunitati-2026-11-19.html"],
-    "tags": ["healthcare", "patient communication", "accessibility", "audio", "Romania", "QR"],
+    "related": [
+      "radar/oportunitati-2026-11-23.html",
+      "radar/oportunitati-2026-11-21.html",
+      "radar/oportunitati-2026-11-19.html"
+    ],
+    "tags": [
+      "healthcare",
+      "patient communication",
+      "accessibility",
+      "audio",
+      "Romania",
+      "QR"
+    ],
     "scoreDate": "2026-11-23"
   },
   {
@@ -406,8 +600,8 @@
   {
     "slug": "ai-native-accounting",
     "title": "AI-native Accounting RO/CEE",
-    "score": 71,
-    "status": "Validate now",
+    "score": 64,
+    "status": "Watch after incumbent/platform pressure",
     "aliases": [
       "AI accounting",
       "contabilitate AI",
@@ -421,7 +615,7 @@
     "test": "Discută cu cinci cabinete; mapează timpul per client și testează un flux repetitiv cu cel puțin 20 de firme într-un pilot.",
     "gate": "Un cabinet oferă date și un pilot, ideal plătit; compară timpul uman per firmă înainte și după.",
     "risk": "Reglementare profesională (CECCAR cere expert asociat/administrator la orice roll-up), acces la date, erori fiscale, costul real al verificării umane, și un concurent numit (Paycraft, Varșovia) cu România pe foaia de parcurs de expansiune.",
-    "next": "Un cabinet partener; 20 de dosare; economie netă ≥30% după review.",
+    "next": "Reia numai cu buyer și economie netă demonstrată",
     "related": [
       "radar/investment-committee-2026-10-18.html",
       "radar/investment-committee-2026-09-30.html",
@@ -434,7 +628,7 @@
       "software",
       "IMM"
     ],
-    "scoreDate": "2026-10-18"
+    "scoreDate": "2026-11-29"
   },
   {
     "slug": "payment-fraud-bec-guard",
@@ -575,8 +769,8 @@
   {
     "slug": "made-in-eu-preflight",
     "title": "Made-in-EU Local-Content Preflight",
-    "score": 72,
-    "status": "Validate",
+    "score": 68,
+    "status": "Watch / validate buyer",
     "aliases": [
       "Made in EU",
       "local content",
@@ -602,7 +796,8 @@
       "BOM",
       "Made in EU",
       "CEE"
-    ]
+    ],
+    "scoreDate": "2026-11-28"
   },
   {
     "slug": "kidspass",
@@ -760,7 +955,7 @@
   {
     "slug": "biometric-exit-kit",
     "title": "Biometric Exit Kit RO/CEE",
-    "score": 71,
+    "score": 68,
     "status": "Sell audit first",
     "aliases": [
       "pontaj biometric",
@@ -787,12 +982,12 @@
       "HR",
       "migrare"
     ],
-    "scoreDate": "2026-10-18"
+    "scoreDate": "2026-11-20"
   },
   {
     "slug": "accessibility-remediation-sprint",
     "title": "Accessibility Remediation Sprint RO/UE",
-    "score": 68,
+    "score": 70,
     "status": "Sell service first",
     "aliases": [
       "WCAG",
@@ -819,7 +1014,7 @@
       "agenții",
       "ecommerce"
     ],
-    "scoreDate": "2026-10-18"
+    "scoreDate": "2026-11-20"
   },
   {
     "slug": "mostenire-fara-drumuri",
