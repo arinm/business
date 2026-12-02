@@ -2121,13 +2121,45 @@
     "note": "2 first evaluated notices (one recovered ADV, one new CN), 1 older CN reactivated by important SCH. SPFL existing excluded. Lists mostly observed 1 Dec, not current 2 Dec."
   },
   "publication": {
-    "state": "prepared_pending_commit_deploy_and_live_verification",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-02.html",
     "recovered_report": "radar/sicap-2026-12-01.html",
     "expected_base": "13b93878594c771267a33e5e6e5c624be5b549fa",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-02.html",
-    "verification": "Pending; publication does not advance coverage."
+    "verification": "All five commit files verified exactly; both Pages workflows successful; four live pages HTTP 200 and generated content verified. No complete coverage cursor advanced.",
+    "report_commit": "aef76bd39fbb757516285c45e1940eae9b319e2e",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-02 08:02:26 UTC",
+    "workflows": [
+      {
+        "id": 46837451436,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/46837451436"
+      },
+      {
+        "id": 46837448648,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/46837448648"
+      }
+    ],
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "report_bytes": 33790,
+      "recovered_report_bytes": 8901,
+      "content": "Live report, recovered report, radar index card and homepage introductory link match committed generated content exactly. Local validation copies contain one extra terminal newline.",
+      "checked_paths": [
+        "radar/sicap-2026-12-02.html",
+        "radar/sicap-2026-12-01.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
@@ -9149,7 +9181,7 @@
     {
       "run_at": "2026-12-02T09:56:34+02:00",
       "report": "radar/sicap-2026-12-02.html",
-      "status": "partial_research_complete_publication_pending",
+      "status": "partial_published_commit_deploy_and_live_verified",
       "new_or_changed_watch_notices": [
         "ADV1559802",
         "CN1097973",
