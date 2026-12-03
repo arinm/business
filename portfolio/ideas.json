@@ -36,8 +36,8 @@
   {
     "slug": "returguard-ro-cee",
     "title": "ReturGuard RO/CEE",
-    "score": 81,
-    "status": "Sell one dossier first",
+    "score": 65,
+    "status": "Paused after unproven 3 Dec gate",
     "aliases": [
       "chargeback evidence",
       "friendly fraud",
@@ -53,7 +53,8 @@
     "risk": "Chargeflow și RefundSentry sunt concurenți maturi; localizarea nu este moat, iar volumul local poate fi mic.",
     "next": "Trei exporturi reale și un depozit de 99 EUR",
     "related": [
-      "radar/oportunitati-2026-12-01.html"
+      "radar/oportunitati-2026-12-01.html",
+      "radar/oportunitati-2026-12-03.html"
     ],
     "tags": [
       "ecommerce",
@@ -64,13 +65,13 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-01"
+    "scoreDate": "2026-12-03"
   },
   {
     "slug": "wound-handoff-ro",
     "title": "Wound Handoff RO",
-    "score": 79,
-    "status": "Clinical validation first",
+    "score": 62,
+    "status": "Clinical validation missing",
     "aliases": [
       "wound documentation",
       "home care handoff",
@@ -85,7 +86,8 @@
     "risk": "Date medicale speciale, vânzare bazată pe încredere și competitori certificați.",
     "next": "Un pilot de 250 EUR și validare juridică",
     "related": [
-      "radar/oportunitati-2026-12-01.html"
+      "radar/oportunitati-2026-12-01.html",
+      "radar/oportunitati-2026-12-03.html"
     ],
     "tags": [
       "healthcare",
@@ -94,13 +96,13 @@
       "handoff",
       "Romania"
     ],
-    "scoreDate": "2026-12-01"
+    "scoreDate": "2026-12-03"
   },
   {
     "slug": "bioaudio-evidence-pack",
     "title": "BioAudio Evidence Pack",
-    "score": 74,
-    "status": "Validate buyer budget",
+    "score": 58,
+    "status": "Watch after unproven gate",
     "aliases": [
       "biodiversity audio",
       "environmental evidence",
@@ -115,7 +117,8 @@
     "risk": "Sezonalitate, acuratețe și bugete de nișă nevalidate.",
     "next": "Două seturi reale și un pilot plătit",
     "related": [
-      "radar/oportunitati-2026-12-01.html"
+      "radar/oportunitati-2026-12-01.html",
+      "radar/oportunitati-2026-12-03.html"
     ],
     "tags": [
       "biodiversity",
@@ -124,7 +127,7 @@
       "environmental evidence",
       "Europe"
     ],
-    "scoreDate": "2026-12-01"
+    "scoreDate": "2026-12-03"
   },
   {
     "slug": "supplier-evidence-pack-ro-cee",
@@ -1046,5 +1049,232 @@
       "Romania"
     ],
     "scoreDate": "2026-11-17"
+  },
+  {
+    "slug": "aquamark-intake-ro-cee",
+    "title": "AquaMark Intake RO/CEE",
+    "score": 80,
+    "status": "Pre-sell DWD readiness audit",
+    "aliases": [
+      "DWD Article 11",
+      "2024/370",
+      "2024/371",
+      "drinking water products"
+    ],
+    "buyer": "Importator sau distribuitor RO/CEE cu 100–5.000 SKU-uri de fitinguri, robineți, pompe, contoare ori baterii.",
+    "problem": "Certificatele, aprobările tranzitorii, compozițiile, rapoartele și marcajele sunt fragmentate între furnizori non-UE.",
+    "wedge": "Intake multilingv, gap list și handoff cu surse către expert/organism; fără verdict automat de conformitate.",
+    "test": "Audit manual pe 25 SKU-uri la €490 pentru 20 de importatori, împreună cu un expert.",
+    "gate": "Un avans €490 și un expert care acceptă pachetul înainte de build.",
+    "risk": "H2O Register și Gilbert sunt direcți; tranziția până în 2032 reduce urgența pentru aprobările valide.",
+    "next": "Un avans €490 și un expert partener",
+    "tags": [
+      "water",
+      "DWD",
+      "compliance intake",
+      "importers",
+      "Romania",
+      "CEE"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "siteproof-ro-cee",
+    "title": "SiteProof RO/CEE",
+    "score": 78,
+    "status": "Sell one evidence pack first",
+    "aliases": [
+      "construction progress evidence",
+      "șantier dovezi",
+      "milestone pack"
+    ],
+    "buyer": "Constructor mic/mediu sau project manager cu proiecte active și raportare fragmentată.",
+    "problem": "Fotografiile, devizele și milestone-urile circulă în WhatsApp/email fără cronologie verificabilă.",
+    "wedge": "Dosar factual cu sursa fiecărei dovezi; fără certificarea execuției.",
+    "test": "Mockup către 10 firme și pilot pe 20 fotografii + deviz.",
+    "gate": "Un proiect real și avans €250 în 48h.",
+    "risk": "Poate fi confundat cu probă juridică; contractorul furnizează o parte din dovezi.",
+    "next": "Un avans €250 pe proiect real",
+    "tags": [
+      "construction",
+      "evidence",
+      "Romania",
+      "CEE"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "authorroute-ro",
+    "title": "AuthorRoute RO",
+    "score": 77,
+    "status": "Pre-sell publishing preflight",
+    "aliases": [
+      "EPUB română",
+      "KDP Romanian",
+      "independent publishing"
+    ],
+    "buyer": "Autor român independent cu manuscris pregătit și nevoie de distribuție digitală.",
+    "problem": "Limba română nu este în lista KDP, iar rutele alternative, costurile și fișierele sunt fragmentate.",
+    "wedge": "EPUB validat, metadate și rută transparentă Google Play/Kobo/Apple, fără procent obligatoriu.",
+    "test": "Raport compatibilitate la 199 lei către 30 autori.",
+    "gate": "Trei plăți în 48h.",
+    "risk": "TAM și LTV mici; servicii locale și Draft2Digital există.",
+    "next": "Trei plăți de 199 lei",
+    "tags": [
+      "publishing",
+      "EPUB",
+      "authors",
+      "Romanian"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "auditevidence-lite",
+    "title": "AuditEvidence Lite",
+    "score": 72,
+    "status": "Validate paid pilot",
+    "aliases": [
+      "audit evidence",
+      "control evidence",
+      "internal audit pack"
+    ],
+    "buyer": "Firmă de 30–250 angajați sau cabinet care pregătește controale interne recurente.",
+    "problem": "Cererile, atașamentele și excepțiile de control sunt urmărite prin email și foldere.",
+    "wedge": "Cereri, mapping control→evidence și export auditor; nu SOX automation.",
+    "test": "Pilot €750 + €199/lună pe un set real de controale.",
+    "gate": "Un pilot plătit și economie de timp măsurată.",
+    "risk": "Piață GRC aglomerată și vânzare bazată pe încredere.",
+    "next": "Un pilot €750",
+    "tags": [
+      "audit",
+      "evidence",
+      "controls",
+      "B2B"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "ai-exit-vault",
+    "title": "AI Exit Vault",
+    "score": 72,
+    "status": "Validate episodic WTP",
+    "aliases": [
+      "AI data export",
+      "ChatGPT export",
+      "Character AI migration"
+    ],
+    "buyer": "Utilizator intensiv de mai mulți asistenți AI care vrea arhivă locală și continuitate.",
+    "problem": "Exporturile diferă, expiră și sunt greu de deduplicat ori reorganizat.",
+    "wedge": "Inventar multi-platformă local-first + jurnal GDPR, nu simplă conversie ZIP→Markdown.",
+    "test": "Trei exporturi plătite la €19.",
+    "gate": "Trei plăți și două platforme per utilizator.",
+    "risk": "MigrateMyChats există; frecvență mică și API-uri slabe.",
+    "next": "Trei exporturi plătite",
+    "tags": [
+      "privacy",
+      "AI exports",
+      "GDPR",
+      "consumer"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "cellproof",
+    "title": "CellProof",
+    "score": 69,
+    "status": "Integrator validation first",
+    "aliases": [
+      "robot cell handoff",
+      "production evidence",
+      "downtime log"
+    ],
+    "buyer": "Integrator mic de celule robotizate sau fabrică fără un MES potrivit.",
+    "problem": "Incidentele, downtime-ul și acceptanța client sunt fragmentate.",
+    "wedge": "QR, media, reason codes și raport săptămânal vendor-neutral; fără control PLC.",
+    "test": "Pilot €1.000–2.000 cu un integrator.",
+    "gate": "Un integrator, o celulă reală și pilot de minimum €1.000.",
+    "risk": "Acces greu la fabrici și încredere tehnică ridicată.",
+    "next": "Un pilot €1.000",
+    "tags": [
+      "robotics",
+      "manufacturing",
+      "handoff",
+      "evidence"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "reel2routine-ro",
+    "title": "Reel2Routine RO",
+    "score": 66,
+    "status": "Paid consumer test only",
+    "aliases": [
+      "reel workout",
+      "fitness routine import",
+      "voice cues Romanian"
+    ],
+    "buyer": "Utilizator român care salvează Reels/TikTok fitness și vrea o rutină executabilă.",
+    "problem": "Clipurile salvate nu devin automat exerciții, seturi, repetări și timer.",
+    "wedge": "Voice cues RO și colaborare cu creatori locali; nu AI generic.",
+    "test": "Demo video către 20 creatori și 30 urmăritori; acces founder 49 lei.",
+    "gate": "Trei plăți și doi creatori dispuși să distribuie.",
+    "risk": "FitSaver, RepReel, MySplit, FitClips, Hidden Form și REPIVO.",
+    "next": "Trei plăți de 49 lei",
+    "tags": [
+      "fitness",
+      "consumer",
+      "RevenueCat",
+      "Romania"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "claimproof-desk",
+    "title": "ClaimProof Desk",
+    "score": 63,
+    "status": "Watch / human review",
+    "aliases": [
+      "insurance claim evidence",
+      "warranty claim",
+      "document triage"
+    ],
+    "buyer": "Broker, administrator de garanții sau asigurător cu dosare mici repetitive.",
+    "problem": "Fotografiile și documentele au lipsuri, duplicate și inconsistențe greu de triat.",
+    "wedge": "Flag-uri și gap list cu reviewer uman; fără respingere automată.",
+    "test": "Pilot €249/lună pe set anonimizat.",
+    "gate": "Acces legal la date, reviewer și pilot plătit.",
+    "risk": "False positives, GDPR, AI Act și integrare enterprise.",
+    "next": "Un pilot €249/lună",
+    "tags": [
+      "insurance",
+      "claims",
+      "evidence",
+      "human in loop"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-03.html"
+    ],
+    "scoreDate": "2026-12-03"
   }
 ]
