@@ -2516,12 +2516,44 @@
     "note": "Metadata are not fully audited dossiers. Two newly published WATCH evaluations: one first evaluation of new CN; one older CN reactivated by SCH. Adancata existing excluded."
   },
   "publication": {
-    "state": "prepared_pending_commit_deploy_and_live",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-03.html",
     "expected_base": "095f8e711f92c29780524959eaa70aaebfe324ce",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-03.html",
-    "verification": "Pending; no complete cursor advances through publication."
+    "verification": "All four committed files verified exactly; both Pages workflows successful; report, radar card and homepage introductory link live content matched generated content. No complete source-coverage cursor advanced.",
+    "report_commit": "b503c48b60ad5b09afe1d30ba0ddd5c14cb998ce",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-03 08:19:19 UTC",
+    "workflows": [
+      {
+        "id": 47065279074,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/47065279074"
+      },
+      {
+        "id": 47065277343,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/47065277343"
+      }
+    ],
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "report_bytes": 34300,
+      "radar_index_bytes": 29718,
+      "homepage_bytes": 101528,
+      "exact_generated_content": true,
+      "checked_paths": [
+        "radar/sicap-2026-12-03.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
@@ -10435,7 +10467,7 @@
     {
       "run_at": "2026-12-03T10:10:04+02:00",
       "report": "radar/sicap-2026-12-03.html",
-      "status": "partial_research_complete_publication_pending",
+      "status": "partial_published_commit_deploy_and_live_verified",
       "no_complete_cursor_advanced": true,
       "watch_evaluations": [
         "CN1098816",
