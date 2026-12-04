@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 4 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 20 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Vineri, 4 decembrie 2026</span><span>Ediția analizată: nr. 20</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 20, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-04.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e dosarul de conformare pentru flotele de pe platforme, ca modul peste softurile de decontare, în România și în Polonia. Compensarea la motorină merge ca nișă temporară, iar auditul de cost AI doar ca serviciu în română, pe o piață mică</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO, PL)</b><span>Dosar de conformare pentru flotele Bolt, Uber, Glovo și Wolt: contracte, ore, dovezi de plată</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Recuperarea compensării la motorină pentru transportatorii mici, cu plată din suma încasată</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Audit de cost AI („FinOps AI”) pentru firmele de software, plătit din economie</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Flote:</strong> decontările și pontajul sunt deja acoperite (Manager Flotă, cu peste 1.000 de firme raportate și 150 lei/lună; iFleet semnalează deja depășirea a 8 ore). Proiectul obligă însă flotele să încheie contracte de muncă cu lucrătorii, iar platforma răspunde solidar la plăți. Dosarul de dovezi pentru platformă și ITM nu-l vinde nimeni, nici în Polonia, unde prezumția îi vizează direct pe intermediari.</li>
+    <li><strong>Motorină:</strong> doar ~2.558 de cereri pentru T4 2025, la ~6.200 de operatori eligibili, iar UNTRR spune că depun mai ales flotele mari. N-am găsit pe nimeni care să depună public dosarul cu plată din succes. Riscurile: schema e temporară, plățile întârzie, iar nu e clar dacă ARR acceptă un împuternicit.</li>
+    <li><strong>Cost AI:</strong> gateway-urile sunt deja o marfă (LiteLLM gratuit, Requesty și OpenRouter cu 5–8% comision, Langfuse și Portkey cumpărate de jucători mari). În România doar 5,2% din firmele cu peste 10 angajați folosesc AI, așa că rămâne doar un audit manual în română, pe facturi mici.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Dosar de conformare pentru flotele de pe platformele de transport și livrare</h2>
+  <p class="dek">Pentru firmele de flote și intermediarii care lucrează cu Bolt, Uber, Glovo și Wolt: evidența orelor pe lucrător, inclusiv timpul de așteptare, dovada plăților făcute în cel mult 15 zile, autoevaluarea pe cele 6 criterii de prezumție și exportul de date cerut de platformă pentru registrul transmis la ITM. Cine plătește: flotele, presate de platforme. Vine din semnalul <a href="../editii/ed-2026-12-04.html#ro-eu">„Munca pe platforme: registru obligatoriu, limita de 8 ore pentru PFA și răspundere solidară pentru plata șoferilor”</a> (04 · Oportunități RO/UE) și din prima mișcare a ediției.</p>
+
+  <div class="item"><h3>O corectură la premisă</h3>
+    <p>Registrul electronic al lucrătorilor (REMPD) îl ține <strong>platforma</strong>, nu flota, iar amenda de 80.000–100.000 lei pentru registru lipsă cade tot pe platformă. Obligațiile flotelor sunt altele, și mai grele: după StartupCafe, firmele intermediare „vor trebui să încheie contracte individuale de muncă cu lucrătorii”, cu numele platformei în contract. Timpul de așteptare și deplasările dintre comenzi se socotesc timp de muncă. Dacă flota nu plătește în 15 zile, lucrătorul cere banii de la platformă, care răspunde solidar dacă nu dovedește că a plătit flota. Consecința: platformele le vor cere flotelor date și dovezi, iar flotele vor avea nevoie de salarizare și pontaj real. Regulile se aplică la 6 luni după publicarea ordonanței.</p>
+    <p class="src"><a href="https://startupcafe.ro/romania-schimba-regulile-de-business-pentru-platforme-precum-uber-bolt-glovo-si-wolt-noi-obligatii-pentru-firmele-intermediare-si-restrictii-pentru-pfa-111230">StartupCafe</a> · <a href="https://adevarul.ro/stiri-interne/societate/noi-reguli-pentru-uber-bolt-glovo-si-wolt-in-2576285.html">Adevărul</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Manager Flotă face decontări săptămânale, fluturași și e-Factura, are integrare cu Glovo și Wolt și declară peste 1.000 de firme clienți (raportat). iFleet preia rapoartele Bolt și Uber și semnalează deja orele de peste 8 pe zi, de noapte și de weekend. Eternis, cel mai mare partener Bolt din România, are aplicație proprie pentru peste 12.000 de șoferi și curieri la nivel de grup (raportat). ContApp și Pick fac contabilitate pentru PFA-urile de pe platforme. N-am găsit pe nimeni care să vândă dosarul de conformare cu noile reguli.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>15.127 de operatori de transport alternativ autorizați la final de mai 2025, față de 1.622 în 2020; 54.480 de ecusoane de șofer Bolt și 51.422 Uber (date ARR). Pentru curierii Glovo, Wolt și Tazz n-am găsit cifre oficiale.</dd>
+    <dt>Prețuri</dt><dd>Manager Flotă: gratuit până la 10 șoferi, 50 lei/lună Standard, 150 lei/lună PRO cu șoferi nelimitați, TVA inclus (raportat). iFleet nu afișează prețuri. Ținta din ediție, 300–1.500 lei/lună, e de 2–10 ori peste prețul de referință (estimare).</dd>
+    <dt>Bariere</dt><dd>Textul nu e adoptat și se aplică abia la 6 luni după publicare. iFleet sau Manager Flotă pot adăuga oricând un „export ITM”. Glovo, Wolt și Tazz nu au API-uri publice cunoscute pentru orele lucrate. Flotele mari își fac singure uneltele.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: modulul de dovezi (contracte, ore inclusiv așteptarea, plăți la 15 zile, cele 6 criterii) nu există încă. Calea cea mai ieftină e un add-on sau un parteneriat cu un soft de decontare, nu un produs separat.</dd></dl>
+    <p class="src"><a href="https://managerflota.ro/">Manager Flotă</a> · <a href="https://www.ifleet.ro/">iFleet</a> · <a href="https://www.economica.net/compania-poloneza-de-software-eternis-cel-mai-mare-partner-al-bolt-intra-pe-piata-din-romania_839639.html/amp">Economica (Eternis)</a> · <a href="https://contapp.ro/blog/contabilitate-uber-bolt-in-contapp/">ContApp</a> · <a href="https://pickride.eu/">Pick</a> · <a href="https://www.romania-insider.com/uber-bolt-drivers-taxes-romania-august-2025">Romania Insider (date ARR)</a></p></div>
+
+  <div class="opp"><h3>Europa: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Polonia, cea mai mare piață de „parteneri de flotă”, e aglomerată pe decontări: Partnertax, TwojaFlota, BitFleet, FleetPanel, FlotApp (gratuit, în beta). Niciunul nu pomenește directiva. GalgoSheets (Portugalia) a luat 150.000 € pre-seed în august 2026 și declară peste 140 de flote clienți (raportat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Proiectul polonez din 6 august 2026 aplică prezumția direct și intermediarilor, cu raportare la 6 luni. Lituania a adoptat legea pe 1 decembrie 2026, aplicabilă din septembrie 2027. Franța nu transpune la termen, Germania n-are proiect, Spania e în consultare. În Spania, Uber Eats mută curierii în flote subcontractate: peste 7.000 angajați prin parteneri în 2025 (raportat). Portugalia: ~14.000 de firme TVDE (raportat de GalgoSheets).</dd>
+    <dt>Prețuri</dt><dd>TwojaFlota: 200 zł net/lună (≈241 lei, estimare); Partnertax Silver: 7 zł pe șofer pe săptămână, adică ≈1.825 lei/lună pentru 50 de șoferi (estimare, la 1 PLN = 1,2042 lei).</dd>
+    <dt>Bariere</dt><dd>Reguli diferite în fiecare țară, calendare care alunecă în 2027, decontarea vândută aproape gratuit.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu vinde încă pachetul de dovezi pentru intermediari, iar Polonia e piața unde contează cel mai mult.</dd></dl>
+    <p class="src"><a href="https://www.eversheds-sutherland.com/en/poland/insights/the-eu-platform-workers-directive-the-latest-position-in-poland">Eversheds (Polonia)</a> · <a href="https://www.lrt.lt/en/news-in-english/19/3131390/lithuania-passes-stricter-rules-for-digital-platform-work">LRT (Lituania)</a> · <a href="https://granderemise.com/en/blog/platform-work-directive-transposition-status-europe-2026">Grande Remise (transpunere)</a> · <a href="https://euroweeklynews.com/2026/01/15/the-end-of-freelance-delivery-uber-eats-changes-course-in-spain/">Euro Weekly News (Spania)</a> · <a href="https://partnertax.app/">Partnertax</a> · <a href="https://twojaflota.com.pl/partner-flotowy-bolt-uber-freenow">TwojaFlota</a> · <a href="https://flotapp.pl/">FlotApp</a> · <a href="https://dealroom.co/news/144029-galgosheets-raises-150k-to-fix-ride-hailing-fleet-inefficiency-in-portug/">Dealroom (GalgoSheets)</a> · <a href="https://financiarul.ro/curs-valutar/?moneda=PLN">Financiarul (curs PLN)</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Japonia, legea freelancerilor (din 2024) cere condiții scrise și termene de plată, dar nu stabilește statutul de angajat. Unealta de conformare existentă e generalistă: modulul freee pentru contracte cu colaboratori, de la 35.200 ¥/lună (raportat). N-am găsit un strat de flote intermediare ca în Europa de Est.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Comisia de relații de muncă din Tokyo a recunoscut curierii Uber Eats ca lucrători doar pentru legea sindicatelor. În Singapore (Platform Workers Act, din 2025) și India (codurile muncii, din noiembrie 2025) obligațiile cad pe platforme, nu pe intermediari.</dd>
+    <dt>Prețuri</dt><dd>freee: de la 35.200 ¥/lună (raportat). Nu există un echivalent direct cu care să comparăm.</dd>
+    <dt>Bariere</dt><dd>Limba, lipsa intermediarilor plătitori, obligații care cad pe platforme.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente: n-am găsit o piață de intermediari care să plătească pentru conformare, iar un jucător din România nu are o șansă realistă pe termen scurt.</dd></dl>
+    <p class="src"><a href="https://atsoho.com/blog/delivery-rider-worker-status">atsoho (statutul curierilor)</a> · <a href="https://cloud.watch.impress.co.jp/docs/news/1554264.html">Impress (freee)</a> · <a href="https://www.mom.gov.sg/newsroom/press-releases/2024/1217-commencement-of-platform-workers-act-from-1-jan-2025">MOM Singapore</a> · <a href="https://yourstory.com/2025/11/new-labour-codes-aggregators-pay-1-2-turnover-gig-workers-welfare">YourStory (India)</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Dosarul de conformare pentru flote, gata pentru platformă și ITM”, cu o autoevaluare gratuită pe cele 6 criterii, pe obligația de contract de muncă și pe plata la 15 zile. Contactezi 100 de flote (registrul ARR, grupurile de Facebook ale flotelor, 10 contabili de flote) și oferi precomandă la 299 lei/lună, cu reducere pentru primii clienți (preț de testat). În paralel întrebi iFleet și Manager Flotă dacă ar integra modulul.</p>
+    <p><strong>Ce măsori:</strong> autoevaluări completate, apeluri obținute, precomenzi sau scrisori de intenție și câte flote spun că platforma le-a cerut deja date sau dovezi.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 precomenzi din 100 de contacte; răspunsuri de tipul „aștept textul final” sau „îmi dă Bolt oricum”; platformele anunță portaluri gratuite pentru intermediari; un soft de decontare adaugă gratis exportul.</p></div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Recuperarea compensării la motorină pentru transportatorii mici, cu plată din suma încasată</h2>
+  <p class="dek">Strângerea bonurilor și a extraselor de card, borderoul de consum pe vehicul, cererea la ARR (compensareacciza.arr.ro) și urmărirea plății, cu un comision din suma recuperată. Cine plătește: transportatorii de marfă cu camioane de peste 7,5 t și operatorii de autobuze care n-au cerut banii. Vine din semnalul <a href="../editii/ed-2026-12-04.html#ro-eu">„Transportatorii: 85 de bani pe litru compensați, dar o bună parte din operatori nu cer banii”</a> (04 · Oportunități RO/UE) și din a treia mișcare a ediției.</p>
+
+  <div class="item"><h3>Două corecturi la premisă</h3>
+    <p>Suma nu mai e fixă: din septembrie 2026 compensarea variază cu reducerea accizei, 71, 57 sau 43 de bani pe litru (43 de bani în 1–15 septembrie). Iar cererea nu e una singură: fiecare trimestru are cererea lui, depusă în primele 30 de zile ale trimestrului următor (art. 8 din HG 1.094/2025). Asta face din serviciu unul recurent, nu o singură tranzacție. Sunt eligibili transportatorii de marfă cu vehicule de cel puțin 7,5 t și operatorii de autobuze M2/M3, fără transportul public local; firmele în insolvență sau în executare silită sunt excluse.</p>
+    <p class="src"><a href="https://www.zf.ro/auto/ministerul-finantelor-modifica-schema-de-sprijin-pentru-transportatori-ajutorul-pentru-motorina-va-varia-intre-43-si-71-de-bani-pe-litru-in-functie-de-reducerea-accizei-23231331">ZF (schema nouă)</a> · <a href="https://alba24.ro/ajutor-pentru-transportatori-la-motorina-guvernul-a-schimbat-schema-de-compensare-cat-se-restituie-pe-litru-in-septembrie-2026-1156494.html">Alba24</a> · <a href="https://static.anaf.ro/static/10/Anaf/legislatie/HG_1094_2025.pdf">HG 1.094/2025</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>N-am găsit nicio firmă care să depună public dosarul la ARR cu plată din succes. Concurența reală sunt contabilii, care fac dosarul în abonament, și emitenții de carduri de combustibil (OMV și alții), care dau rapoartele de consum. BP și Taxback, prin Banca Transilvania, recuperează doar TVA din străinătate. Un advertorial TVR despre recuperarea accizelor sugerează că cineva promovează deja serviciul, dar pagina nu s-a deschis.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Pentru T4 2025: 3.058 de conturi, 2.558 de cereri și 71,3 mil. lei ceruți (raportat), adică ~27.900 lei pe cerere (estimare). Bugetul e de 652,2 mil. lei pentru ~6.200 de operatori eligibili, deci ~41% au cerut (estimare). UNTRR: ~48.000 de firme de transport rutier, din care ~19.000 cu un singur vehicul și ~3.000 cu peste 10; depun „mai ales flotele mari”. Un camion consumă ~36.000 l pe an (raportat, ASTRA), adică 11.600–23.000 lei compensare pe camion pentru aprilie–decembrie (estimare) și 7.000–13.800 lei comision la 12% pentru o firmă cu 5 camioane (estimare). Camioanele internaționale alimentează mult în afară, deci suma reală e mai mică.</dd>
+    <dt>Prețuri</dt><dd>N-am găsit un comision public pentru acest serviciu în România. Ținta din ediție, 10–15%, e o estimare.</dd>
+    <dt>Bariere</dt><dd>HG-ul nu pomenește împuterniciții: cererea e semnată de operator, deci trebuie verificat cu ARR dacă acceptă un reprezentant. Plățile întârzie: pentru T4 2025 statul nu plătise nimic, după UNTRR, deci comisionul vine după luni de zile. Schema e temporară. Precedent: în 2014 s-au bugetat 8 mil. € și s-au plătit ~40.000 € din cauza birocrației (raportat, UNTRR).</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: peste jumătate dintre eligibili nu depun, iar flotele mici lipsesc. Merită doar ca punte spre un serviciu recurent pentru transportatori (compensare, apoi TVA și accize din străinătate), nu ca afacere de sine stătătoare.</dd></dl>
+    <p class="src"><a href="https://www.gandul.ro/financiar/guvernul-extinde-sprijinul-pentru-transportatori-pana-la-30-aprilie-2027-schema-de-compensare-a-motorinei-se-modifica-substantial-20829078">Gândul</a> · <a href="https://www.zf.ro/anuar-logistica-transporturi-2026/interviu-radu-dinescu-secretar-general-untrr-ponderea-costului-cu-23171620">ZF (interviu UNTRR)</a> · <a href="https://startupcafe.ro/transportatorii-cer-motorina-profesionala-diferenta-fata-de-ungaria-ajunge-la-aproape-10-000-eur-pe-an-pentru-un-camion-104596">StartupCafe (ASTRA)</a> · <a href="https://www.economica.net/opt-mil-euro-bugetati-pentru-rambursarea-accizei-suplimentare-la-transportatori-in-2014-doar-40-000-euro-platiti-untrr_101196.html/amp">Economica (2014)</a> · <a href="https://agerpres.ro/economic/2026/08/05/transportatorii-cer-transformarea-schemei-de-compensare-a-accizei-in-mecanism-permanent-de-motorina---1582396">Agerpres</a> · <a href="https://www.omv.ro/downloads/2025/07/413d6aca-1995-6456-0b8a-f6e42a2885ce/Termeni%20si%20conditii%20generale_%20Card%20OMV_25.07.2025.pdf">Card OMV</a> · <a href="https://www.bp.com/ro_ro/romania/home/products-and-services/solutii-combustibil-pentru-flota/rambursarea-tva-ului.html">BP România</a> · <a href="https://www.bancatransilvania.ro/files/imm-recuperare-tva/brosura_taxback.pdf">Taxback (Banca Transilvania)</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Emitenții de carduri de combustibil: Eurowag (321.500 de camioane active, 330,1 mil. € venit net în 2025, raportat), UTA Edenred (accize în Belgia, Croația, Franța, Ungaria, Italia, Slovenia, Spania), E100, BP, Vialtis, Easytrip, DKV. Mulți plătesc rambursarea în avans și o leagă de card.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Rambursarea accizei e de ~108–200 € la 1.000 l, iar banii vin în câteva luni până la 2 ani: Italia 1–3 ani, Belgia 9–15 luni (raportat).</dd>
+    <dt>Prețuri</dt><dd>Marii jucători nu publică comisioanele. Cifrele găsite sunt vechi sau anecdotice: ~10% la recuperarea de TVA (Transcards, 2018; un agent belgian pe un forum), ~5% (K&amp;D, 2001).</dd>
+    <dt>Bariere</dt><dd>Pre-finanțarea cere capital, datele de tranzacție sunt la emitenții de carduri, fiecare țară cere acte proprii (număr fiscal, traduceri legalizate).</dd>
+    <dt>Verdict</dt><dd>Aglomerat: un jucător mic are loc doar ca agent local care aduce clienți unui emitent de carduri sau care curăță documentele.</dd></dl>
+    <p class="src"><a href="https://www.eurowag.com/company/press-releases/financial-result-2025">Eurowag</a> · <a href="https://web.uta.com/en/refund-service">UTA Edenred</a> · <a href="https://e100.eu/en/products/vat">E100</a> · <a href="https://www.vialtis.com/en/our-services/vat-refund/refund-rates-of-excise-duty">Vialtis</a> · <a href="https://www.dkv-mobility.com/en/newsroom/tax-refund-refuel-abroad-and-make-savings.html">DKV</a> · <a href="https://trans.info/ro/recuperare-acciza-combustibil-ue-471749">Trans.info</a> · <a href="https://trans.info/pl/zwrot-podatku-vat-i-akcyzy-przy-tankowaniu-77219">Trans.info (Transcards)</a> · <a href="https://archive.commercialmotor.com/article/12th-july-2001/12/vat-reclaim-offer-for-small-fleets">Commercial Motor (K&amp;D)</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Japonia nu există o schemă la care transportatorul să ceară el banii. Subvenția la combustibil se plătește rafinăriilor și importatorilor (37,2 ¥/l la motorină la începutul lui iunie 2026, raportat METI). Taxa provizorie pe motorină a fost eliminată de la 1 aprilie 2026. Fondul de sprijin al transportatorilor (~20 mld. ¥ pe an) merge la asociații, nu la firme. Pentru alte subvenții, birourile de 行政書士 (consultanți administrativi licențiați) fac dosare de la 200.000 ¥, cu comision de succes tipic de 10–15% (raportat). În Coreea, subvenția la motorina camioanelor se calculează automat din litrii raportați de benzinărie.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Nu am găsit o schemă de rambursare care să ceară dosar de la transportator.</dd>
+    <dt>Prețuri</dt><dd>10–15% comision pentru dosare de subvenții în Japonia (raportat).</dd>
+    <dt>Bariere</dt><dd>Limba, licența de 行政書士, lipsa nevoii de bază.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente: lipsește chiar mecanismul pe care s-ar construi serviciul, deci un jucător din România nu are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://www.enecho.meti.go.jp/about/special/johoteikyo/fuel_price_shien_2026.html">METI</a> · <a href="https://www.logi-today.com/939184">Logi-Today</a> · <a href="https://truck.or.jp/files/libs/8353/202503240952388461.pdf">Japan Trucking Association</a> · <a href="https://www.shigyo.co.jp/search_post/energy-subsidy/trackhojyokin/">サポート行政書士法人</a> · <a href="https://atsoho.com/blog/subsidy-daikou-hiyou-2026">atsoho (comisioane)</a> · <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1151/4-2-1-31/parsed/content.view.html">easylaw.go.kr (Coreea)</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> iei 60 de firme de transport cu 2–10 camioane dintr-un județ (registrul de licențe ARR, grupuri de transportatori, 2–3 contabili) și le oferi gratuit verificarea eligibilității și estimarea sumei pentru T2–T4 2026. Oferta fermă: 12% din suma încasată, cu depunerea pentru T4 până la 30 ianuarie 2027 (preț de testat). În paralel, întrebi în scris ARR dacă acceptă cereri depuse prin împuternicit.</p>
+    <p><strong>Ce măsori:</strong> câte firme eligibile n-au depus deloc sau doar parțial, câte trimit extrasele de card și borderourile, câte semnează contractul, suma medie estimată pe client.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 5 contracte din 60; majoritatea depun deja prin contabil, gratuit; ARR nu acceptă reprezentant; suma medie estimată sub ~5.000 lei pe client, adică sub ~600 lei comision (estimare).</p></div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Audit de cost AI („FinOps AI”) pentru firmele de software, plătit din economie</h2>
+  <p class="dek">Analiza facturilor de API AI (Anthropic, OpenAI, Google, Bedrock): cache expirat, model prea scump pentru sarcină, plafoane pe angajat și pe cheie, rutare spre modele mai ieftine. Cine plătește: firmele de software și agențiile care folosesc API-uri AI, printr-un procent din economia pe câteva luni. Vine din semnalele <a href="../editii/ed-2026-12-04.html#ai">„Cache-ul de 5 minute: 23% din factura Claude a agenților de cod se pierde pe pauze”</a> și „Bedrock Gateway” (02 · AI) și din a cincea mișcare a ediției.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Wonderful a lansat pe 2 noiembrie 2026 un AI Gateway cu monitorizare a costului pe departament și utilizator, plafoane și rutare spre cel mai ieftin model aprobat, cu un manager pentru România și Moldova; ținta e enterprise. Techsy.io publică în română ghiduri și un calculator de cost LLM, ca marketing pentru integrare. Consultanții cloud români vând optimizare generală. N-am găsit pe nimeni care să vândă explicit auditul de cost LLM pentru firme mici.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Doar 5,2% dintre firmele românești cu cel puțin 10 angajați foloseau AI în 2025, ultimul loc în UE, unde media e 20% (Eurostat). Sectorul IT are 195.929 de angajați și 17,7 mld. € cifră de afaceri, iar 96% din firme sunt microîntreprinderi (raportat, ANIS). N-am găsit date despre cât cheltuiesc firmele românești pe API-uri AI.</dd>
+    <dt>Prețuri</dt><dd>N-am găsit niciun preț public pentru un audit LLM în România. Exemplu: la o factură Claude de 2.000 $/lună folosită de agenți de cod, 23,1% pierdut pe cache înseamnă ~460 $/lună, iar 20% din economie timp de 6 luni aduce ~550 $ pe client (estimare).</dd>
+    <dt>Bariere</dt><dd>Clientul trebuie să-ți dea acces la facturi sau la chei. Facturile sunt mici. Cifra de 23,1% e măsurată doar pe agenți de cod, pe 30 de zile, de un vânzător de gateway.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu vinde auditul în română firmelor mici, dar adopția AI de 5,2% limitează serios numărul de clienți plătitori.</dd></dl>
+    <p class="src"><a href="https://www.wall-street.ro/articol/ai/wonderful-lanseaza-ai-gateway-solutie-pentru-gestionarea-eficienta-a-costurilor-ai">Wall-Street (Wonderful)</a> · <a href="https://techsy.io/ro/blog/ghid-monitorizare-costuri-llm">Techsy.io</a> · <a href="https://clutch.co/ro/it-services/cloud">Clutch (cloud RO)</a> · <a href="https://www.businessforum.ro/industry/20251211/romanian-companies-fall-behind-on-ai-usage-says-eurostat-2662">BusinessForum (Eurostat)</a> · <a href="https://cursdeguvernare.ro/studiu-anis-crestere-it-sector-contributie-pib.html">Curs de guvernare (ANIS)</a> · <a href="https://requesty.ai/blog/claude-5-minute-prompt-cache">Requesty (cache)</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Gateway-uri și unelte de cost: Requesty (Marea Britanie, 3 mil. $ strânși), OpenRouter (113 mil. $ Seria B, ~25 trilioane de tokeni pe săptămână, raportat), Langfuse (Berlin, cumpărat de ClickHouse în ianuarie 2026), Portkey (cumpărat de Palo Alto Networks, mai 2026), Helicone, LiteLLM (open source, gratuit), Vantage. Consultanța Version 1 vinde deja „FinOps for AI”, cu onorariu legat de economii.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>98% dintre practicienii FinOps gestionează deja cheltuieli AI, față de 31% acum doi ani, iar „FinOps for AI” e prioritatea nr. 1 (raportat, 1.192 de respondenți, FinOps Foundation).</dd>
+    <dt>Prețuri</dt><dd>Requesty: 5% peste prețul pe token. OpenRouter: 5,5% Standard, 8% Business, cu rutare în UE. Abonamente: vezi graficul. LiteLLM e gratuit dacă îl găzduiești singur.</dd>
+    <dt>Bariere</dt><dd>Consolidare rapidă (două achiziții în 2026), gateway-uri open-source gratuite, raportarea consumului inconsistentă între furnizori.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pentru produs. Un serviciu mic din Europa de Est are loc doar ca integrator sau auditor peste unelte existente, de pildă LiteLLM găzduit în UE.</dd></dl>
+    <div class="charts"><figure class="chart"><figcaption><strong>Cât costă o unealtă de cost și observabilitate LLM</strong><span>dolari pe lună, primul plan plătit, prețuri raportate</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Helicone Pro: 79 $/lună (Team: 799 $)"><span class="bl">Helicone</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">79 $</span></div><div class="bar" role="listitem" data-tip="Portkey Production: 49 $/lună (acum parte din Palo Alto Networks)"><span class="bl">Portkey</span><span class="bt"><i style="--v:62.0%"></i></span><span class="bv">49 $</span></div><div class="bar" role="listitem" data-tip="Vantage Pro: 30 $/lună, pentru cheltuieli urmărite de până la 7.500 $"><span class="bl">Vantage</span><span class="bt"><i style="--v:38.0%"></i></span><span class="bv">30 $</span></div><div class="bar" role="listitem" data-tip="Langfuse Core: 29 $/lună (Pro: 199 $)"><span class="bl">Langfuse</span><span class="bt"><i style="--v:36.7%"></i></span><span class="bv">29 $</span></div></div><p class="src">Surse: <a href="https://pricingsaas.com/companies/helicone">PricingSaaS (Helicone)</a>, <a href="https://www.issoh.co.jp/column/details/13818/">issoh (Portkey)</a>, <a href="https://vantage.sh/pricing">Vantage</a>, <a href="https://langfuse.com/pricing">Langfuse</a>. Prețuri raportate. LiteLLM e gratuit dacă e găzduit de client, iar Requesty și OpenRouter iau 5–8% din consum, fără abonament.</p></figure></div>
+    <p class="src"><a href="https://www.requesty.ai/pricing.md">Requesty (prețuri)</a> · <a href="https://www.requesty.ai/blog/requesty-raises-3m">Requesty (finanțare)</a> · <a href="https://openrouter.ai/pricing">OpenRouter</a> · <a href="https://siliconangle.com/2026/05/26/openrouter-raises-113m-bring-order-enterprise-ai-inference-routing/">SiliconANGLE (OpenRouter)</a> · <a href="https://www.invest-in.berlin/n/berlins-langfuse-joins-clickhouse/">Berlin Partner (Langfuse)</a> · <a href="https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-portkey-to-secure-ai-agents">Palo Alto Networks (Portkey)</a> · <a href="https://www.litellm.ai/pricing">LiteLLM</a> · <a href="https://www.version1.com/software-asset-management/gain-licensing-control-in-the-cloud/finops-for-ai/">Version 1</a> · <a href="https://www.linuxfoundation.org/press/state-of-finops-survey-ai-value-and-skills-top-priorities-as-finops-matures-across-technology-value-98-manage-ai-90-saas-64-licensing-48-data-center-1">Linux Foundation (State of FinOps)</a> · <a href="https://news.ycombinator.com/item?id=50167583">Hacker News</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>NEC cotomi Gateway (noiembrie 2026): rutare după confidențialitate și cost, compresie de prompt, mascarea datelor. GMO Pepabo „Lolipop! AI Gateway” (august 2026): 14 furnizori, rutare spre cel mai ieftin model, plată doar pe consum, în yeni. ManageAI: cost pe departament, utilizator și cheie, cu datele în regiunea AWS Tokyo. Marubeni „Maruchya”: platformă multi-model.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>N-am găsit date cantitative. Faptul că NEC, GMO și Marubeni au lansat produse în 2026 sugerează cerere reală (estimare calitativă).</dd>
+    <dt>Prețuri</dt><dd>NEC: de la 1.000.000 ¥/lună; ManageAI: 50.000 ¥/lună pentru firmele din pilot; Marubeni: 30.000, 80.000 sau 200.000 ¥/lună (raportat).</dd>
+    <dt>Bariere</dt><dd>Limba japoneză, distribuția prin integratorii locali (SIer), cerința ca datele să stea în Japonia, mărci locale de încredere.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: fără un partener SIer, un jucător din România sau UE nu are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://cloud.watch.impress.co.jp/docs/news/2153948.html">Impress (NEC)</a> · <a href="https://internet.watch.impress.co.jp/docs/news/2135724.html">Impress (GMO Pepabo)</a> · <a href="https://voix.jp/credit-cards/manageai-early-monitoring/">voix.jp (ManageAI)</a> · <a href="https://cloud.watch.impress.co.jp/docs/news/2116428.html">Impress (Marubeni)</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română: „Audit gratuit al facturii Claude sau OpenAI în 48 de ore; plătești 20% din economie timp de 6 luni, doar dacă economisim” (preț de testat). Trimiți 60 de mesaje pe LinkedIn către CTO-uri de firme de software și agenții din București și Cluj. Ceri doar exportul CSV de consum din consolă, fără chei API. Pentru primii 3 care acceptă faci auditul manual (cache expirat, model prea scump), cu LiteLLM sau Langfuse.</p>
+    <p><strong>Ce măsori:</strong> rata de răspuns, câte exporturi primești, factura lunară mediană, economia găsită în dolari și procente, câți semnează varianta plătită.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 exporturi din 60 de mesaje; factură mediană sub ~1.000 $/lună (comision prea mic, estimare); economie găsită sub 10%; niciun client dispus să plătească sau să pună un gateway în calea traficului.</p></div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 4 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din <a href="../editii/ed-2026-12-04.html">ediția nr. 20</a> după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și nu repetă ideile din analizele din <a href="an-2026-12-01.html">1 decembrie</a>, <a href="an-2026-11-28.html">28</a> și <a href="an-2026-11-25.html">25 noiembrie</a> (monitorizarea partenerilor în insolvență din ediție a fost lăsată deoparte, fiind apropiată de monitorul de parteneri inactivi analizat pe 28 noiembrie). Fiecare cifră are link la sursă. <strong>Verdicte:</strong> „loc liber” = n-am găsit pe nimeni care să facă exact asta pe piața respectivă; „loc pentru nișă sau diferențiere” = există jucători, dar un segment, o limbă sau un model de preț rămân neacoperite; „aglomerat” = mai mulți jucători serviți bine, la prețuri mici; „date insuficiente” = nu există destule surse sau lipsește chiar mecanismul pe care s-ar construi ideea. <strong>„Raportat”</strong> = cifră declarată de companie sau de sursă, neauditată. <strong>„Estimare”</strong> = calculul nostru, pornind de la cifrele citate. Prețurile propuse în testele de 7 zile sunt ipoteze, nu cifre din surse.</p>
+  <p>Limitări: proiectul de ordonanță pentru munca pe platforme nu e încă adoptat, iar textul final poate schimba obligațiile flotelor. Articolele Ziare.com și Newmoney citate în ediție n-au putut fi deschise (aprobare expirată); StartupCafe s-a deschis la a doua încercare, iar Adevărul confirmă detaliile. Advertorialul TVR despre recuperarea accizelor (tvrinfo.ro) a dat eroare de client de două ori, așa că nu știm cine promovează serviciul. Articolul Digi24 despre acciză și varianta AMP a articolului Gândul n-au putut fi deschise; am folosit varianta obișnuită a articolului Gândul. Datele despre cereri la compensarea motorinei sunt din T4 2025; cifre mai noi n-am găsit. Comisioanele de recuperare din UE sunt vechi sau anecdotice, pentru că marii jucători nu le publică. Articolele ITPro despre Bedrock Gateway și anunțul Hetzner n-au putut fi verificate (aprobare expirată), iar pagina de prețuri Portkey redirecționează către Palo Alto Networks; prețul Portkey vine de la o sursă terță. Comunicatul NEC a dat eroare și a fost înlocuit cu Impress. Pagina legislatiamuncii.manager.ro e blocată prin robots.txt, iar cursul PLN de pe curs-valutar-bnr.ro a cerut verificare anti-bot. Profit.ro blochează accesul automat. Pentru Japonia s-a căutat și în japoneză; numele și cifrele au fost traduse.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 1 cere validare de la un avocat de dreptul muncii, ideea 2 de la un consultant fiscal și de la ARR (depunerea prin împuternicit), iar la ideea 3 accesul la datele de consum ale clienților se face doar cu acordul lor scris și fără chei API.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+</div></div>
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
