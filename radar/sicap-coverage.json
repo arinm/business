@@ -2941,12 +2941,44 @@
     "note": "V2 incremental, first decisions for03DecSCN1182814 and02DecADV1560239; FGA old58 not rescored/counted despite newversion becauseactualfactorimpactunverified; AFM responsecontentnotverified."
   },
   "publication": {
-    "state": "prepared_not_yet_published",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-04-v2.html",
     "expected_base": "dfad1d1237049e29916cf97fcee45276a56b5bc9",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-04-v2.html",
-    "verification": "Pending commit/deploy/live. No complete source cursor advanced."
+    "verification": "Four committed files exact; both workflows successful; report, radar card and homepage introductory link matched live generated content. Coverage remains partial, no complete source cursor advanced.",
+    "report_commit": "a281ff9c88df25de634c458fe3d4ea96b856d657",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-04 08:26:55 UTC",
+    "workflows": [
+      {
+        "id": 47297476004,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/47297476004"
+      },
+      {
+        "id": 47297474698,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/47297474698"
+      }
+    ],
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "exact_generated_content": true,
+      "report_bytes": 29377,
+      "radar_index_bytes": 30544,
+      "homepage_bytes": 102416,
+      "checked_paths": [
+        "radar/sicap-2026-12-04-v2.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
