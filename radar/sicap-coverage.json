@@ -2735,12 +2735,44 @@
     "note": "First evaluations of three notices published03Dec. One first SKIP decision for02DecADV extension, original25Nov unread. Existing Adancata excluded. AFM new response listed, content/impact not established, not counted as new WATCH."
   },
   "publication": {
-    "state": "prepared_not_yet_published",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-04.html",
     "expected_base": "0526efc0f982145ba6f1b651667a2c2987715b9a",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-04.html",
-    "verification": "Pending commit/deploy/live verification. No source completeness cursor advanced."
+    "verification": "Four committed files exact; both Pages workflows successful; report, radar card and homepage introductory link matched generated live content. Source coverage remains partial; no complete cursor advanced.",
+    "report_commit": "21badebcb9e82f2f8f87fca970126ed2e071f99c",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-04 08:08:46 UTC",
+    "workflows": [
+      {
+        "id": 47294837527,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/47294837527"
+      },
+      {
+        "id": 47294836053,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/47294836053"
+      }
+    ],
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "exact_generated_content": true,
+      "report_bytes": 33196,
+      "radar_index_bytes": 30124,
+      "homepage_bytes": 102412,
+      "checked_paths": [
+        "radar/sicap-2026-12-04.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
