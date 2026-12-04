@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Bucharest",
-  "last_run_at": "2026-12-04T10:01:16+02:00",
-  "report": "radar/sicap-2026-12-04.html",
+  "last_run_at": "2026-12-04T10:21:04+02:00",
+  "report": "radar/sicap-2026-12-04-v2.html",
   "baseline": {
     "last_complete_before_initialization": null,
     "history": "unknown",
     "recovery_from": "2026-11-10T00:00:00+02:00",
     "older_active_gaps": "unknown lower bound; documented partial runs before 10 November and unaudited attachments/catalog/plans/awards in 10–13 November reports",
-    "previous_report": "radar/sicap-2026-12-03.html"
+    "previous_report": "radar/sicap-2026-12-04.html"
   },
   "rules": {
     "minimum_overlap_hours": 36,
@@ -54,9 +54,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "352/352 ID în lista comună; 4/4 pagini (100+100+100+52)",
       "observed_at": "2026-12-04T10:01:16+02:00",
@@ -96,7 +101,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Simplificate SCN",
@@ -112,7 +118,7 @@
         "cpv": null,
         "text": null
       },
-      "observed": "275 SCN din cele454 ID; aceleași5 pagini, fără însumare dublă.",
+      "observed": "Exact SCN1182814 filter:1/1row,1notice dossier selected sections. Prior metadata: 275 SCN din cele454 ID; aceleași5 pagini, fără însumare dublă.",
       "status": "Parțială",
       "last_complete_through": null,
       "outstanding": [
@@ -130,12 +136,17 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
       "current_run_checked": true,
-      "previous_observed_at": "2026-12-03T10:10:04+02:00",
-      "previous_observed": "Aceleași 352 ID; 0 SCN noi aprofundate",
-      "observed_at": "2026-12-04T10:01:16+02:00",
+      "previous_observed_at": "2026-12-04T10:01:16+02:00",
+      "previous_observed": "275 SCN din cele454 ID; aceleași5 pagini, fără însumare dublă.",
+      "observed_at": "2026-12-04T10:21:04+02:00",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-24T00:00:00+02:00",
@@ -167,12 +178,35 @@
           "to": "2026-12-03T10:10:04+02:00"
         },
         "observed_through": null,
-        "complete_metadata_for_stated_filter": true,
-        "observation_ended_at": "2026-12-04T10:01:16+02:00",
-        "continuous_through_not_claimed": true
+        "complete_metadata_for_stated_filter": false,
+        "observation_ended_at": "2026-12-04T10:21:04+02:00",
+        "continuous_through_not_claimed": true,
+        "prior_metadata_capture": {
+          "current_run_note": "275 SCN din cele454 ID; aceleași5 pagini, fără însumare dublă.",
+          "review_depth": "Doar două noi SCN aprofundate; restul dosarelor tech și istoricul rămân.",
+          "historical_metrics_reference": "run_history snapshots; all previous outstanding intervals retained",
+          "metadata_rows_read": 275,
+          "displayed_total": null,
+          "pages_read": 5,
+          "pages_total": 5,
+          "query_interval": {
+            "from": "2026-11-26T00:00:00+02:00",
+            "to": "2026-12-03T10:10:04+02:00"
+          },
+          "observed_through": null,
+          "complete_metadata_for_stated_filter": true,
+          "observation_ended_at": "2026-12-04T10:01:16+02:00",
+          "continuous_through_not_claimed": true
+        },
+        "current_v2_rows": 1,
+        "current_v2_total": 1
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
+      "current_run_note": "Exact SCN1182814 filter:1/1row,1notice dossier selected sections.",
+      "v2_filters": [
+        "number=SCN1182814; alltypes/no dates/noCPV"
+      ]
     },
     {
       "section": "Invitații RFQ",
@@ -206,9 +240,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "0 rânduri afișate în filtrul RFQ separat",
@@ -248,7 +287,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Invitații SAD / RFD",
@@ -282,9 +322,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "9/9 ID; 2/2 pagini (5+4)",
@@ -324,7 +369,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "SAD — sisteme",
@@ -358,9 +404,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "91/91 ID; 1/1 pagină de 100",
@@ -400,7 +451,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/sad/sadList/1"
+      "source_url": "https://www.e-licitatie.ro/pub/sad/sadList/1",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Publicitate ADV",
@@ -416,7 +468,7 @@
         "cpv": null,
         "text": null
       },
-      "observed": "904 ID distincte; 10/10 pagini (100×9+4); total inițial903, apoi904.",
+      "observed": "Exact ADV1558513 andADV1560239 filters:1/1row each; two current detailpages. Prior metadata: 904 ID distincte; 10/10 pagini (100×9+4); total inițial903, apoi904.",
       "status": "Parțială",
       "last_complete_through": null,
       "outstanding": [
@@ -434,12 +486,17 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
       "current_run_checked": true,
-      "observed_at": "2026-12-04T10:01:16+02:00",
-      "previous_observed_at": "2026-12-03T10:10:04+02:00",
-      "previous_observed": "694/694 ID; 7/7 pagini (100×6+94)",
+      "observed_at": "2026-12-04T10:21:04+02:00",
+      "previous_observed_at": "2026-12-04T10:01:16+02:00",
+      "previous_observed": "904 ID distincte; 10/10 pagini (100×9+4); total inițial903, apoi904.",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-24T00:00:00+02:00",
@@ -471,12 +528,36 @@
           "to": "2026-12-03T10:10:04+02:00"
         },
         "observed_through": null,
-        "complete_metadata_for_stated_filter": true,
-        "observation_ended_at": "2026-12-04T10:01:16+02:00",
-        "continuous_through_not_claimed": true
+        "complete_metadata_for_stated_filter": false,
+        "observation_ended_at": "2026-12-04T10:21:04+02:00",
+        "continuous_through_not_claimed": true,
+        "prior_metadata_capture": {
+          "current_run_note": "904 ID distincte; 10/10 pagini (100×9+4); total inițial903, apoi904.",
+          "review_depth": "Dosare și versiuni de anunț, inclusiv FGA HR SaaS, INS antivirus, MAI PKI; schimbări ulterioare capturii.",
+          "historical_metrics_reference": "run_history snapshots; all previous outstanding intervals retained",
+          "metadata_rows_read": 904,
+          "displayed_total": 904,
+          "pages_read": 10,
+          "pages_total": 10,
+          "query_interval": {
+            "from": "2026-11-26T00:00:00+02:00",
+            "to": "2026-12-03T10:10:04+02:00"
+          },
+          "observed_through": null,
+          "complete_metadata_for_stated_filter": true,
+          "observation_ended_at": "2026-12-04T10:01:16+02:00",
+          "continuous_through_not_claimed": true
+        },
+        "current_v2_rows": 2,
+        "current_v2_total": 2
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/adv-notices/list/1"
+      "source_url": "https://www.e-licitatie.ro/pub/adv-notices/list/1",
+      "current_run_note": "Exact ADV1558513 andADV1560239 filters:1/1row each; two current detailpages.",
+      "v2_filters": [
+        "number=ADV1558513;publication>=29Nov2026",
+        "number=ADV1560239;publication>=29Nov2026"
+      ]
     },
     {
       "section": "Schimbări CN eForms",
@@ -510,9 +591,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "98/98 SCH; 1/1 pagină de 100",
@@ -552,7 +638,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/change-notices/list/2/1"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/change-notices/list/2/1",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Erate clasice",
@@ -586,9 +673,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "0 rezultate afișate după aplicarea și validarea intervalului",
@@ -628,7 +720,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/e-notices"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/e-notices",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Clarificări și documente",
@@ -644,7 +737,7 @@
         "cpv": null,
         "text": null
       },
-      "observed": "RAR web, RAR cloud, CNSC, Adâncata și AFM;3 PDF-uri descărcate, secțiuni selectate citite.",
+      "observed": "AFM/00009 retry25s; separately openedfile returnedHTTP500; FGA v2DOCX download25stimeout; SecureBrowser fisa/CS/contract andMAIPKI CS downloaded. Prior metadata: RAR web, RAR cloud, CNSC, Adâncata și AFM;3 PDF-uri descărcate, secțiuni selectate citite.",
       "status": "Parțială",
       "last_complete_through": null,
       "outstanding": [
@@ -662,12 +755,17 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
       "current_run_checked": true,
-      "previous_observed_at": "2026-12-03T10:10:04+02:00",
-      "previous_observed": "Zetea: fișă 16p, CS 72p scan/OCR, contract; ROCT: anunț/SCH; Adâncata: pagină",
-      "observed_at": "2026-12-04T10:01:16+02:00",
+      "previous_observed_at": "2026-12-04T10:01:16+02:00",
+      "previous_observed": "RAR web, RAR cloud, CNSC, Adâncata și AFM;3 PDF-uri descărcate, secțiuni selectate citite.",
+      "observed_at": "2026-12-04T10:21:04+02:00",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-24T00:00:00+02:00",
@@ -696,11 +794,33 @@
         "pages_total": null,
         "complete_metadata_for_stated_filter": false,
         "observed_through": null,
-        "observation_ended_at": "2026-12-04T10:01:16+02:00",
-        "continuous_through_not_claimed": true
+        "observation_ended_at": "2026-12-04T10:21:04+02:00",
+        "continuous_through_not_claimed": true,
+        "prior_metadata_capture": {
+          "current_run_note": "RAR web, RAR cloud, CNSC, Adâncata și AFM;3 PDF-uri descărcate, secțiuni selectate citite.",
+          "review_depth": "RAR web fișă timeout; RAR cloud CS/contract timeout; AFM răspuns03.12 timeout; CNSC contract și restul CS207p neauditate; toate celelalte dosare.",
+          "historical_metrics_reference": "run_history snapshots; all previous outstanding intervals retained",
+          "metadata_rows_read": null,
+          "displayed_total": null,
+          "pages_read": null,
+          "pages_total": null,
+          "complete_metadata_for_stated_filter": false,
+          "observed_through": null,
+          "observation_ended_at": "2026-12-04T10:01:16+02:00",
+          "continuous_through_not_claimed": true
+        },
+        "current_v2_rows": null,
+        "current_v2_total": null
       },
       "observed_date": "2026-12-04",
-      "source_url": null
+      "source_url": null,
+      "current_run_note": "AFM/00009 retry25s; separately openedfile returnedHTTP500; FGA v2DOCX download25stimeout; SecureBrowser fisa/CS/contract andMAIPKI CS downloaded.",
+      "v2_filters": [
+        "SCN1182637/00009",
+        "ADV1558513 updateddocument",
+        "SCN1182814 fisa/CS/contract",
+        "ADV1560239 CS"
+      ]
     },
     {
       "section": "Consultări de piață",
@@ -734,9 +854,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "376/376 ID; 4/4 pagini (100+100+100+76)",
       "observed_at": "2026-12-04T10:01:16+02:00",
@@ -776,7 +901,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/mc-notices/list/1"
+      "source_url": "https://www.e-licitatie.ro/pub/mc-notices/list/1",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Intenții",
@@ -810,9 +936,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "9/9 rânduri afișate și parcurse",
@@ -852,7 +983,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/pi-notices"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/pi-notices",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Planuri publice",
@@ -886,9 +1018,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "235/235 ID în captura finală; încărcare continuă până la capăt; 0 poziții auditate",
@@ -929,7 +1066,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/acquisition-plans"
+      "source_url": "https://www.e-licitatie.ro/pub/acquisition-plans",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Catalog / achiziții directe",
@@ -963,9 +1101,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "Software: 8/8 ID, 2/2 pagini (5+3); cloud: 1/1 rând",
@@ -1006,7 +1149,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/direct-acquisitions/list/1"
+      "source_url": "https://www.e-licitatie.ro/pub/direct-acquisitions/list/1",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     },
     {
       "section": "Atribuiri",
@@ -1040,9 +1184,14 @@
           "from": null,
           "to": "2026-11-09T23:59:59+02:00",
           "work": "Istoric necunoscut, limită inferioară necunoscută; nu este închis prin publicare."
+        },
+        {
+          "from": "2026-12-04T10:01:16+02:00",
+          "to": "2026-12-04T10:21:04+02:00",
+          "work": "Actualizări după capturile ediției inițiale; v2 nu închide acest interval pentru întreaga secțiune."
         }
       ],
-      "current_run_checked": true,
+      "current_run_checked": false,
       "observed_at": "2026-12-04T10:01:16+02:00",
       "previous_observed_at": "2026-12-03T10:10:04+02:00",
       "previous_observed": "42/42 ID; 1/1 pagină de 100; 1 anulare aprofundată",
@@ -1082,7 +1231,8 @@
         "continuous_through_not_claimed": true
       },
       "observed_date": "2026-12-04",
-      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-award-notices/list/3/1"
+      "source_url": "https://www.e-licitatie.ro/pub/notices/contract-award-notices/list/3/1",
+      "current_run_note": "V2 recovery: broad list not repeated; prior04Dec10:01metadata retained without advancing coverage."
     }
   ],
   "decision_records": [
@@ -1867,6 +2017,59 @@
       "source_report": "radar/sicap-2026-12-04.html",
       "kind": "first_decision_in_feed",
       "review_depth": "Extension/clarification notice read. Original ADV1559550 of25Nov and signed consolidated response not audited; old deadline not reconstructed."
+    },
+    {
+      "notice": "SCN1182814",
+      "lot": null,
+      "url": "https://www.e-licitatie.ro/pub/notices/simplified-notice/v2/view/100248142",
+      "authority": "REGISTRUL AUTO ROMAN - R.A.",
+      "object": "Licențe Secure Enterprise Browser;1000utilizatori/24luni",
+      "score": 46,
+      "verdict": "WATCH",
+      "components": [
+        18,
+        9,
+        7,
+        8,
+        2,
+        1,
+        1
+      ],
+      "value_without_vat": 690000,
+      "currency": "RON",
+      "published_at": "2026-12-03T09:10:00+02:00",
+      "deadline": "2026-12-14T15:00:00+02:00",
+      "clarification_date_derived": "2026-12-08",
+      "reported_at": "2026-12-04T10:21:04+02:00",
+      "source_report": "radar/sicap-2026-12-04-v2.html",
+      "kind": "first_decision_backlog_recovery",
+      "review_depth": "Notice and fisa read; CS25pages OCR generated, selected sections reviewed; contract selected scope/payment/guarantee/liability clauses reviewed; forms and full25-page audit remain."
+    },
+    {
+      "notice": "ADV1560239",
+      "lot": null,
+      "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100749961",
+      "authority": "MINISTERUL AFACERILOR INTERNE",
+      "object": "Upgrade3perpetualcertSAFECAlicenses forRO Wallet",
+      "score": 31,
+      "verdict": "SKIP",
+      "components": [
+        12,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "value_without_vat": 261700,
+      "currency": "RON",
+      "published_at": "2026-12-02T14:59:00+02:00",
+      "deadline": "2026-12-07T12:00:00+02:00",
+      "reported_at": "2026-12-04T10:21:04+02:00",
+      "source_report": "radar/sicap-2026-12-04-v2.html",
+      "kind": "first_decision_backlog_recovery",
+      "review_depth": "Notice and full2-page scanned CS read using OCR and both pages visually verified; no separate finalcontract available in readpage."
     }
   ],
   "backlog_candidates": [
@@ -2519,11 +2722,14 @@
       "value_metadata": 690000,
       "currency": "RON",
       "deadline_metadata": "2026-12-14T15:00:00+02:00",
-      "url": null,
+      "url": "https://www.e-licitatie.ro/pub/notices/simplified-notice/v2/view/100248142",
       "observed_at": "2026-12-03T10:10:04+02:00",
-      "review_depth": "list_metadata_only",
-      "status": "unscored_pending_exact_page_and_documents",
-      "not_counted_as_opportunity": true
+      "review_depth": "Notice and fisa read; CS25pages OCR generated, selected sections reviewed; contract selected scope/payment/guarantee/liability clauses reviewed; forms and full25-page audit remain.",
+      "status": "first_decision_reported",
+      "not_counted_as_opportunity": false,
+      "score": 46,
+      "verdict": "WATCH",
+      "source_report": "radar/sicap-2026-12-04-v2.html"
     },
     {
       "notice": "SCN1182820",
@@ -2610,11 +2816,14 @@
       "value_metadata": 261700,
       "currency": "RON",
       "deadline_metadata": "2026-12-07T12:00:00+02:00",
-      "url": null,
+      "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100749961",
       "observed_at": "2026-12-03T10:10:04+02:00",
-      "review_depth": "list_metadata_only",
-      "status": "unscored_pending_exact_page_and_documents",
-      "not_counted_as_opportunity": true
+      "review_depth": "Notice and full2-page scanned CS read using OCR and both pages visually verified; no separate finalcontract available in readpage.",
+      "status": "first_decision_reported",
+      "not_counted_as_opportunity": false,
+      "score": 31,
+      "verdict": "SKIP",
+      "source_report": "radar/sicap-2026-12-04-v2.html"
     },
     {
       "notice": "ADV1560214",
@@ -2645,8 +2854,8 @@
       "deadline_metadata": "2026-12-09T23:59:00+02:00",
       "value_metadata": 213868,
       "currency": "RON",
-      "url": null,
-      "status": "unscored_pending_exact_page_and_documents",
+      "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100750253",
+      "status": "existing_notice_new_version_P3_2_content_not_verified",
       "observed_at": "2026-12-04T10:01:16+02:00",
       "review_depth": "list_metadata_only",
       "not_counted_as_opportunity": true
@@ -2714,65 +2923,30 @@
   ],
   "counts": {
     "hot_new_announcements": 0,
-    "watch_new_announcements": 3,
+    "watch_new_announcements": 1,
     "watch_changed_old_announcements": 0,
-    "watch_new_or_changed_evaluations": 3,
-    "skip_new_announcements": 0,
-    "skip_first_evaluation_of_change_notice": 1,
+    "watch_new_or_changed_evaluations": 1,
+    "skip_new_announcements": 1,
     "watch_estimated_by_currency_ex_VAT": {
-      "RON": 16383651.15
+      "RON": 690000
     },
     "new_pipeline_verified": 0,
     "new_intelligence_awards_verified": 0,
-    "metadata_common_unique": 454,
-    "metadata_ADV_unique": 904,
-    "metadata_SCH_CN_unique": 139,
-    "metadata_MC_unique": 361,
-    "metadata_SAD_unique": 91,
-    "metadata_PI_unique": 5,
-    "metadata_plans_unique": 179,
-    "metadata_awards_software_unique": 39,
-    "note": "First evaluations of three notices published03Dec. One first SKIP decision for02DecADV extension, original25Nov unread. Existing Adancata excluded. AFM new response listed, content/impact not established, not counted as new WATCH."
+    "prior_report": "radar/sicap-2026-12-04.html",
+    "not_repeated_unchanged_watch": [
+      "SCN1182825",
+      "SCN1182839",
+      "CN1098851"
+    ],
+    "note": "V2 incremental, first decisions for03DecSCN1182814 and02DecADV1560239; FGA old58 not rescored/counted despite newversion becauseactualfactorimpactunverified; AFM responsecontentnotverified."
   },
   "publication": {
-    "state": "published_commit_deploy_and_live_verified",
+    "state": "prepared_not_yet_published",
     "branch": "main",
-    "report": "radar/sicap-2026-12-04.html",
-    "expected_base": "0526efc0f982145ba6f1b651667a2c2987715b9a",
-    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-04.html",
-    "verification": "Four committed files exact; both Pages workflows successful; report, radar card and homepage introductory link matched generated live content. Source coverage remains partial; no complete cursor advanced.",
-    "report_commit": "21badebcb9e82f2f8f87fca970126ed2e071f99c",
-    "commit_files_verified_exact": true,
-    "verified_at_utc": "2026-12-04 08:08:46 UTC",
-    "workflows": [
-      {
-        "id": 47294837527,
-        "name": "Deploy site to GitHub Pages",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/arinm/business/actions/runs/47294837527"
-      },
-      {
-        "id": 47294836053,
-        "name": "pages build and deployment",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/arinm/business/actions/runs/47294836053"
-      }
-    ],
-    "live_verification": {
-      "status": "verified",
-      "http_status": 200,
-      "exact_generated_content": true,
-      "report_bytes": 33196,
-      "radar_index_bytes": 30124,
-      "homepage_bytes": 102412,
-      "checked_paths": [
-        "radar/sicap-2026-12-04.html",
-        "radar/index.html",
-        "index.html"
-      ]
-    }
+    "report": "radar/sicap-2026-12-04-v2.html",
+    "expected_base": "dfad1d1237049e29916cf97fcee45276a56b5bc9",
+    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-04-v2.html",
+    "verification": "Pending commit/deploy/live. No complete source cursor advanced."
   },
   "run_history": [
     {
@@ -11008,6 +11182,38 @@
           "outstanding": "Câștigători și loturi neaprofundate azi; alte CPV/text; nu se interpretează automat fiecare rând drept atribuire, există și anulări."
         }
       ]
+    },
+    {
+      "run_at": "2026-12-04T10:21:04+02:00",
+      "report": "radar/sicap-2026-12-04-v2.html",
+      "status": "partial_targeted_backlog_recovery",
+      "no_complete_cursor_advanced": true,
+      "watch_evaluations": [
+        {
+          "notice": "SCN1182814",
+          "score": 46
+        }
+      ],
+      "skip_evaluations": [
+        {
+          "notice": "ADV1560239",
+          "score": 31
+        }
+      ],
+      "new_documents_read": [
+        "SCN1182814 fisa,selectedCS25pOCR,selectedcontract",
+        "ADV1560239 complete2pagesCS/OCR+visual"
+      ],
+      "partial_documents": [
+        "FGA v2DOCX timeout25s",
+        "AFM/00009 timeout25s+visibleHTTP500"
+      ],
+      "broad_metadata_reference": "radar/sicap-2026-12-04.html; same-day counts retained; not fresh v2 captures",
+      "complete_current_v2_filtered_rows": {
+        "SCN1182814": 1,
+        "ADV1558513": 1,
+        "ADV1560239": 1
+      }
     }
   ],
   "intelligence_records": [
@@ -11364,18 +11570,37 @@
       "observed_at": "2026-12-04T10:01:16+02:00",
       "impact": "unconfirmed_download_timeout15s",
       "classification_change": false
+    },
+    {
+      "notice": "ADV1558513",
+      "lot": null,
+      "previous_url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100747850",
+      "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100750253",
+      "published_at": "2026-12-03T15:39:00+02:00",
+      "observed_at": "2026-12-04T10:21:04+02:00",
+      "change_verified": "Anuntul declara versiune dupa clarificari, numaiP3.2evidentiat; deadline09Dec23:59unchanged; amountEUR40000.",
+      "impact": "Updateddocumentnotrecovered25stimeout; actualP3.2wording and scoring impactunconfirmed; historicWATCH58notrescored,nopromotion",
+      "not_new_opportunity": true
+    },
+    {
+      "notice": "SCN1182637",
+      "url": "https://www.e-licitatie.ro/pub/notices/simplified-notice/v2/view/100247920",
+      "observed_at": "2026-12-04T10:21:04+02:00",
+      "change_verified": "previouslylisted/00009retry25sfailed; actualfiletabvisiblegenericerrorHTTP500",
+      "impact": "unconfirmed; not newWATCH"
     }
   ],
   "observation_window": {
     "minimum_required_from": "2026-11-27T00:00:00+02:00",
     "actual_common_filter_from": "2026-11-26T00:00:00+02:00",
-    "to": "2026-12-04T10:01:16+02:00",
+    "to": "2026-12-04T10:21:04+02:00",
     "complete": false,
     "oldest_documented_recovery_from": "2026-11-10T00:00:00+02:00",
     "older_history": "unknown lower bound; all old unclosed documents/active gaps remain",
     "overlap_hours_required": 36,
     "no_complete_cursor_advanced": true,
-    "note": "Observations sampled during09:38–10:01 Europe/Bucharest; to is run closing time, not continuous source coverage."
+    "note": "Observations sampled during09:38–10:01 Europe/Bucharest; to is run closing time, not continuous source coverage.",
+    "current_v2": "Targeted backlog recovery afterinitial04Decedition; broad26Nov–04Decmetadata retained frominitialreport; not rerun continuously."
   },
   "urgent_rechecks": {
     "as_of": "2026-12-04T10:01:16+02:00",
