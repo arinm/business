@@ -1,5 +1,36 @@
 [
   {
+    "slug": "resale-ledger-ro",
+    "title": "Resale Ledger RO",
+    "score": 76,
+    "status": "Pre-sell evidence dossier",
+    "aliases": [
+      "DAC7 seller ledger",
+      "Vinted evidence",
+      "OLX provenance",
+      "second-hand dosar"
+    ],
+    "buyer": "Vânzător persoană fizică cu 25–100 tranzacții/an pe cel puțin două platforme și documente de proveniență împrăștiate.",
+    "problem": "Rapoartele platformelor arată tranzacții și încasări, dar nu reunesc proveniența, costul, comisioanele și documentele necesare unei explicații coerente.",
+    "wedge": "Organizer multi-platformă cu OCR confirmat de om și export PDF/ZIP pentru contabil; fără consultanță fiscală sau depunere.",
+    "test": "Exemplu manual Dosar DAC7 2026 la 79 lei către 20 de vânzători și trei comunități.",
+    "gate": "Minimum trei plăți reale în 48h înainte de cod; altfel închide ideea.",
+    "risk": "WTP mic, frecvență anuală, rapoarte native mai bune și risc de a fi confundat cu consultanță fiscală.",
+    "next": "Trei plăți la 79 lei pe dosar manual",
+    "related": [
+      "radar/oportunitati-2026-12-05.html"
+    ],
+    "tags": [
+      "DAC7",
+      "Vinted",
+      "OLX",
+      "second-hand",
+      "consumer evidence",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-05"
+  },
+  {
     "slug": "accounting-practice-risk-queue",
     "title": "Accounting Practice Risk Queue + e-TVA Explainability",
     "score": 74,
