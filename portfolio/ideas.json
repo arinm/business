@@ -3,7 +3,7 @@
     "slug": "resale-ledger-ro",
     "title": "Resale Ledger RO",
     "score": 76,
-    "status": "Pre-sell evidence dossier",
+    "status": "Active — gate plătit până la 7 decembrie",
     "aliases": [
       "DAC7 seller ledger",
       "Vinted evidence",
@@ -28,13 +28,14 @@
       "consumer evidence",
       "Romania"
     ],
-    "scoreDate": "2026-12-05"
+    "scoreDate": "2026-12-05",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "accounting-practice-risk-queue",
     "title": "Accounting Practice Risk Queue + e-TVA Explainability",
     "score": 74,
-    "status": "Validate with accounting practice",
+    "status": "Active — date reale + pilot plătit",
     "aliases": [
       "e-TVA explainability",
       "P300ETVA D300",
@@ -62,13 +63,14 @@
       "ANAF",
       "Romania"
     ],
-    "scoreDate": "2026-11-20"
+    "scoreDate": "2026-11-20",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "returguard-ro-cee",
     "title": "ReturGuard RO/CEE",
     "score": 65,
-    "status": "Paused after unproven 3 Dec gate",
+    "status": "Pause — gate ratat",
     "aliases": [
       "chargeback evidence",
       "friendly fraud",
@@ -96,13 +98,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "wound-handoff-ro",
     "title": "Wound Handoff RO",
     "score": 62,
-    "status": "Clinical validation missing",
+    "status": "Watch în afara Top 10",
     "aliases": [
       "wound documentation",
       "home care handoff",
@@ -127,13 +130,14 @@
       "handoff",
       "Romania"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "bioaudio-evidence-pack",
     "title": "BioAudio Evidence Pack",
     "score": 58,
-    "status": "Watch after unproven gate",
+    "status": "Watch în afara Top 10",
     "aliases": [
       "biodiversity audio",
       "environmental evidence",
@@ -158,7 +162,8 @@
       "environmental evidence",
       "Europe"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "supplier-evidence-pack-ro-cee",
@@ -198,7 +203,7 @@
     "slug": "handoverchain",
     "title": "HandoverChain",
     "score": 69,
-    "status": "Watch after unproven gate",
+    "status": "Watch — gate inspector",
     "aliases": [
       "apartament nou",
       "snagging",
@@ -224,7 +229,8 @@
       "garantie",
       "Romania"
     ],
-    "scoreDate": "2026-12-01"
+    "scoreDate": "2026-12-01",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "visitproof-horeca",
@@ -361,7 +367,7 @@
     "slug": "pid-bridge-eu",
     "title": "PID Bridge EU",
     "score": 63,
-    "status": "Watchlist; feed before build",
+    "status": "Watch — feed real",
     "aliases": [
       "M-PID",
       "NS-PID",
@@ -394,13 +400,14 @@
       "Romania",
       "EU"
     ],
-    "scoreDate": "2026-11-29"
+    "scoreDate": "2026-11-29",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "bilet-clar",
     "title": "Bilet Clar",
     "score": 68,
-    "status": "Sell pilot before build",
+    "status": "Watch — pilot clinic",
     "aliases": [
       "externare accesibilă",
       "discharge instructions",
@@ -428,7 +435,8 @@
       "Romania",
       "QR"
     ],
-    "scoreDate": "2026-11-23"
+    "scoreDate": "2026-11-23",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "grija-la-telefon",
@@ -804,7 +812,7 @@
     "slug": "made-in-eu-preflight",
     "title": "Made-in-EU Local-Content Preflight",
     "score": 68,
-    "status": "Watch / validate buyer",
+    "status": "Watch — BOM + buyer",
     "aliases": [
       "Made in EU",
       "local content",
@@ -831,7 +839,8 @@
       "Made in EU",
       "CEE"
     ],
-    "scoreDate": "2026-11-28"
+    "scoreDate": "2026-11-28",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "kidspass",
@@ -898,7 +907,8 @@
       "capacitate",
       "ATR"
     ],
-    "scoreDate": "2026-11-25"
+    "scoreDate": "2026-11-25",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "saft-deadline-monitor",
@@ -1022,7 +1032,7 @@
     "slug": "accessibility-remediation-sprint",
     "title": "Accessibility Remediation Sprint RO/UE",
     "score": 70,
-    "status": "Sell service first",
+    "status": "Pause — fără buyer proof recent",
     "aliases": [
       "WCAG",
       "EAA",
@@ -1048,7 +1058,8 @@
       "agenții",
       "ecommerce"
     ],
-    "scoreDate": "2026-11-20"
+    "scoreDate": "2026-11-20",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "mostenire-fara-drumuri",
@@ -1084,8 +1095,8 @@
   {
     "slug": "aquamark-intake-ro-cee",
     "title": "AquaMark Intake RO/CEE",
-    "score": 80,
-    "status": "Pre-sell DWD readiness audit",
+    "score": 68,
+    "status": "Pause — gate ratat",
     "aliases": [
       "DWD Article 11",
       "2024/370",
@@ -1110,13 +1121,14 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-05",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "siteproof-ro-cee",
     "title": "SiteProof RO/CEE",
-    "score": 78,
-    "status": "Sell one evidence pack first",
+    "score": 70,
+    "status": "Pause — gate ratat",
     "aliases": [
       "construction progress evidence",
       "șantier dovezi",
@@ -1138,13 +1150,14 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-05",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "authorroute-ro",
     "title": "AuthorRoute RO",
-    "score": 77,
-    "status": "Pre-sell publishing preflight",
+    "score": 60,
+    "status": "Pause — gate ratat",
     "aliases": [
       "EPUB română",
       "KDP Romanian",
@@ -1166,13 +1179,14 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-05",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "auditevidence-lite",
     "title": "AuditEvidence Lite",
     "score": 72,
-    "status": "Validate paid pilot",
+    "status": "Active — pilot plătit",
     "aliases": [
       "audit evidence",
       "control evidence",
@@ -1194,13 +1208,14 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "ai-exit-vault",
     "title": "AI Exit Vault",
     "score": 72,
-    "status": "Validate episodic WTP",
+    "status": "Watch — WTP episodic",
     "aliases": [
       "AI data export",
       "ChatGPT export",
@@ -1222,13 +1237,14 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "cellproof",
     "title": "CellProof",
     "score": 69,
-    "status": "Integrator validation first",
+    "status": "Watch — acces industrial",
     "aliases": [
       "robot cell handoff",
       "production evidence",
@@ -1250,13 +1266,14 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "reel2routine-ro",
     "title": "Reel2Routine RO",
     "score": 66,
-    "status": "Paid consumer test only",
+    "status": "Watch — test consumer plătit",
     "aliases": [
       "reel workout",
       "fitness routine import",
@@ -1278,7 +1295,8 @@
     "related": [
       "radar/oportunitati-2026-12-03.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-03",
+    "lastCommitteeReview": "2026-12-06"
   },
   {
     "slug": "claimproof-desk",
@@ -1307,5 +1325,37 @@
       "radar/oportunitati-2026-12-03.html"
     ],
     "scoreDate": "2026-12-03"
+  },
+  {
+    "slug": "agentready-action-map",
+    "title": "AgentReady Action Map",
+    "score": 73,
+    "status": "Signal — verify local agency buyer",
+    "aliases": [
+      "agent readiness audit",
+      "AX audit",
+      "agentic web audit",
+      "AI agent website"
+    ],
+    "buyer": "Agenție web/commerce care administrează site-uri cu checkout, booking sau formulare și vrea un serviciu nou facturabil.",
+    "problem": "Agenții AI pot descoperi un site, dar eșuează la autentificare, formulare, booking sau checkout; pierderea comercială locală nu este încă măsurată.",
+    "wedge": "Audit manual pe trei task-uri reale, replay și backlog remediabil de agenție; nu scanner SEO și nu promisiune de trafic.",
+    "test": "Un audit plătit la 390 EUR pentru o agenție, pe un site client, cu retest după remediere.",
+    "gate": "O agenție plătește 390 EUR și oferă un task comercial real în 7 zile; altfel rămâne semnal, fără build.",
+    "risk": "Ora oferă deja standard și ranker; cei 200.000 de utilizatori revendicați validează categoria, nu disponibilitatea de plată în România.",
+    "next": "Un audit plătit de o agenție",
+    "related": [
+      "radar/oportunitati-2026-12-05.html",
+      "radar/investment-committee-2026-12-06.html"
+    ],
+    "tags": [
+      "agentic web",
+      "agency",
+      "audit",
+      "checkout",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-05",
+    "lastCommitteeReview": "2026-12-06"
   }
 ]
