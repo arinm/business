@@ -1,5 +1,37 @@
 [
   {
+    "slug": "crypto-d212-preflight-ro",
+    "title": "Crypto D212 Preflight RO",
+    "score": 72,
+    "status": "Pre-sell with fiscal reviewer",
+    "aliases": [
+      "crypto tax Romania 2026",
+      "D212 crypto",
+      "DAC8 Romania",
+      "impozit criptomonede"
+    ],
+    "buyer": "Persoană fizică cu tranzacții pe două sau mai multe exchange-uri; secundar, cabinet contabil cu 10–50 dosare crypto.",
+    "problem": "Exporturile diferă, cota pentru 2026 este 16%, iar contribuabilul trebuie să reconcilieze tranzacțiile și excepțiile înainte de D212.",
+    "wedge": "Registru canonical multi-exchange, curs BNR, reguli versionate, excepții explicite și PDF/CSV pentru review; fără depunere automată.",
+    "test": "Landing cu raport fictiv Binance + Revolut și precomandă rambursabilă la 99 lei către 20 contabili și trei comunități.",
+    "gate": "Cinci precomenzi sau doi contabili cu minimum zece dosare fiecare, plus consultant fiscal partener.",
+    "risk": "Reguli ambigue, date financiare sensibile, concurenți globali și utilizare anuală sezonieră.",
+    "next": "Cinci precomenzi la 99 lei și reviewer fiscal",
+    "related": [
+      "radar/oportunitati-2026-12-07.html",
+      "businessradarclaude/analize/an-2026-12-07.html"
+    ],
+    "tags": [
+      "crypto",
+      "D212",
+      "DAC8",
+      "tax preflight",
+      "Romania",
+      "consumer finance"
+    ],
+    "scoreDate": "2026-12-07"
+  },
+  {
     "slug": "resale-ledger-ro",
     "title": "Resale Ledger RO",
     "score": 76,
