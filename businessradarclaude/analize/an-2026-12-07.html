@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 7 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 21 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Luni, 7 decembrie 2026</span><span>Ediția analizată: nr. 21</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 21, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-07.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e calculatorul de impozit cripto pentru Declarația unică: concurenții străini sunt prost adaptați la regulile românești, iar din martie 2027 ANAF primește datele de la exchange-uri. La EUDR și la ambalaje, simplificările UE au tăiat chiar obligația pe care s-ar fi vândut serviciul</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Trasabilitate EUDR pentru procesatorii de lemn: păstrarea numerelor de referință și depunerea declarațiilor pentru importuri</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO, estul UE)</b><span>Înregistrare și raportare EPR pentru ambalaje în mai multe țări UE, pentru magazinele online românești</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Calculator de impozit cripto 2026 pentru Declarația unică (D212), din exporturile de pe exchange-uri</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>EUDR:</strong> după simplificarea din decembrie 2025, operatorii din aval nu mai depun declarații de diligență. O fabrică de mobilă care cumpără cherestea românească doar păstrează numerele de referință, iar dacă e IMM nici nu se înregistrează. Pentru exploatatori există deja aplicația gratuită ASFOR. Rămân importatorii de lemn din Ucraina și Moldova și „dosarul EUDR” cerut de clienții din Vest. În UE piața e plină, cu produse de la 29 €/lună.</li>
+    <li><strong>Ambalaje (EPR):</strong> taxa pentru reprezentantul autorizat făcea 70–90% din costul unui mic vânzător transfrontalier, iar acordul din 1 decembrie o suspendă sub 1 tonă pe țară. Fișele de conformitate trec pe furnizori. Rămâne o nișă îngustă: înregistrare în română pe rutele spre Ungaria, Bulgaria și alte țări din est. Vestul e aglomerat, iar vânzătorii chinezi de pe Amazon sunt deja serviți ieftin.</li>
+    <li><strong>Cripto:</strong> doar 1.613 contribuabili au declarat venituri cripto pe 2024, deși ASF estimează deținătorii la aproape 15% din populație. Koinly și Kryptos încă arată cota de 10% în ghidurile pentru România. Cota pe 2026 e de 16%, cu pragul de 200/600 lei și CASS, iar DAC8 aduce datele exchange-urilor la ANAF. În UE și în Japonia piața e aglomerată și se consolidează.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Trasabilitate EUDR pentru procesatorii de lemn și fabricile de mobilă</h2>
+  <p class="dek">Software și serviciu care leagă numerele de declarație primite de la furnizori de produsele vândute, cu import din ERP și depunere în sistemul UE în numele firmelor mici. Cine plătește: fabricile de mobilă, procesatorii, exportatorii (estimarea ediției: 200–800 lei pe lună). Vine din semnalul <a href="../editii/ed-2026-12-07.html#ro-eu">„EUDR pe 30 decembrie: aplicație gratuită pentru lemnul brut, gol pentru procesatori”</a> (04 · Oportunități RO/UE) și din a treia mișcare a ediției.</p>
+
+  <div class="item"><h3>O corectură la premisă</h3>
+    <p>Regulamentul (UE) 2025/2650 a amânat și a simplificat EUDR. Operatorii mari și micii operatori care erau deja sub vechiul regulament al lemnului (EUTR) încep pe 30 decembrie 2026, ceilalți micro și mici operatori pe 30 iunie 2027. Mai important: <strong>operatorii din aval și comercianții nu mai depun declarații de diligență</strong>. Ei păstrează datele furnizorilor și transmit mai departe numerele de referință; doar „primul operator din aval” păstrează numerele, iar înregistrarea în sistemul informatic e cerută numai firmelor care nu sunt IMM. Comisia estimează că simplificarea scade costul anual de conformare cu ~75%, de la 8,1 la 2,0 mld. € (raportat). Consecința (interpretarea noastră, de confirmat cu un jurist): o fabrică de mobilă care cumpără cherestea din România nu depune DDS. Depunerea are valoare reală doar pentru exploatatori, deja serviți gratuit de ASFOR, și pentru importatorii de lemn din afara UE.</p>
+    <p class="src"><a href="https://data.consilium.europa.eu/doc/document/ST-8943-2026-INIT/en/pdf">Raportul Comisiei COM(2026)191</a> · <a href="https://www.jonesday.com/en/insights/2025/12/eu-deforestation-regulation-amendments-deferred-timelines-and-simplification-measures">Jones Day</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>ASFOR oferă gratuit aplicația dds.ipsv.ro: ia datele autorizației de exploatare din SUMAL, generează geolocația și trimite declarația în sistemul UE; e în test din 31 octombrie, iar consultanții ASFOR pot depune în numele membrilor. Consultanții mari (SGS, TÜV SÜD, Deloitte, EY, NNDKP) au oferte EUDR, fără prețuri publice. N-am găsit un modul EUDR public la ERP-urile locale (WinMentor, Charisma, SAGA) și nici un SaaS românesc dedicat.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>6.944 de firme de mobilă în 2025 (IBISWorld) și 66.302 angajați în 2024 (studiu APMR); exporturi de 2,45 mld. € mobilă și 1,8 mld. € produse din lemn în 2024; APMR are 373 de membri, din care 232 producători (raportat). Majoritatea fabricilor sunt însă operatori din aval, cu obligații minime după simplificare. Numărul firmelor pe CAEN 16 nu l-am putut obține.</dd>
+    <dt>Prețuri</dt><dd>Nu există prețuri publice în România. Ținta din ediție, 200–800 lei/lună, înseamnă ≈38–154 €/lună (estimare, la ~5,2 lei/€), în zona celor mai ieftine produse din UE.</dd>
+    <dt>Bariere</dt><dd>Alternativă gratuită pentru partea grea (lemnul brut). Obligațiile din aval sunt slabe, deci vânzarea se face pe frică, nu pe obligație legală. SUMAL nu are API public, iar WWF a cerut ca SUMAL să precompleteze declarațiile; dacă statul face asta, oferta e amenințată direct. Sectorul mobilei a pierdut 15% din angajați din 2021.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nu un software generic, ci (1) depunerea declarațiilor pentru importatorii de lemn din Ucraina, Moldova și Balcani, (2) „dosarul EUDR” pentru exportatorii de mobilă, cerut de clienții din Vest și (3) un registru simplu cu import din ERP.</dd></dl>
+    <p class="src"><a href="https://asfor.ro/2026/11/08/eudr-se-aplica-incepand-cu-30-decembrie-2026-asfor-sectorul-forestier-nu-poate-astepta-sumal-3-0/">ASFOR</a> · <a href="https://www.monitorulsv.ro/aplicatie-gratuita-dezvoltata-de-asfor-pentru-a-evita-blocarea-activitatii-forestierilor-si-ocoalelor-silvice-odata-cu-aplicarea-eudr/">Monitorul de Suceava</a> · <a href="https://wwf.ro/wp-content/uploads/2026/07/Adresa-WWF-despre-SUMAL-si-propuneri-pentru-interoperabilitate-Regulament-EUDR.pdf">WWF România</a> · <a href="https://www.sgs.com/en-ro/services/eu-deforestation-regulation-eudr-readiness-solution">SGS</a> · <a href="https://www.tuvsud.com/ro-ro/themes/corporate-sustainability/verificare-eudr">TÜV SÜD</a> · <a href="https://www.deloitte.com/ro/en/services/tax/services/eudr.html">Deloitte</a> · <a href="https://www.ibisworld.com/romania/industry/furniture-manufacturing/200051/">IBISWorld</a> · <a href="https://storage.concordia.ro/wp-uploads/2026/04/01125226/Studiu_Impact_APMR.pdf">Studiu APMR/Concordia</a> · <a href="https://economedia.ro/asociatia-producatorilor-de-mobila-din-romania-industria-mobilei-aduce-aproape-8-miliarde-de-lei-la-buget-dar-se-confrunta-cu-provocari-majore-scaderea-volumelor-vandute-reducerea-numarului-de-ang.html">Economedia</a> · <a href="https://hotnews.ro/industria-din-top-5-exporturi-care-se-stinge-discret-2125815">HotNews</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>osapiens (Series C de 100 mil. $ în ianuarie 2026, raportat), LiveEO TradeAware, Prewave, IntegrityNext, Coolset, cubemos (cu integrare ERP pentru industria lemnului), Sourcemap, Satelligence, Orbify (Polonia), plus produse ieftine pentru IMM-uri ca EUDRReady și Conphora. În Polonia, consultanții (Crowe) vând servicii, nu software.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>~2 mld. € pe an cost de conformare în UE după simplificare (raportat, Comisia).</dd>
+    <dt>Prețuri</dt><dd>De la 29 €/lună (EUDRReady Starter) la ~1.000 €/lună (Coolset enterprise, estimare din prețul anual); vezi graficul.</dd>
+    <dt>Bariere</dt><dd>Jucători finanțați cu sute de milioane și concurență chiar și în segmentul ieftin. Marea Britanie are propriul regim pentru „forest risk commodities”, încă în consultare până pe 17 ianuarie 2027.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Europa de Est e mai slab acoperită în limba locală și cu legături la registrele naționale, dar n-am găsit date de cerere care să arate loc liber.</dd></dl>
+    <p class="src"><a href="https://osapiens.com/eudr-for-sme/">osapiens</a> · <a href="https://polygon-one.com/en/article-eudr-software-comparison">Polygon One (comparație și finanțări)</a> · <a href="https://www.live-eo.com/tradeaware-pricing">LiveEO</a> · <a href="https://www.coolset.com/pricing">Coolset</a> · <a href="https://cubemos.com/en/blog/eudr-software-for-the-timber-industry">cubemos</a> · <a href="https://eudrready.eu/eudr-software-small-business/">EUDRReady</a> · <a href="https://www.crowe.com/pl/en-us/services/doradztwo-podatkowe/eudr-compliance-services-in-poland">Crowe Polonia</a> · <a href="https://www.lewissilkin.com/insights/2026/12/04/stamping-out-illegal-deforestation-the-uks-new-due-diligence-proposals-102ob7p">Lewis Silkin (UK)</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>Japonia are propria lege, Clean Wood (クリーンウッド法), modificată din aprilie 2025, care obligă importatorii și firmele din amonte să verifice legalitatea lemnului; Agenția Forestieră oferă gratuit un sistem web pentru verificare și transmiterea informațiilor. Pe EUDR, pentru exportatorii japonezi lucrează KPMG, EY și PwC. În Indonezia, TraceX (India) are pachete pentru exportatorii de lemn, cu date din sistemul național SVLK.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>816 firme înregistrate în sistemul Clean Wood la 31 martie 2026 (raportat, Cartea albă a Agenției Forestiere).</dd>
+    <dt>Prețuri</dt><dd>N-am găsit prețuri publice.</dd>
+    <dt>Bariere</dt><dd>Limba, încrederea câștigată prin case de comerț locale, sisteme de stat gratuite, dominația firmelor Big 4.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente, cu tendință spre aglomerat: o firmă mică din România nu are o șansă realistă acolo.</dd></dl>
+    <p class="src"><a href="https://www.rinya.maff.go.jp/j/kikaku/hakusyo/r7hakusyo_h/all/chap3_1_4.html">Cartea albă Rinya</a> · <a href="https://www.rinya.maff.go.jp/j/riyou/goho/clean-wood-system/index.html">Sistemul Clean Wood</a> · <a href="https://kpmg.com/jp/ja/home/services/advisory/sustainability-transformation/eudr-support.html">KPMG Japonia</a> · <a href="https://tracextech.com/eudr-dds/wood-exporters-indonesia/">TraceX</a> · <a href="https://efi.int/sites/default/files/2026-04/eudr-early-responses-in-producer-countries.pdf">EFI</a></p></div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Software EUDR în UE</strong><span>euro pe lună, prețul de pornire al fiecărui plan</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="PwC Deforestation Regulation Manager: de la 990 €/lună plus implementare (raportat)"><span class="bl">PwC</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">990 €</span></div><div class="bar" role="listitem" data-tip="LiveEO TradeAware Professional: 3.990 €/an, ≈333 €/lună (estimare)"><span class="bl">LiveEO*</span><span class="bt"><i style="--v:33.6%"></i></span><span class="bv">333 €</span></div><div class="bar" role="listitem" data-tip="Polygon One: de la 4.000 €/an, ≈333 €/lună (estimare)"><span class="bl">Polygon One*</span><span class="bt"><i style="--v:33.6%"></i></span><span class="bv">333 €</span></div><div class="bar" role="listitem" data-tip="EUDRReady Agency: 149 €/lună (raportat)"><span class="bl">EUDRReady Agency</span><span class="bt"><i style="--v:15.1%"></i></span><span class="bv">149 €</span></div><div class="bar" role="listitem" data-tip="Conphora: 129 €/lună plus 0,40 € pe produs (raportat)"><span class="bl">Conphora</span><span class="bt"><i style="--v:13.0%"></i></span><span class="bv">129 €</span></div><div class="bar" role="listitem" data-tip="EUDRReady Business: 79 €/lună (raportat)"><span class="bl">EUDRReady Business</span><span class="bt"><i style="--v:8.0%"></i></span><span class="bv">79 €</span></div><div class="bar" role="listitem" data-tip="EUDRReady Starter: 29 €/lună (raportat)"><span class="bl">EUDRReady Starter</span><span class="bt"><i style="--v:2.9%"></i></span><span class="bv">29 €</span></div></div><p class="src">Surse: <a href="https://eudrready.eu/eudr-software-small-business/">EUDRReady</a> (inclusiv Conphora), <a href="https://www.live-eo.com/tradeaware-pricing">LiveEO</a>, <a href="https://polygon-one.com/en/article-eudr-software-comparison">Polygon One</a> (inclusiv PwC). *Preț anual împărțit la 12, calculul redacției. Coolset enterprise (~12.000 €/an) lipsește din grafic ca să nu turtească barele.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română: „Dosar EUDR pentru exportatori de mobilă și importatori de lemn: verificăm furnizorii, păstrăm numerele de referință, depunem declarațiile pentru importuri”, cu un preț de pornire de testat (de exemplu 299 lei/lună) și un formular de programare. Scrii sau suni la ~40 de firme: 20 de exportatori de mobilă din lista APMR și 20 de importatori sau comercianți de lemn din Ucraina și Moldova. O singură întrebare de calificare: „V-a cerut vreun client din UE numere de referință sau un dosar EUDR?”</p>
+    <p><strong>Ce măsori:</strong> câți răspund „da” la întrebarea de calificare (prag orientativ: 30%), câte apeluri programezi (8 sau mai multe), câți acceptă un pilot plătit sau o scrisoare de intenție (3 sau mai mulți).</p>
+    <p><strong>Ce ar invalida ideea:</strong> exportatorii spun „trecem numărul pe factură” sau „folosim ASFOR”; importatorii sunt deja serviți de broker, vamă sau clientul din Vest; clienții din UE nu cer mai mult decât legea; ministerul anunță că SUMAL va genera singur declarațiile.</p></div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Înregistrare și raportare EPR pentru ambalaje în mai multe țări UE, pentru magazinele online românești</h2>
+  <p class="dek">Un „ghișeu unic” prin care un magazin online sau un brand mic din România se înregistrează în schemele de responsabilitate a producătorului din fiecare țară UE în care vinde, raportează anual și primește automat fișele de conformitate de la furnizorii de ambalaje. Cine plătește: magazinele transfrontaliere și brandurile mici (estimarea ediției: 100–300 € pe țară pe an). Vine din semnalul <a href="../editii/ed-2026-12-07.html#ro-eu">„Ambalaje (PPWR): UE renunță la reprezentantul autorizat pentru micii vânzători, dar înregistrarea EPR în fiecare țară rămâne”</a> (04 · Oportunități RO/UE).</p>
+
+  <div class="item"><h3>Ce înseamnă exact anunțul din 1 decembrie</h3>
+    <p>E un <strong>acord politic provizoriu</strong> între Parlament și Consiliu, salutat de Comisie, nu încă lege; intră în vigoare la 3 zile după publicarea în Jurnalul Oficial, iar până atunci Comisia recomandă statelor o „abordare pragmatică”. Se suspendă, după Consiliu până la 1 ianuarie 2032, obligația de a numi un reprezentant autorizat în fiecare stat unde firma pune pe piață sub 1 tonă de ambalaje pe an; statele pot scuti toate microîntreprinderile. Rămân înregistrarea și contribuțiile în fiecare țară. Dar <strong>microîntreprinderile care cumpără ambalaje de la furnizori din UE nu mai întocmesc declarații de conformitate</strong> (metale grele, PFAS): obligația cade pe furnizori. Ordin de mărime: 1 tonă înseamnă cam 5.000 de colete de 200 g (estimare PPC Land). Taxele pentru reprezentant erau de 150–1.000 € pe țară pe an și făceau 70–90% din costul total, în cazul magazinului Role Play Goblin (raportat).</p>
+    <p class="src"><a href="https://startupcafe.ro/?p=111241">StartupCafe, 3 dec.</a> · <a href="https://ppc.land/eu-deal-spares-low-volume-sellers-a-packaging-representative-in-each-country/">PPC Land (acordul)</a> · <a href="https://ppc.land/role-play-goblin-faces-4-300-euro-epr-bill-for-130-euro-of-eco-fees/">PPC Land (Role Play Goblin)</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Deloitte România face consultanță pentru producătorii care livrează în UE. EaseCert are site în română și un serviciu EPR UE la 400 € o singură dată (raportat), dar precizează că nu înregistrează clienții și nu plătește taxele, iar serviciul apare „epuizat”. PackIntelX (Mainz) are pagină în română pentru EPR în UE și UK, fără prețuri. Organizațiile românești de preluare a responsabilității (GreenPoint, Eco Synergy, Fepra, Marathon EPR) acoperă doar România; n-am găsit niciuna care să ofere servicii în alte țări.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date slabe. 5% dintre firmele românești vindeau online în alte țări UE, dar cifra e din 2019 (Eurostat). Peste 5.000 de magazine pe Gomag (raportat) și 5.000 de antreprenori români pe eMAG Marketplace, cu acces la Ungaria și Bulgaria (raportat, 2023); nu se știe câți vând efectiv peste graniță. Pagina eMAG despre vânzarea transfrontalieră pomenește doar TVA/OSS, nu și EPR: un gol de informare.</dd>
+    <dt>Prețuri</dt><dd>N-am găsit tarife publice pe țară la servicii românești. Contribuțiile propriu-zise sunt mici: ~130 € pe an pentru 9 țări, în cazul Role Play Goblin (raportat).</dd>
+    <dt>Bariere</dt><dd>Clienți foarte sensibili la preț; după suspendarea reprezentantului, unii vor încerca să se înregistreze singuri; textul legal nu e încă publicat; România nu are ghid de aplicare PPWR; răspundere pentru declarații greșite.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu se adresează în română micilor magazine de pe Gomag, Shopify și eMAG pe rutele spre Ungaria, Bulgaria, Germania și Italia, dar mărimea cererii nu e dovedită.</dd></dl>
+    <p class="src"><a href="https://startupcafe.ro/noi-reguli-ue-ambalaje-obligatii-producatori-romani-livrare-tari-uniune-consultanti-108046">StartupCafe (Deloitte)</a> · <a href="https://easecert.com/ro/products/eu-packaging-epr-compliance-service">EaseCert</a> · <a href="https://packintelx.com/ro/raspunderea-extinsa-a-producatorului/">PackIntelX</a> · <a href="https://www.wko.at/abfall/ppwr-rumaenien">WKO (PPWR în România)</a> · <a href="https://statista.com/statistics/1109827/romania-share-of-enterprises-doing-web-sales-to-other-eu-countries/">Statista/Eurostat</a> · <a href="https://www.revistabiz.ro/gomag-piata-de-ecommerce-din-romania-in-2025/">Revista Biz (Gomag)</a> · <a href="https://www.economica.net/40-mai-multe-vanzari-pentru-antreprenorii-romani-care-vand-pe-marketplace-ul-regional-emag_676848.html/amp">Economica (eMAG)</a> · <a href="https://marketplace.emag.ro/infocenter/grow-your-business/cross-border/?lang=en">eMAG Marketplace</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat (vest), loc pentru nișă (est)</h3><dl>
+    <dt>Cine o face deja</dt><dd>Lizenzero/Interzero a lansat în iulie 2026 un ghișeu unic PPWR pentru 31 de țări; Ecosistant are un plan self-service pe țară; Amazon oferă înregistrare EPR prin furnizori parteneri, cu plata contribuțiilor în numele vânzătorului; mai sunt Zentek, Landbell, AuthoriseMe, EPR Representative. Recyda a strâns 6,3 mil. € în Series A (2024), iar osapiens și Grüner Punkt au lansat o platformă EPR cu AI.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Etsy a pornit în septembrie 2026 o petiție pentru o cale simplificată pentru vânzătorii mici; asociația CCIA estimează costuri cu intermediarii de până la 60.000 € pe an (raportat). În Marea Britanie obligația vizează doar firmele stabilite acolo, cu peste 25 t de ambalaje și peste 1 mil. £ cifră de afaceri, deci nu micile magazine românești.</dd>
+    <dt>Prețuri</dt><dd>Licența Lizenzero pentru Germania pornește de la 39 €/an; Ecosistant: 24,90 € pe țară în primul an, apoi 17,90 €, sau 399 € pentru toată Europa, apoi 299 € (raportat). Reprezentant autorizat în Franța: 190–549 € pe an (vezi graficul). Ținta din ediție, 100–300 € pe țară, se suprapune peste piața existentă, iar componenta de reprezentare dispare sub 1 tonă (estimare).</dd>
+    <dt>Bariere</dt><dd>Jucători mari care se apropie de prețul zero pe self-service; reguli de înregistrare diferite de la țară la țară. N-am găsit comparații de prețuri pentru Polonia, Cehia, Ungaria și Bulgaria.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în vest (Germania, Franța, Spania, Italia). Pe estul UE, probabil slab deservit (estimare), deci loc pentru o nișă în limba română.</dd></dl>
+    <p class="src"><a href="https://channelx.world/2026/07/lizenzero-one-stop-shop-for-eu-packaging-and-packaging-waste-regulation-ppwr-compliance/">ChannelX (Lizenzero)</a> · <a href="https://www.lizenzero.de/en/packaging-licence-fees/">Lizenzero</a> · <a href="https://www.ecosistant.eu/en/services/epr-self-service">Ecosistant</a> · <a href="https://sell.amazon.fr/en/solutions-conformite/environnement">Amazon</a> · <a href="https://www.compliancegate.com/authorised-representatives-eu-packaging-regulation-ppwr/">ComplianceGate</a> · <a href="https://tech.eu/2024/10/24/recyda-raises-6-3m-series-a-for-packing-management-platform/">Tech.eu (Recyda)</a> · <a href="https://www.recycling-magazine.com/en/28683/digital-epr-compliance-platform">Recycling Magazine</a> · <a href="https://www.valueaddedresource.net/etsy-petition-eu-packaging-rules/">Value Added Resource (Etsy)</a> · <a href="https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2">GOV.UK</a> · <a href="https://lappa.org/blog/epr/packaging-epr-costs-in-europe-registration-ar-pro-and-reporting-fees-by-country/">Lappa</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Japonia are legea reciclării ambalajelor (容器包装リサイクル法): obligația cade pe firmele care folosesc, fabrică sau importă ambalaje și se îndeplinește prin organizația JCPRA. Un brand român care vinde în Japonia e practic neafectat, iar firmele mici de comerț (vânzări de cel mult 70 mil. ¥ sau cel mult 5 angajați) sunt scutite. Piața inversă, vânzătorii chinezi de pe Amazon UE, e deja industrializată: Amazon publică o listă cu 8 furnizori chinezi (EVAT, Funtax, eLing și alții). JETRO publică ghiduri PPWR pentru firmele japoneze, fără să recomande furnizori.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>N-am găsit date despre câți vânzători japonezi au nevoie de EPR în UE. Coreea vizează și vânzătorii străini care livrează direct, cu scutire sub 300 mil. ₩ valoare de import: nișă marginală pentru exportatorii români.</dd>
+    <dt>Prețuri</dt><dd>Furnizorii chinezi listați de Amazon cer 158–349 ¥ chinezești pentru înregistrarea PPWR în Germania, 950–1.159 pentru Franța și 4.788–6.206 pentru pachetul Germania, Franța, Spania, Italia, Olanda (raportat, valabil până la 31 decembrie 2026).</dd>
+    <dt>Bariere</dt><dd>Limba, prețurile foarte mici ale furnizorilor chinezi, recomandările Amazon.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pentru vânzătorii chinezi spre UE; Japonia ca destinație nu e o oportunitate, iar ca sursă de clienți spre UE datele sunt insuficiente.</dd></dl>
+    <p class="src"><a href="https://www.maff.go.jp/kinki/keiei/syokuhinkigyo/yoki_recycle/attach/pdf/youkihousou-1.pdf">MAFF</a> · <a href="https://rkcmpd-eria.org/extended-producer-responsibility-detail/japan">ERIA</a> · <a href="https://lappa.org/guides/epr/south-korea-epr/">Lappa (Coreea)</a> · <a href="https://m.media-amazon.com/images/G/01/CN_Compliance_Team/PPWR_Service_Provider_Discount.pdf">Amazon (furnizori chinezi)</a> · <a href="https://www.jetro.go.jp/ext_images/world/info_eu_ppwr/pdf/faq_v3.pdf">JETRO</a></p></div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Reprezentant autorizat pentru ambalaje în Franța</strong><span>euro pe an, fără contribuțiile EPR</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="„Provider A” (anonim): 549 €/an, după verpackungslizenz24.de"><span class="bl">Furnizor A*</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">549 €</span></div><div class="bar" role="listitem" data-tip="„Provider D” (anonim): 350 €/an, după verpackungslizenz24.de"><span class="bl">Furnizor D*</span><span class="bt"><i style="--v:63.8%"></i></span><span class="bv">350 €</span></div><div class="bar" role="listitem" data-tip="Lizenzero: 269 €/an cu reducere, după verpackungslizenz24.de"><span class="bl">Lizenzero</span><span class="bt"><i style="--v:49.0%"></i></span><span class="bv">269 €</span></div><div class="bar" role="listitem" data-tip="AuthoriseMe: 247 €/an, după verpackungslizenz24.de"><span class="bl">AuthoriseMe</span><span class="bt"><i style="--v:45.0%"></i></span><span class="bv">247 €</span></div><div class="bar" role="listitem" data-tip="EPR Representative: de la 190 €/an pe flux de deșeuri (raportat)"><span class="bl">EPR Representative</span><span class="bt"><i style="--v:34.6%"></i></span><span class="bv">190 €</span></div></div><p class="src">Surse: <a href="https://eprrepresentative.com/pricing">EPR Representative</a>; restul după <a href="https://verpackungslizenz24.de/en/eu-packaging-licence/">verpackungslizenz24.de</a>, site afiliat unui furnizor. *Furnizori nenumiți de sursă. Sub 1 tonă pe țară, această taxă dispare odată cu suspendarea obligației.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română: „Vinzi în Ungaria, Bulgaria, Germania sau Italia? Înregistrare EPR pentru ambalaje și raportare anuală, X € pe țară pe an”, cu un calculator simplu (țări și colete pe an) și un buton de rezervare cu avans rambursabil de 50 €. Contactezi direct 100 de magazine care livrează în UE (din clienții Gomag și MerchantPro, vânzătorii transfrontalieri de pe eMAG, grupurile de e-commerce) și faci 10 apeluri scurte: „Ce ați făcut până acum pentru EPR în alte țări? Cât ați plătit?”</p>
+    <p><strong>Ce măsori:</strong> rata de răspuns, apelurile programate, avansurile plătite, țările cerute și volumul de colete pe țară.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 avansuri sau sub 10% răspunsuri pozitive; clienții spun „ne descurcăm singuri acum că a picat reprezentantul”; țările cerute sunt doar Germania, Franța și Spania, unde Lizenzero și Ecosistant sunt deja ieftine; Ungaria și Bulgaria permit înregistrarea directă și simplă.</p></div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Calculator de impozit cripto 2026 pentru Declarația unică (D212)</h2>
+  <p class="dek">Pentru persoanele fizice din România: importă istoricul de pe exchange-uri (Binance, Coinbase, Kraken, Revolut, Bybit), calculează câștigul după regulile românești și CASS-ul și dă valorile de trecut în D212, cu termen 25 mai 2027; extensie cu rapoarte pentru contabili. Cine plătește: investitorii (estimarea ediției: 50–200 lei per declarație) și contabilii. Vine din semnalul <a href="../editii/ed-2026-12-07.html#ro-eu">„Cripto: autorizarea MiCA e obligatorie din iulie, dar nimeni nu o poate acorda; ordonanța vine până la final de an”</a> (04 · Oportunități RO/UE).</p>
+
+  <div class="item"><h3>Regulile pe care trebuie să le aplice produsul</h3>
+    <p>Câștigurile din 2026 se impozitează cu 16%, față de 10% pe 2025 (Legea 239/2025). Scutirea se aplică doar dacă fiecare tranzacție aduce sub 200 lei câștig <strong>și</strong> totalul anual e sub 600 lei; peste 600 lei se impozitează tot câștigul. CASS e o sumă fixă pe praguri, plafonată la 9.720 lei peste 97.200 lei. Prin DAC8 (OUG 71/2025), exchange-urile raportează tranzacțiile din 2026 la ANAF până pe 15 martie 2027, cu amenzi de 20.000–150.000 lei pentru ele. Presa scrie că ANAF va compara aceste date cu Declarația unică, dar informația nu e confirmată oficial. Cifrele de piață din ediție vin, de fapt, de la ASF: deținerile românilor sunt estimate la 12 mld. €, iar aproape 15% din populație deține cripto, adică ~2,9 milioane de oameni după calculul Ziarului Financiar.</p>
+    <p class="src"><a href="https://financiarul.ro/crypto/castigurile-din-crypto-se-impoziteaza-cu-16-in-2026-cum-se-calculeaza/">Financiarul</a> · <a href="https://www.pwc.ro/en/tax-legal/alerts/Reporting-of-Crypto-Asset-Transactions-Transposition-of-DAC-8-GEO-no-71-2025.html">PwC România</a> · <a href="https://www.mobilissimo.ro/articole-diverse/crypto-intra-sub-lupa-anaf-autoritatea-pregateste-verificari-automate-din-2027-amenzi-de-pana-la-150-000-lei">Mobilissimo</a> · <a href="https://www.romania-insider.com/business/romanians-crypto-holdings-estimated-eur-12-bln-amid">Romania Insider (ASF)</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Divly (Suedia) are pagini în română pentru Binance, Coinbase, Bybit, Kraken; n-am putut verifica dacă generează valorile pentru D212 (site-ul blochează accesul automat). Kryptos spune că generează formularul 212, dar pagina încă indică 10%. Ghidul Koinly pentru România (ianuarie 2026) indică 10% și nu menționează D212. impozitul.ro are un calculator românesc cu cotele 10/16%, pragul 200/600 și CASS și arată rândurile din D212, dar fără import de pe exchange. Tradesilvania, exchange românesc, oferă un raport de tranzacții pentru D212.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Doar 1.613 contribuabili au declarat venituri cripto pe 2024, ~701 mil. lei în total (date ANAF). Raportat la ~2,9 milioane de deținători, declară sub 0,1% (estimare: 1.613 / 2,9 mil. ≈ 0,06%). Diferența e piața pe care DAC8 o poate activa din 2027.</dd>
+    <dt>Prețuri</dt><dd>Koinly, Divly, CoinTracking și Waltio pornesc de la 39 € pe an, Blockpit de la 49 € (raportat). 50–200 lei per declarație înseamnă ~10–40 € (estimare, la ~5 lei/€), sub prețul de intrare al concurenților.</dd>
+    <dt>Bariere</dt><dd>ANAF nu precizează metoda de cost (FIFO sau cost mediu) și nici clar dacă schimburile cripto–cripto se impozitează, iar sursele se contrazic: risc de răspundere. Conversia în lei la cursul BNR din ziua fiecărei operațiuni. Date personale sensibile (CNP, istoric financiar). Încrederea într-un brand mic față de jucători cu milioane de utilizatori.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: concurenții sunt slab localizați (ghiduri încă la 10%, D212 și CASS neconfirmate), iar aproape toți deținătorii nu declară încă. Diferențierea: cotele corecte pe 2026, pragul 200/600, CASS, curs BNR zilnic, preț în lei, rapoarte pentru contabili.</dd></dl>
+    <p class="src"><a href="https://divly.com/ro/wallets-and-exchanges/bybit-taxe">Divly</a> · <a href="https://kryptos.io/romania">Kryptos</a> · <a href="https://koinly.io/guides/crypto-tax-romania/">Koinly</a> · <a href="https://impozitul.ro/impozit-crypto">impozitul.ro</a> · <a href="https://www.tradesilvania.com/ro/?p=44294">Tradesilvania</a> · <a href="https://www.bugetul.ro/anaf-luata-cu-asalt-de-investitorii-in-crypto-cati-romani-au-raportat-veniturile/">Bugetul.ro (date ANAF)</a> · <a href="https://static.anaf.ro/static/10/Anaf/AsistentaContribuabili_r/Brosura_Criptomonede_2023.pdf">Broșura ANAF</a> · <a href="https://www.fiscalitatea.ro/venituri-din-criptomonede-impozit-cass-declaratii-24839/">Fiscalitatea.ro</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Koinly (peste 2 milioane de utilizatori, raportat, preluat de MoonPay în 2026), Blockpit (care a cumpărat Accointing), CoinTracking, Divly, Waltio, Coinpanda. Divly are deja versiune pentru Polonia și pagini pentru Ungaria și Cehia; Waltio are ghid pentru Bulgaria.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>DAC8 se aplică din 2026 în toată UE, deci fiecare țară primește datele exchange-urilor. Blockpit a luat o investiție „multimilionară” condusă de Elevator Ventures (Raiffeisen) în martie 2025; Divly a strâns 400.000 $ în 2023.</dd>
+    <dt>Prețuri</dt><dd>Planul de bază: 39–49 € pe an; planul mediu: 89–129 € pe an (vezi graficul). Coinpanda: 79 $ / 149 $.</dd>
+    <dt>Bariere</dt><dd>Cel puțin șase jucători finanțați, care se localizează agresiv, inclusiv în Europa de Est.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Europa de Est nu e liberă, doar mai slab deservită decât Germania sau Franța.</dd></dl>
+    <p class="src"><a href="https://www.moonpay.com/ro/newsroom/moonpay-koinly">MoonPay (Koinly)</a> · <a href="https://www.theblock.co/amp/post/261853/crypto-tax-blockpit-acquires-accointing">The Block (Blockpit)</a> · <a href="https://vestbee.com/insights/articles/blockpit-secures-multimillion-investment">Vestbee</a> · <a href="https://www.cbinsights.com/company/divly">CB Insights (Divly)</a> · <a href="https://divly.com/pl">Divly Polonia</a> · <a href="https://help.waltio.com/en/articles/14739037-bulgaria-crypto-tax-guide-2026-the-complete-guide">Waltio (Bulgaria)</a> · <a href="https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en?prefLang=mt">Comisia Europeană (DAC8)</a> · <a href="https://cryptoticker.io/en/crypto-tax-software-price-comparison/">CryptoTicker (prețuri)</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Piața japoneză se consolidează: Gtax a devenit filială a pafin, operatorul Cryptact, și a fuzionat cu Cryptact în octombrie 2026; Aerial Partners a fost cumpărată de Lukka în ianuarie 2025. Cryptact declară peste 200.000 de utilizatori din 2017 (raportat) și a intrat în India cu planuri în rupii din aprilie 2026, unde concurează cu KoinX.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>În Japonia, cripto se impozitează ca venit divers, până la 55%. Parlamentul a votat în iulie 2026 reclasificarea cripto ca produs financiar, cu o cotă separată de 20% așteptată din ianuarie 2028. În Coreea, impozitul de 22% a fost amânat a patra oară, până în 2029 (mai trebuie aprobat de parlament), deci acolo nu există încă cerere fiscală.</dd>
+    <dt>Prețuri</dt><dd>Cryptact, pe an: Free 0 ¥, Basic 6.600 ¥ (300 de tranzacții), Prime 22.000 ¥ (2.000), Pro 38.500 ¥ (10.000), Pro Unlimited 77.000 ¥ (raportat).</dd>
+    <dt>Bariere</dt><dd>Limba, reguli fiscale complet diferite, jucători locali consolidați care se extind regional.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Japonia și India; un jucător mic din România nu are o șansă realistă. Singapore n-a fost verificat.</dd></dl>
+    <p class="src"><a href="https://www.soico.jp/no1/news/cryptocurrency/17011">soico.jp (Cryptact, Gtax)</a> · <a href="https://www.businessinsider.jp/article/s-unicorn-acquires-japanese-crypto-tax-startup/">Business Insider Japonia</a> · <a href="https://theprint.in/ani-press-releases/japans-leading-crypto-tax-platform-cryptact-introduces-inr-priced-plans-for-india-30-off-through-july-2026-to-support-tax-filing-season/2893725">ThePrint (Cryptact India)</a> · <a href="https://www.koinx.com/guides/billing/koinx-pricing-india-explained">KoinX</a> · <a href="https://www.theblock.co/post/408361/japan-passes-key-bill">The Block (Japonia)</a> · <a href="https://www.mitrade.com/insights/news/live-news/article-3-2232040-20261105">Mitrade (Coreea)</a></p></div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Software de impozit cripto în UE, planul mediu</strong><span>euro pe an fiscal</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="CoinTracking: 129 €/an, 3.500 de tranzacții (raportat)"><span class="bl">CoinTracking</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">129 €</span></div><div class="bar" role="listitem" data-tip="Blockpit: 99 €/an, 1.000 de tranzacții (raportat)"><span class="bl">Blockpit</span><span class="bt"><i style="--v:76.7%"></i></span><span class="bv">99 €</span></div><div class="bar" role="listitem" data-tip="Divly: 99 €/an (raportat)"><span class="bl">Divly</span><span class="bt"><i style="--v:76.7%"></i></span><span class="bv">99 €</span></div><div class="bar" role="listitem" data-tip="Waltio: 99 €/an, 1.000 de tranzacții (raportat)"><span class="bl">Waltio</span><span class="bt"><i style="--v:76.7%"></i></span><span class="bv">99 €</span></div><div class="bar" role="listitem" data-tip="Koinly: 89 €/an, 1.000 de tranzacții (raportat, din surse secundare)"><span class="bl">Koinly</span><span class="bt"><i style="--v:69.0%"></i></span><span class="bv">89 €</span></div><div class="bar" role="listitem" data-tip="Ținta din ediție: 50–200 lei per declarație, ≈10–40 € (estimare)"><span class="bl">Ținta ediției*</span><span class="bt"><i style="--v:31.0%"></i></span><span class="bv">≤40 €</span></div></div><p class="src">Surse: <a href="https://cryptoticker.io/en/crypto-tax-software-price-comparison/">CryptoTicker, 19 aug. 2026</a> și <a href="https://cryptoticker.io/en/crypto-tax-software-prices-compared/">2 sept. 2026</a>, care preiau prețurile firmelor. Planurile de bază costă 39–49 €. *Plafonul estimării ediției, convertit de redacție la ~5 lei/€.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română: „Impozitul cripto pe 2026, CASS și rândurile din D212, din exportul Binance sau Revolut”, cu un preț de testat (de exemplu 99 lei per declarație și un pachet pentru contabili) și un buton de precomandă cu plată rambursabilă, plus listă de așteptare. Momeala gratuită: un ghid PDF despre pragul de 200/600 lei și CASS pe 2026. Postezi în 3–5 grupuri de cripto și finanțe personale, scrii la 20 de contabili și pui 300–500 lei în reclame pe „impozit crypto 2026”.</p>
+    <p><strong>Ce măsori:</strong> vizitatori care lasă e-mailul (prag orientativ: 10%), e-mailuri transformate în precomenzi plătite (2–3%), contabili care acceptă o discuție (3 din 20), exchange-urile cerute.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 1% precomenzi și niciun contabil interesat; utilizatorii spun că Koinly sau Divly le dau deja corect D212; ANAF anunță precompletarea D212 cu datele DAC8 (precompletarea există deja pentru alte venituri); regulile neclare (cripto–cripto, metoda de cost) fac răspunderea prea mare fără un consultant fiscal partener.</p></div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 7 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din <a href="../editii/ed-2026-12-07.html">ediția nr. 21</a> după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și nu repetă ideile din analizele din <a href="an-2026-12-04.html">4 decembrie</a>, <a href="an-2026-12-01.html">1 decembrie</a>, <a href="an-2026-11-28.html">28</a> și <a href="an-2026-11-25.html">25 noiembrie</a>. Calendarul fiscal de decembrie a fost lăsat deoparte (termene ce expiră în două săptămâni, funcție deja oferită de softurile de contabilitate), la fel simulatorul bonificației de 3% (cere un consultant fiscal și depinde de un răspuns al ministerului). Fiecare cifră are link la sursă. <strong>Verdicte:</strong> „loc liber” = n-am găsit pe nimeni care să facă exact asta pe piața respectivă; „loc pentru nișă sau diferențiere” = există jucători, dar un segment, o limbă sau un model de preț rămân neacoperite; „aglomerat” = mai mulți jucători serviți bine, la prețuri mici; „date insuficiente” = nu există destule surse. <strong>„Raportat”</strong> = cifră declarată de companie sau de sursă, neauditată. <strong>„Estimare”</strong> = calculul nostru, pornind de la cifrele citate. Prețurile propuse în testele de 7 zile sunt ipoteze, nu cifre din surse.</p>
+  <p>Limitări (după a doua încercare): termene.ro (numărul de firme pe CAEN 16 și 31) a dat eroare de client de două ori, așa că numărul procesatorilor de lemn lipsește. Paginile Divly (prețuri, ghidurile pentru România) au dat eroare de client de două ori; nu știm dacă Divly generează valorile pentru D212, iar prețurile Divly vin de la CryptoTicker. Au mai eșuat eudr-api.eu, sawmillsmart.com, pagina Revolut despre reducerea la Koinly, un fir Softpedia despre schimburile cripto–cripto și articolul BeInCrypto despre Coreea (înlocuit cu Mitrade). Articolul din 3 decembrie citat în ediție pentru „2 milioane de români cu cripto” n-a fost găsit; am folosit sursa primară (ASF, prin Romania Insider). N-am găsit date ARMO sau GPeC despre magazinele românești care vând peste graniță, statistici Eurostat mai noi de 2019 pentru România, tarifele JCPRA sau prețuri EPR pentru Polonia, Cehia, Ungaria și Bulgaria. Acordul PPWR din 1 decembrie nu e încă publicat în Jurnalul Oficial. Interpretarea „fabrica de mobilă e operator din aval” e a noastră, pe baza raportului Comisiei; ASFOR spune că „toți operatorii” depun declarații, ceea ce se referă la cei care pun primii lemnul pe piață. Profit.ro blochează accesul automat. Pentru Japonia s-a căutat și în japoneză; numele și cifrele au fost traduse.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 1 cere confirmare de la un jurist sau de la Garda Forestieră privind obligațiile operatorilor din aval, ideea 2 verificarea regulilor de înregistrare din fiecare țară după publicarea acordului, iar ideea 3 un consultant fiscal partener pentru metoda de calcul și respectarea regulilor de protecție a datelor personale.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+</div></div>
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
