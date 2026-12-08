@@ -3300,12 +3300,45 @@
     "note": "No complete source cursor advanced.1newWATCHCNAB;1changedoldTarnaveni;3oldchatWATCHrecoverednotnewtoday. Candidatesmetadataonlyunscored."
   },
   "publication": {
-    "state": "prepared_unverified",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-08.html",
     "expected_base": "6bf06962e7aed219f87c69776f9b370c24894ef9",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-08.html",
-    "coverage_complete": false
+    "coverage_complete": false,
+    "report_commit": "94b6bff808e418c6a2c132044411299bcce65f6e",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-08 08:21:02 UTC",
+    "workflows": [
+      {
+        "id": 48018634847,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48018634847"
+      },
+      {
+        "id": 48018632820,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48018632820"
+      }
+    ],
+    "verification": "Allfourcommittedfilesmatchedexactly;bothPagesworkflowssuccess;report,radarcardandhomepageintroHTTP200andexactgeneratedcontent. All14completecoveragecursorsremainnull.",
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "exact_generated_content": true,
+      "report_bytes": 34741,
+      "radar_index_bytes": 32233,
+      "homepage_bytes": 105682,
+      "checked_paths": [
+        "radar/sicap-2026-12-08.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
