@@ -1,5 +1,123 @@
 [
   {
+    "slug": "dubqa-sprint-ro",
+    "title": "DubQA Sprint RO",
+    "score": 74,
+    "status": "Challenger #1 — gate deschis",
+    "aliases": [
+      "Romanian AI dubbing QA",
+      "dublaj AI română",
+      "AI dub post-editing"
+    ],
+    "buyer": "Agenții video/e-learning, creatori multilingvi și vendors de localizare care publică EN→RO.",
+    "problem": "Dublajul AI poate păstra erori de sens, timing, lip-sync, pronunție, intonație și terminologie.",
+    "wedge": "QA self-serve cu preț fix și SLA 48h: issue list timecoded, severity, script/SRT corectat, glosar și pass/fail uman.",
+    "test": "Raport demo pentru un clip public și ofertă 299 lei/10 minute către 25 prospecte.",
+    "gate": "Două plăți la 299 lei sau un pilot B2B de minimum €100 în 48h.",
+    "risk": "El Turco este concurent exact; marja depinde de review uman, iar calitatea motoarelor crește.",
+    "next": "Două plăți sau un pilot ≥€100",
+    "related": [
+      "radar/oportunitati-2026-12-09.html"
+    ],
+    "tags": [
+      "dubbing",
+      "localization",
+      "Romanian",
+      "human QA",
+      "video"
+    ],
+    "scoreDate": "2026-12-09",
+    "lastCommitteeReview": null
+  },
+  {
+    "slug": "gamelqa-ro-express",
+    "title": "GameLQA RO Express",
+    "score": 70,
+    "status": "Challenger nou — fără gate",
+    "aliases": [
+      "Romanian game localization QA",
+      "LQA română",
+      "game QA"
+    ],
+    "buyer": "Studiouri indie care lansează jocuri sau actualizări în limba română.",
+    "problem": "Textele pot fi corecte în fișier și greșite în build: truncation, font, plural, gen, diacritice și store listing.",
+    "wedge": "Pachet fix în 72h pentru un build mic: capturi timecoded, issue board, retest și export Jira/CSV.",
+    "test": "Mock report către 20 studiouri indie și publishers.",
+    "gate": "Un studio plătește minimum €399 pentru build + retest.",
+    "risk": "Cererea pentru română poate fi mică; furnizorii LQA maturi oferă deja serviciul.",
+    "next": "Un pilot plătit ≥€399",
+    "related": [
+      "radar/oportunitati-2026-12-09.html"
+    ],
+    "tags": [
+      "gaming",
+      "localization",
+      "Romanian",
+      "QA"
+    ],
+    "scoreDate": "2026-12-09",
+    "lastCommitteeReview": null
+  },
+  {
+    "slug": "bidmatrix-ro",
+    "title": "BidMatrix RO",
+    "score": 68,
+    "status": "Challenger nou — fără gate",
+    "aliases": [
+      "SICAP evidence matrix",
+      "tender compliance matrix",
+      "procurement checklist"
+    ],
+    "buyer": "Consultanți SICAP și furnizori IT recurenți care au ales deja o procedură.",
+    "problem": "Cerințele, clarificările, dovezile și ownerii sunt împrăștiați în documentație și foldere.",
+    "wedge": "Matrice cerință→pagina sursă→dovadă firmă→owner→status, cu diff pe clarificări; fără verdict juridic sau depunere.",
+    "test": "Mock pe o procedură publică trimis la 10 consultanți și 10 furnizori.",
+    "gate": "Un caiet real și avans €195 din pilotul de €390 după 20 contacte.",
+    "risk": "ContractWIN și e-SICAP sunt concurenți direcți; trustul juridic încetinește vânzarea.",
+    "next": "Un caiet real și avans €195",
+    "related": [
+      "radar/oportunitati-2026-12-09.html"
+    ],
+    "tags": [
+      "SICAP",
+      "procurement",
+      "evidence matrix",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-09",
+    "lastCommitteeReview": null
+  },
+  {
+    "slug": "examroute-speak",
+    "title": "ExamRoute Speak",
+    "score": 66,
+    "status": "Challenger nou — fără gate",
+    "aliases": [
+      "TEF speaking Romania",
+      "TCF oral mock",
+      "DELF speaking"
+    ],
+    "buyer": "Români care pregătesc TEF/TCF/DELF pentru imigrare, studii sau muncă.",
+    "problem": "Candidații nu știu ce scor ar obține la proba orală și ce trebuie corectat înainte de examen.",
+    "wedge": "Simulare orală de 20 minute, feedback pe rubrică și șapte exerciții adaptate, cu human review.",
+    "test": "Checkout 99 lei și outreach prin trei profesori și comunități români Canada/Franța.",
+    "gate": "Cinci plăți la 99 lei sau doi profesori care cumpără câte cinci credite.",
+    "risk": "TAM românesc îngust, scoring contestabil și competitori globali.",
+    "next": "Cinci plăți sau două pachete profesor",
+    "related": [
+      "radar/oportunitati-2026-12-09.html"
+    ],
+    "tags": [
+      "education",
+      "TEF",
+      "TCF",
+      "speaking",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-09",
+    "lastCommitteeReview": null
+  },
+  {
     "slug": "crypto-d212-preflight-ro",
     "title": "Crypto D212 Preflight RO",
     "score": 60,
