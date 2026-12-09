@@ -2990,12 +2990,45 @@
     "note": "0 HOT confirmed in partial verification. Two new WATCH after reading documentation. Two MC extensions are metadata-only, detail URLs/documents not obtained. Unclassified metadata are not SKIP; all14completecursorsremainnull."
   },
   "publication": {
-    "state": "publication_requested_verification_pending",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-09.html",
     "expected_base": "d9890e9f69b5e16e8d24642f351d0a2d45bab1f7",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-09.html",
-    "coverage_complete": false
+    "coverage_complete": false,
+    "report_commit": "18c7164182e93692b9f24cc3b22976e187807b6e",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-09 07:44:53 UTC",
+    "workflows": [
+      {
+        "id": 48254506190,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48254506190"
+      },
+      {
+        "id": 48254505119,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48254505119"
+      }
+    ],
+    "verification": "All four committed files matched exactly. Both GitHub Pages workflows succeeded. Report, radar card and homepage introductory link returned HTTP200 with exact generated content. All14completecoveragecursorsremainnull.",
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "exact_generated_content": true,
+      "report_bytes": 30168,
+      "radar_index_bytes": 33457,
+      "homepage_bytes": 105694,
+      "checked_paths": [
+        "radar/sicap-2026-12-09.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
