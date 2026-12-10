@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Bucharest",
-  "last_run_at": "2026-12-09T09:38:00+02:00",
-  "report": "radar/sicap-2026-12-09.html",
+  "last_run_at": "2026-12-10T09:56:45+02:00",
+  "report": "radar/sicap-2026-12-10.html",
   "baseline": {
     "last_complete_before_initialization": null,
     "history": "unknown",
     "recovery_from": "2026-11-10T00:00:00+02:00",
     "older_active_gaps": "unknown lower bound; documented partial runs before 10 November and unaudited attachments/catalog/plans/awards in 10–13 November reports",
-    "previous_report": "radar/sicap-2026-12-08.html"
+    "previous_report": "radar/sicap-2026-12-09.html"
   },
   "rules": {
     "minimum_overlap_hours": 36,
@@ -25,17 +25,38 @@
   "sections": [
     {
       "section": "Participare CN",
-      "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
-      "query_description": "Fără CPV/text; publicare ≥10.11, depunere ≥09.12 00:00, toate tipurile și stările",
+      "attempted_interval": "03.12 00:00 → capturi 10.12 09:46–09:56",
+      "query_description": "Publicare ≥03.12; depunere ≥10.12 00:00; toate tipurile/stările, fără CPV/text",
       "filters": {
-        "description": "Fără CPV/text; publicare ≥10.11, depunere ≥09.12 00:00, toate tipurile și stările",
+        "description": "Publicare ≥03.12; depunere ≥10.12 00:00; toate tipurile/stările, fără CPV/text",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "768 CN în lista comună; 15/15 pagini, 1.406/1.406 rânduri distincte",
+      "observed": "185 CN; lista comună 490/490 distincte, 5/5 pagini",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Dosarele tech; 10.11–02.12 și istoricul mai vechi; alte faze/termene. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "768 CN în lista comună; 15/15 pagini, 1.406/1.406 rânduri distincte",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -52,60 +73,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "previous_observed_at": null,
-      "previous_observed": "215 CN in lista comuna de558; 100×5+58, toate ID distincte",
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Dosare tech ramase; alte faze/termene; proceduri active publicate inainte26.11 si actualizari ulterioare capturii"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "768 CN în lista comună; 15/15 pagini, 1.406/1.406 rânduri distincte",
+        "description": "185 CN; lista comună 490/490 distincte, 5/5 pagini",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Dosarele tech și toate actualizările după capturi; istoric anterior 10.11.",
+      "current_run_note": "Dosarele tech; 10.11–02.12 și istoricul mai vechi; alte faze/termene. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Simplificate SCN",
-      "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
-      "query_description": "Aceleași filtre ca CN; numărul nu se adună din nou la lista comună",
+      "attempted_interval": "03.12 00:00 → capturi 10.12 09:46–09:56",
+      "query_description": "Aceleași filtre ca CN",
       "filters": {
-        "description": "Aceleași filtre ca CN; numărul nu se adună din nou la lista comună",
+        "description": "Aceleași filtre ca CN",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "553 SCN; aceleași 15/15 pagini comune",
+      "observed": "230 SCN în aceleași 490 rezultate comune",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Documentații și clarificări, inclusiv RAR; istoricul anterior 03.12. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "553 SCN; aceleași 15/15 pagini comune",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -122,63 +137,57 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "previous_observed_at": null,
-      "previous_observed": "336 SCN in lista comuna558, nu total suplimentar",
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Dosare si proceduri active mai vechi"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "553 SCN; aceleași 15/15 pagini comune",
+        "description": "230 SCN în aceleași 490 rezultate comune",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Dosare SCN, inclusiv candidații mai vechi; clarificări RAR restante.",
+      "current_run_note": "Documentații și clarificări, inclusiv RAR; istoricul anterior 03.12. Metadata pagination is separate from document audit.",
       "v2_filters": [
         "number=SCN1182814; alltypes/no dates/noCPV"
       ],
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Invitații RFQ",
-      "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
+      "attempted_interval": "03.12 00:00 → capturi 10.12",
       "query_description": "Aceleași filtre ca CN",
       "filters": {
         "description": "Aceleași filtre ca CN",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "1 RFQ; lista comună integral parcursă",
+      "observed": "0 RFQ în lista comună de 490",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "RFQ cu alte termene/faze și istoricul; zero în filtru nu înseamnă zero în SICAP. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "1 RFQ; lista comună integral parcursă",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -195,60 +204,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "1 RFQ in lista comuna558",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Dosar; alte faze si termene, intervale vechi"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "1 RFQ; lista comună integral parcursă",
+        "description": "0 RFQ în lista comună de 490",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Dosarul și accesibilitatea efectivă; proceduri cu alte termene/faze.",
+      "current_run_note": "RFQ cu alte termene/faze și istoricul; zero în filtru nu înseamnă zero în SICAP. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Invitații SAD / RFD",
-      "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
-      "query_description": "Aceleași filtre ca CN; suplimentar 15 PC, 0 DC",
+      "attempted_interval": "03.12 00:00 → capturi 10.12",
+      "query_description": "Aceleași filtre ca CN",
       "filters": {
-        "description": "Aceleași filtre ca CN; suplimentar 15 PC, 0 DC",
+        "description": "Aceleași filtre ca CN",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "69 RFD; lista comună integral parcursă",
+      "observed": "69 RFD în lista comună; suplimentar 6 PC, 0 DC",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Admiterea în SAD, categoriile și accesul la invitații nevalidate. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "69 RFD; lista comună integral parcursă",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -265,60 +268,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "1 RFD in lista comuna558",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Admiterea in sistem si accesul la invitatii; alte faze/termene si intervale vechi"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "69 RFD; lista comună integral parcursă",
+        "description": "69 RFD în lista comună; suplimentar 6 PC, 0 DC",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Admiterea în SAD, categoriile, accesul real la invitații și documentele.",
+      "current_run_note": "Admiterea în SAD, categoriile și accesul la invitații nevalidate. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "SAD — sisteme",
       "attempted_interval": "Toate datele/stările la captura de azi",
-      "query_description": "Fără CPV, text sau dată",
+      "query_description": "Fără dată/CPV/text",
       "filters": {
-        "description": "Fără CPV, text sau dată",
+        "description": "Fără dată/CPV/text",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "91/91 sisteme; 1/1 pagină",
+      "observed": "91/91; 1/1 pagină de 100",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Detaliile sistemelor, categoriile și accesibilitatea pentru ofertant nou. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "91/91 sisteme; 1/1 pagină",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -335,60 +332,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "91/91; singurul rezultat clar server/storage este incetat",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Detaliile sistemelor, categoriilor si invitatiilor; admitere"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "91/91 sisteme; 1/1 pagină",
+        "description": "91/91; 1/1 pagină de 100",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/sad/sadList/1",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Detaliile și eligibilitatea pe categorii; o invitație RFD nu echivalează cu admitere deschisă.",
+      "current_run_note": "Detaliile sistemelor, categoriile și accesibilitatea pentru ofertant nou. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Publicitate ADV",
-      "attempted_interval": "02.12.2026 00:00 → capturi 09.12, 09:22–09:38",
-      "query_description": "Fără CPV/text; toate tipurile",
+      "attempted_interval": "03.12 00:00 → capturi 10.12",
+      "query_description": "Toate tipurile, fără CPV/text",
       "filters": {
-        "description": "Fără CPV/text; toate tipurile",
+        "description": "Toate tipurile, fără CPV/text",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "1.120/1.120 rânduri distincte; 12/12 pagini",
+      "observed": "1.021 anunțuri distincte extrase / 1.121 afișate; controale 1–12, cu reluări",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "100 rezultate neacoperite după deduplicare; repornire pe intervale/filtre suprapuse, nu din pagina salvată. Istoric și dosare restante. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "1.120/1.120 rânduri distincte; 12/12 pagini",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -405,64 +396,58 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "1296ID distincte; total1292→1296; prima pagina repetata pentru inserari; duplicate eliminate",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Dosarele celorlalti candidati si actualizari ulterioare capturii"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "1.120/1.120 rânduri distincte; 12/12 pagini",
+        "description": "1.021 anunțuri distincte extrase / 1.121 afișate; controale 1–12, cu reluări",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/adv-notices/list/1",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Celelalte dosare, ADV din 10.11–01.12 și modificările ulterioare capturii.",
+      "current_run_note": "100 rezultate neacoperite după deduplicare; repornire pe intervale/filtre suprapuse, nu din pagina salvată. Istoric și dosare restante. Metadata pagination is separate from document audit.",
       "v2_filters": [
         "number=ADV1558513;publication>=29Nov2026",
         "number=ADV1560239;publication>=29Nov2026"
       ],
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Schimbări CN eForms",
-      "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
-      "query_description": "Fără CPV/text; toate tipurile CN/PC/DC",
+      "attempted_interval": "10.11 00:00 → capturi 10.12",
+      "query_description": "Toate tipurile CN/PC/DC, fără CPV/text",
       "filters": {
-        "description": "Fără CPV/text; toate tipurile CN/PC/DC",
+        "description": "Toate tipurile CN/PC/DC, fără CPV/text",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "472/472; 5/5 pagini",
+      "observed": "516/516 distincte; 6/6 pagini",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Impactul majorității SCH; azi analizat punctual SCH019123. SIMUR SCH019188 și MAI SCH019143 prioritare. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "472/472; 5/5 pagini",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -479,60 +464,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "100+75;175ID distincte; termen Tarnaveni verificat",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Impactul celorlalte SCH tech; anexele Tarnaveni"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "472/472; 5/5 pagini",
+        "description": "516/516 distincte; 6/6 pagini",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/change-notices/list/2/1",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Impactul SCH019123/CN1097896, SCH019096/CN1097344, SCH019093/CN1098342 și celelalte dosare.",
+      "current_run_note": "Impactul majorității SCH; azi analizat punctual SCH019123. SIMUR SCH019188 și MAI SCH019143 prioritare. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Erate clasice",
-      "attempted_interval": "02.12.2026 00:00 → captura de azi",
+      "attempted_interval": "03.12 00:00 → captura de azi",
       "query_description": "Fără CPV/text/tip",
       "filters": {
         "description": "Fără CPV/text/tip",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "0 rezultate afișate; 0 rânduri",
+      "observed": "0 rezultate afișate",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Istoricul anterior 03.12; eForms separat. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "0 rezultate afișate; 0 rânduri",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -549,60 +528,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "0 dupa finalizarea filtrarii",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Istoric restant; schimbari eForms separate"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "0 rezultate afișate; 0 rânduri",
+        "description": "0 rezultate afișate",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/e-notices",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Istoricul anterior 02.12 și modificările eForms, verificate separat.",
+      "current_run_note": "Istoricul anterior 03.12; eForms separat. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Clarificări și documente",
-      "attempted_interval": "Reverificări punctuale 09.12",
-      "query_description": "Nu există aici un flux global de clarificări demonstrat ca exhaustiv",
+      "attempted_interval": "Reverificări punctuale 10.12",
+      "query_description": "Nu s-a identificat un flux public global exhaustiv",
       "filters": {
-        "description": "Nu există aici un flux global de clarificări demonstrat ca exhaustiv",
+        "description": "Nu s-a identificat un flux public global exhaustiv",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "2 dosare noi: MF (fișă + CS + clauze contractuale), RATEN (CS 5 pagini); FGA 1 descărcare eșuată",
+      "observed": "Domnești: anunț + detaliu obiect; 2 descărcări expirate la 15s. Filipeștii: SCH + anunț. UB/RAR: termene.",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "CS/fișa/contractul Domnești; GBE/SLA; clarificările Filipeștii; toate documentele restante din edițiile anterioare. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "2 dosare noi: MF (fișă + CS + clauze contractuale), RATEN (CS 5 pagini); FGA 1 descărcare eșuată",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -619,40 +592,14 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "previous_observed_at": null,
-      "previous_observed": "4dosare; CNAB3fisiere (fisa, CS7pagini integralOCR, contractselectat); celelalte3pagini; FGA si Tarnaveni download15stimeout",
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "CNAB6anexe neauditate; Tarnaveni/00020,/00022,/00024,/00025; FGA DOCXv2; AFM/00009 si restul dosarelor"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "2 dosare noi: MF (fișă + CS + clauze contractuale), RATEN (CS 5 pagini); FGA 1 descărcare eșuată",
+        "description": "Domnești: anunț + detaliu obiect; 2 descărcări expirate la 15s. Filipeștii: SCH + anunț. UB/RAR: termene.",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
-      "source_url": null,
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. MF: aviz CTE, anexele 1/2 și formularele neauditate; FGA DOCX v2 indisponibil la descărcare; CNAB, Târnăveni, RAR și alte dosare restante.",
+      "source_url": "https://www.e-licitatie.ro/pub/notices/c-notice/v2/view/100215003",
+      "current_run_note": "CS/fișa/contractul Domnești; GBE/SLA; clarificările Filipeștii; toate documentele restante din edițiile anterioare. Metadata pagination is separate from document audit.",
       "v2_filters": [
         "SCN1182637/00009",
         "ADV1558513 updateddocument",
@@ -660,25 +607,45 @@
         "ADV1560239 CS"
       ],
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Consultări de piață",
-      "attempted_interval": "03.11.2026 00:00 → capturi 09.12",
-      "query_description": "Fără CPV/text/autoritate; căutări punctuale MC1040379 și MC1040377",
+      "attempted_interval": "10.11 00:00 → capturi 10.12",
+      "query_description": "Fără CPV/text; punctual MC1040385",
       "filters": {
-        "description": "Fără CPV/text/autoritate; căutări punctuale MC1040379 și MC1040377",
+        "description": "Fără CPV/text; punctual MC1040385",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "432/432; 5/5 pagini",
+      "observed": "352/352 distincte; 4/4 pagini; 1 detaliu nou citit",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Documentele interne; 03–09.11 și istoric; consultările MMFTSS rămân de recuperat. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "432/432; 5/5 pagini",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-03T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -695,60 +662,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "previous_observed_at": null,
-      "previous_observed": "421ID distincte;100×4+21",
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-03T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Detaliile consultărilor viitoare; istoric anterior03.11"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "432/432; 5/5 pagini",
+        "description": "352/352 distincte; 4/4 pagini; 1 detaliu nou citit",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/mc-notices/list/1",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Detaliile și documentele consultărilor. Pentru cele două prelungiri, titlul nu a deschis pagina de detaliu; URL direct neobținut.",
+      "current_run_note": "Documentele interne; 03–09.11 și istoric; consultările MMFTSS rămân de recuperat. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Intenții",
-      "attempted_interval": "02.12.2026 00:00 → captura de azi",
+      "attempted_interval": "03.12 00:00 → captura de azi",
       "query_description": "Fără CPV/text",
       "filters": {
         "description": "Fără CPV/text",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "4/4 metadate; un bloc",
+      "observed": "6/6 metadate, un bloc",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Documente și calendare; teleradiologie și securitate fizică fără componentă software separată confirmată. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "4/4 metadate; un bloc",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -765,60 +726,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "7/7metadate; un bloc incarcat",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Documente/calendare si intervale istorice"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "4/4 metadate; un bloc",
+        "description": "6/6 metadate, un bloc",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/pi-notices",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Cele 4 obiecte nu indică tech; istoricul și documentele/calendarele rămân neauditate.",
+      "current_run_note": "Documente și calendare; teleradiologie și securitate fizică fără componentă software separată confirmată. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Planuri publice",
-      "attempted_interval": "02.12.2026 00:00 → captura de azi",
-      "query_description": "Fără CPV/text; listă cu încărcare progresivă",
+      "attempted_interval": "03.12 00:00 → captura de azi",
+      "query_description": "Fără CPV/text; încărcare progresivă",
       "filters": {
-        "description": "Fără CPV/text; listă cu încărcare progresivă",
+        "description": "Fără CPV/text; încărcare progresivă",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "193/193 rânduri încărcate; 191 coduri PAAP distincte; versiuni repetate",
+      "observed": "199 rânduri încărcate; total inițial 198, listă modificată în timpul lecturii",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "0 poziții interne auditate; reconcilierea listei dinamice și istoricul restant. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "193/193 rânduri încărcate; 191 coduri PAAP distincte; versiuni repetate",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -835,60 +790,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "226antete;12×18+10, incarcare progresiva",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Pozitiile tuturor226planuri neauditate; intervale istorice"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "193/193 rânduri încărcate; 191 coduri PAAP distincte; versiuni repetate",
+        "description": "199 rânduri încărcate; total inițial 198, listă modificată în timpul lecturii",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/acquisition-plans",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. 0 poziții interne auditate azi; toate pozițiile tech, datele estimate și istoricul restant.",
+      "current_run_note": "0 poziții interne auditate; reconcilierea listei dinamice și istoricul restant. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     },
     {
       "section": "Catalog / achiziții directe",
-      "attempted_interval": "02.12.2026 06:35 → 10.12.2026 00:00 (filtru; observat numai până azi)",
-      "query_description": "Text cloud, În desfășurare; fără CPV; anterior filtrării 5 rânduri software din 09.12 06:35",
+      "attempted_interval": "03.12 06:50 → 11.12 00:00 în filtru; observat până azi",
+      "query_description": "cloud / În desfășurare; fără CPV",
       "filters": {
-        "description": "Text cloud, În desfășurare; fără CPV; anterior filtrării 5 rânduri software din 09.12 06:35",
+        "description": "cloud / În desfășurare; fără CPV",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "4/4 rânduri „cloud”; 1 detaliu citit",
+      "observed": "2 rânduri afișate și citite, total global neconfirmat",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "03.12 00:00–06:50; alte stări/cuvinte/CPV; istoricul. Cele 2 sunt deja adresate unui ofertant. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "4/4 rânduri „cloud”; 1 detaliu citit",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -905,60 +854,54 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "12/12metadate; detaliuDA41814797 verifica ofertant nominalizat",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "26.11 00:00–06:59; alte stari,cuvinte/CPV; restul detaliilor"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "4/4 rânduri „cloud”; 1 detaliu citit",
+        "description": "2 rânduri afișate și citite, total global neconfirmat",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/direct-acquisitions/list/1",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. 02.12 00:00–06:35; alte cuvinte/CPV, stări finalizate și istoric. Toate cele 4 au ofertant desemnat.",
+      "current_run_note": "03.12 00:00–06:50; alte stări/cuvinte/CPV; istoricul. Cele 2 sunt deja adresate unui ofertant. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": true
       }
     },
     {
       "section": "Atribuiri",
-      "attempted_interval": "02.12.2026 00:00 → captura de azi",
-      "query_description": "Text securitate; toate tipurile, fără CPV",
+      "attempted_interval": "10.11 00:00 → capturi 10.12",
+      "query_description": "software, toate tipurile, fără CPV",
       "filters": {
-        "description": "Text securitate; toate tipurile, fără CPV",
+        "description": "software, toate tipurile, fără CPV",
         "source": "official_public_UI",
         "authentication": false
       },
-      "observed": "6/6 rânduri; 2/2 pagini; 1 anunț cu secțiunea V citită",
+      "observed": "44/44 metadate, 1/1 pagină; 1 detaliu citit",
       "status": "partial",
       "last_complete_through": null,
       "outstanding": [
+        {
+          "from": "2026-11-10T00:00:00+02:00",
+          "to": "2026-12-10T09:56:45+02:00",
+          "work": "Alte familii/text, celelalte detalii și istoric; completarea CAN1174109 nu e contract nou. Prior unresolved work remains in previous_outstanding_unclosed and run_history."
+        },
+        {
+          "from": null,
+          "to": "2026-11-09T23:59:59+02:00",
+          "work": "Unknown earlier history; no complete cursor; MC03-09Nov also remains unresolved."
+        },
+        {
+          "from": "2026-12-10T09:56:45+02:00",
+          "to": null,
+          "work": "Requery evolving intervals with minimum36h overlap; changes after each individual snapshot are pending. Saved page numbers are not stable cursors."
+        }
+      ],
+      "current_run_checked": true,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "previous_observed_at": "2026-12-09T09:38:00+02:00",
+      "previous_observed": "6/6 rânduri; 2/2 pagini; 1 anunț cu secțiunea V citită",
+      "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
           "to": "2026-12-09T09:38:00+02:00",
@@ -975,45 +918,18 @@
           "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
         }
       ],
-      "current_run_checked": true,
-      "observed_at": "2026-12-09T09:38:00+02:00",
-      "previous_observed_at": null,
-      "previous_observed": "13/13metadate;CAN1102600un dosar,3/3pagini contracte",
-      "previous_outstanding_unclosed": [
-        {
-          "from": "2026-11-26T00:00:00+02:00",
-          "to": "2026-12-08T10:12:52+02:00",
-          "work": "Alte cuvinte/familiiCPV; detaliile celorlalte12rezultate si istoric"
-        },
-        {
-          "from": "2026-11-10T00:00:00+02:00",
-          "to": "2026-11-25T23:59:59+02:00",
-          "work": "Historical gaps remain open; metadata snapshots do not close document review."
-        },
-        {
-          "from": null,
-          "to": "2026-11-09T23:59:59+02:00",
-          "work": "Unknown earlier history; lower bound unknown."
-        },
-        {
-          "from": "2026-12-08T10:12:52+02:00",
-          "to": null,
-          "work": "Requery evolving lists with overlap; all updates after snapshots remain pending. End of run is not a complete cursor."
-        }
-      ],
       "historical_outstanding_reference": "run_history și previous_outstanding_unclosed; nu închise automat prin metadate.",
       "metrics": {
-        "description": "6/6 rânduri; 2/2 pagini; 1 anunț cu secțiunea V citită",
+        "description": "44/44 metadate, 1/1 pagină; 1 detaliu citit",
         "dossier_review_is_separate": true
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-award-notices/list/3/1",
-      "current_run_note": "Full pagination is metadata coverage only, not complete dossier review. Alte cuvinte/CPV, celelalte detalii și istoric; zgomot de securitate fizică eliminat.",
+      "current_run_note": "Alte familii/text, celelalte detalii și istoric; completarea CAN1174109 nu e contract nou. Metadata pagination is separate from document audit.",
       "capture_window": {
-        "from": "2026-12-09T09:22:00+02:00",
-        "to": "2026-12-09T09:38:00+02:00",
-        "fixed_upper_date_filter": false,
-        "overlap_hours_minimum": 36
+        "from": "2026-12-10T09:46:00+02:00",
+        "to": "2026-12-10T09:56:45+02:00",
+        "fixed_upper_date_filter": false
       }
     }
   ],
@@ -2067,6 +1983,65 @@
       "review_depth": "Official notice +17p fisa +relevant CS sections +contract risk clauses. 10mRON references; ISO9001/27001 equiv; four specialists cumulative certifications; GP193821,GBE10%; price70+technical30; 90dayCS vs120dayfisa vs36month warranty; 4h workaround/48h remedy penalties300/250RONhour. CTE/annexes1&2/forms unaudited.",
       "open_access": "Open tender online; high qualification barrier; realistic consortium/OEM route only pending evidence.",
       "qualification_confirmed_for_company": false
+    },
+    {
+      "notice": "CN1098976",
+      "lot": null,
+      "url": "https://www.e-licitatie.ro/pub/notices/c-notice/v2/view/100215003",
+      "lot_detail_url": "https://www.e-licitatie.ro/pub/notices/lot-info/104009556/100421287/",
+      "authority": "Comuna Domnesti, Arges",
+      "object": "Integrated public administration software/mobile/GIS/ROeID/archive/AI routing plus hardware/security",
+      "score": 47,
+      "verdict": "WATCH",
+      "score_components": [
+        22,
+        5,
+        8,
+        7,
+        2,
+        2,
+        1
+      ],
+      "value_without_vat": 2434710,
+      "currency": "RON",
+      "published_at": "2026-12-10T08:38:00+02:00",
+      "deadline": "2027-01-11T15:00:00+02:00",
+      "clarification_deadline": {
+        "date": "2026-12-22",
+        "basis": "D-20 calculated; hour not verified"
+      },
+      "source_report": "radar/sicap-2026-12-10.html",
+      "reported_at": "2026-12-10T09:56:45+02:00",
+      "change_kind": "new_announcement",
+      "review_depth": "Official notice +lot detail read; CS00007 and fisa00003 downloads each15stimeout. References2.4mmax2contracts3years; GP24000; duration12m; price30method20experts20environment30; 5expertrolesinpointscoringnotminimumeligibilityassumed; suspensivefundingPRSudMuntenia. GBE/SLA/contract/fullcertificationsnotverified.",
+      "qualification_confirmed_for_company": false
+    },
+    {
+      "notice": "ADV1561251",
+      "lot": null,
+      "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100751308",
+      "authority": "APASERV SATU MARE S.A.",
+      "object": "Self Client / Emsys Portal Mobile Android+iOS; explicit development with Prodinf",
+      "score": 26,
+      "verdict": "SKIP",
+      "score_components": [
+        20,
+        0,
+        3,
+        1,
+        1,
+        1,
+        0
+      ],
+      "value_without_vat": 35280,
+      "currency": "RON",
+      "published_at": "2026-12-10T09:27:00+02:00",
+      "deadline": "2026-12-14T23:00:00+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "reported_at": "2026-12-10T09:56:45+02:00",
+      "change_kind": "new_announcement",
+      "review_depth": "Official ADV read; Prodinf/SR89116 explicit, complete existing Emsys functionality, 10daydelivery, lowestprice, payment30daysafteracceptance. IndependentIP/APIaccessunproven; not formalproofthatonlyincumbentcanbid.",
+      "qualification_confirmed_for_company": false
     }
   ],
   "backlog_candidates": [
@@ -2971,64 +2946,90 @@
       "exact_detail_url": null,
       "review_depth": "metadata only; not classified",
       "source_report": "radar/sicap-2026-12-09.html"
+    },
+    {
+      "notice": "ADV1561235",
+      "object": "Dinamo performance monitoring system; CPV48000000,123966.94RON,bid14Dec14; documentreviewpending",
+      "score": null,
+      "verdict": null,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "review_depth": "metadata only; not classified",
+      "exact_detail_url": null
+    },
+    {
+      "notice": "SCN1182994",
+      "object": "IGPR GeneVault probabilisticsoftware/lab,206800RON,bid04Jan15; pendingdossier",
+      "score": null,
+      "verdict": null,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "review_depth": "metadata only; not classified",
+      "exact_detail_url": null
+    },
+    {
+      "notice": "SCN1183020",
+      "object": "Jimbolia community digitisation/archive equipment,320456.20RON,bid25Jan15; pendingdossier",
+      "score": null,
+      "verdict": null,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "review_depth": "metadata only; not classified",
+      "exact_detail_url": null
+    },
+    {
+      "notice": "SCH019188",
+      "object": "ASE SIMUR phases4&5/CN1098363,5mRON; changeimpactpending",
+      "score": null,
+      "verdict": null,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "review_depth": "metadata only; not classified",
+      "exact_detail_url": null
+    },
+    {
+      "notice": "SCH019143",
+      "object": "MAI licenses/CN1098086,155030245.90RON; changeimpactpending",
+      "score": null,
+      "verdict": null,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "review_depth": "metadata only; not classified",
+      "exact_detail_url": null
+    },
+    {
+      "notice": "MC1040391",
+      "object": "UM02052 hybridanalogVoIP10-15sets; proposals18Jan12; detailpending",
+      "score": null,
+      "verdict": null,
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "review_depth": "metadata only; not classified",
+      "exact_detail_url": null
     }
   ],
   "counts": {
     "hot_new_announcements": 0,
-    "watch_new_announcements": 2,
-    "skip_new_announcements": 0,
+    "watch_new_announcements": 1,
+    "skip_new_announcements": 1,
     "watch_changed_old_announcements": 0,
-    "watch_new_or_changed_evaluations": 2,
     "watch_estimated_by_currency_ex_VAT": {
-      "RON": 19428301
+      "RON": 2434710
     },
-    "new_pipeline_verified": 0,
-    "pipeline_metadata_extensions_observed": 2,
-    "new_intelligence_awards_verified": 1,
-    "direct_catalog_intelligence_new": 1,
-    "prior_report": "radar/sicap-2026-12-08.html",
-    "note": "0 HOT confirmed in partial verification. Two new WATCH after reading documentation. Two MC extensions are metadata-only, detail URLs/documents not obtained. Unclassified metadata are not SKIP; all14completecursorsremainnull."
+    "new_pipeline_verified": 1,
+    "changed_deadline_recovered_unscored": 1,
+    "intelligence_modified_award_not_new": 1,
+    "new_intelligence_awards_verified": 0,
+    "prior_report": "radar/sicap-2026-12-09.html",
+    "note": "0 HOT confirmed in partial verification. Domnesti WATCH47 after public notice+lot detail, CS/fisa download timed out. APASERV SKIP26. Filipeștii deadline change recovered without assigning a new commercial score. ADV1021unique/1121displayed;100rowsoutstanding. All14completecursorsremainnull."
   },
   "publication": {
-    "state": "published_commit_deploy_and_live_verified",
+    "state": "publication_requested_verification_pending",
     "branch": "main",
-    "report": "radar/sicap-2026-12-09.html",
-    "expected_base": "d9890e9f69b5e16e8d24642f351d0a2d45bab1f7",
-    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-09.html",
-    "coverage_complete": false,
-    "report_commit": "18c7164182e93692b9f24cc3b22976e187807b6e",
-    "commit_files_verified_exact": true,
-    "verified_at_utc": "2026-12-09 07:44:53 UTC",
-    "workflows": [
-      {
-        "id": 48254506190,
-        "name": "Deploy site to GitHub Pages",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/arinm/business/actions/runs/48254506190"
-      },
-      {
-        "id": 48254505119,
-        "name": "pages build and deployment",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/arinm/business/actions/runs/48254505119"
-      }
-    ],
-    "verification": "All four committed files matched exactly. Both GitHub Pages workflows succeeded. Report, radar card and homepage introductory link returned HTTP200 with exact generated content. All14completecoveragecursorsremainnull.",
-    "live_verification": {
-      "status": "verified",
-      "http_status": 200,
-      "exact_generated_content": true,
-      "report_bytes": 30168,
-      "radar_index_bytes": 33457,
-      "homepage_bytes": 105694,
-      "checked_paths": [
-        "radar/sicap-2026-12-09.html",
-        "radar/index.html",
-        "index.html"
-      ]
-    }
+    "report": "radar/sicap-2026-12-10.html",
+    "expected_base": "07af967fb1e1c2f1f4471c26d1b6148434fbc7a8",
+    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-10.html",
+    "coverage_complete": false
   },
   "run_history": [
     {
@@ -13148,6 +13149,405 @@
           ]
         }
       ]
+    },
+    {
+      "run_at": "2026-12-09T09:38:00+02:00",
+      "report": "radar/sicap-2026-12-09.html",
+      "counts": {
+        "hot_new_announcements": 0,
+        "watch_new_announcements": 2,
+        "skip_new_announcements": 0,
+        "watch_changed_old_announcements": 0,
+        "watch_new_or_changed_evaluations": 2,
+        "watch_estimated_by_currency_ex_VAT": {
+          "RON": 19428301
+        },
+        "new_pipeline_verified": 0,
+        "pipeline_metadata_extensions_observed": 2,
+        "new_intelligence_awards_verified": 1,
+        "direct_catalog_intelligence_new": 1,
+        "prior_report": "radar/sicap-2026-12-08.html",
+        "note": "0 HOT confirmed in partial verification. Two new WATCH after reading documentation. Two MC extensions are metadata-only, detail URLs/documents not obtained. Unclassified metadata are not SKIP; all14completecursorsremainnull."
+      },
+      "publication": {
+        "state": "published_commit_deploy_and_live_verified",
+        "branch": "main",
+        "report": "radar/sicap-2026-12-09.html",
+        "expected_base": "d9890e9f69b5e16e8d24642f351d0a2d45bab1f7",
+        "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-09.html",
+        "coverage_complete": false,
+        "report_commit": "18c7164182e93692b9f24cc3b22976e187807b6e",
+        "commit_files_verified_exact": true,
+        "verified_at_utc": "2026-12-09 07:44:53 UTC",
+        "workflows": [
+          {
+            "id": 48254506190,
+            "name": "Deploy site to GitHub Pages",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/arinm/business/actions/runs/48254506190"
+          },
+          {
+            "id": 48254505119,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/arinm/business/actions/runs/48254505119"
+          }
+        ],
+        "verification": "All four committed files matched exactly. Both GitHub Pages workflows succeeded. Report, radar card and homepage introductory link returned HTTP200 with exact generated content. All14completecoveragecursorsremainnull.",
+        "live_verification": {
+          "status": "verified",
+          "http_status": 200,
+          "exact_generated_content": true,
+          "report_bytes": 30168,
+          "radar_index_bytes": 33457,
+          "homepage_bytes": 105694,
+          "checked_paths": [
+            "radar/sicap-2026-12-09.html",
+            "radar/index.html",
+            "index.html"
+          ]
+        }
+      },
+      "sections_summary": [
+        {
+          "section": "Participare CN",
+          "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
+          "observed": "768 CN în lista comună; 15/15 pagini, 1.406/1.406 rânduri distincte",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Dosarele tech și toate actualizările după capturi; istoric anterior 10.11. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Simplificate SCN",
+          "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
+          "observed": "553 SCN; aceleași 15/15 pagini comune",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Dosare SCN, inclusiv candidații mai vechi; clarificări RAR restante. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Invitații RFQ",
+          "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
+          "observed": "1 RFQ; lista comună integral parcursă",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Dosarul și accesibilitatea efectivă; proceduri cu alte termene/faze. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Invitații SAD / RFD",
+          "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
+          "observed": "69 RFD; lista comună integral parcursă",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Admiterea în SAD, categoriile, accesul real la invitații și documentele. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "SAD — sisteme",
+          "attempted_interval": "Toate datele/stările la captura de azi",
+          "observed": "91/91 sisteme; 1/1 pagină",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Detaliile și eligibilitatea pe categorii; o invitație RFD nu echivalează cu admitere deschisă. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Publicitate ADV",
+          "attempted_interval": "02.12.2026 00:00 → capturi 09.12, 09:22–09:38",
+          "observed": "1.120/1.120 rânduri distincte; 12/12 pagini",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Celelalte dosare, ADV din 10.11–01.12 și modificările ulterioare capturii. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Schimbări CN eForms",
+          "attempted_interval": "10.11.2026 00:00 → capturi 09.12, 09:22–09:38",
+          "observed": "472/472; 5/5 pagini",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Impactul SCH019123/CN1097896, SCH019096/CN1097344, SCH019093/CN1098342 și celelalte dosare. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Erate clasice",
+          "attempted_interval": "02.12.2026 00:00 → captura de azi",
+          "observed": "0 rezultate afișate; 0 rânduri",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Istoricul anterior 02.12 și modificările eForms, verificate separat. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Clarificări și documente",
+          "attempted_interval": "Reverificări punctuale 09.12",
+          "observed": "2 dosare noi: MF (fișă + CS + clauze contractuale), RATEN (CS 5 pagini); FGA 1 descărcare eșuată",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "MF: aviz CTE, anexele 1/2 și formularele neauditate; FGA DOCX v2 indisponibil la descărcare; CNAB, Târnăveni, RAR și alte dosare restante. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Consultări de piață",
+          "attempted_interval": "03.11.2026 00:00 → capturi 09.12",
+          "observed": "432/432; 5/5 pagini",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-03T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Detaliile și documentele consultărilor. Pentru cele două prelungiri, titlul nu a deschis pagina de detaliu; URL direct neobținut. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Intenții",
+          "attempted_interval": "02.12.2026 00:00 → captura de azi",
+          "observed": "4/4 metadate; un bloc",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Cele 4 obiecte nu indică tech; istoricul și documentele/calendarele rămân neauditate. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Planuri publice",
+          "attempted_interval": "02.12.2026 00:00 → captura de azi",
+          "observed": "193/193 rânduri încărcate; 191 coduri PAAP distincte; versiuni repetate",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "0 poziții interne auditate azi; toate pozițiile tech, datele estimate și istoricul restant. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Catalog / achiziții directe",
+          "attempted_interval": "02.12.2026 06:35 → 10.12.2026 00:00 (filtru; observat numai până azi)",
+          "observed": "4/4 rânduri „cloud”; 1 detaliu citit",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "02.12 00:00–06:35; alte cuvinte/CPV, stări finalizate și istoric. Toate cele 4 au ofertant desemnat. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        },
+        {
+          "section": "Atribuiri",
+          "attempted_interval": "02.12.2026 00:00 → captura de azi",
+          "observed": "6/6 rânduri; 2/2 pagini; 1 anunț cu secțiunea V citită",
+          "status": "partial",
+          "last_complete_through": null,
+          "outstanding": [
+            {
+              "from": "2026-11-10T00:00:00+02:00",
+              "to": "2026-12-09T09:38:00+02:00",
+              "work": "Alte cuvinte/CPV, celelalte detalii și istoric; zgomot de securitate fizică eliminat. Prior unresolved work remains documented in previous_outstanding_unclosed and run_history."
+            },
+            {
+              "from": null,
+              "to": "2026-11-09T23:59:59+02:00",
+              "work": "Unknown earlier history; no complete cursor established."
+            },
+            {
+              "from": "2026-12-09T09:38:00+02:00",
+              "to": null,
+              "work": "Requery evolving intervals with >=36h overlap; capture time is not a complete cursor. Changes after each individual snapshot are outstanding."
+            }
+          ]
+        }
+      ]
     }
   ],
   "intelligence_records": [
@@ -13353,6 +13753,26 @@
       "object": "Research oscilloscope/cameras/projectors under cybersecurity title; not SOC platform",
       "source_report": "radar/sicap-2026-12-09.html",
       "observed_at": "2026-12-09T09:38:00+02:00"
+    },
+    {
+      "notice": "CAN1174109",
+      "url": "https://www.e-licitatie.ro/pub/notices/ca-notices/view-c/100672458",
+      "authority": "Sector3Bucuresti",
+      "object": "Customdevelopment extensioncitizeninteractionplatform",
+      "suppliers": [
+        "NERA SYSTEM INTEGRATOR",
+        "PROSOFT ++"
+      ],
+      "framework_value_without_vat": 4964500,
+      "subsequent_value_without_vat": 826250,
+      "currency": "RON",
+      "framework_month": "2026-08",
+      "subsequent_month": "2026-09",
+      "version_publication": "2026-12-09T08:14:00+02:00",
+      "change_kind": "completion_of_existing_award_not_new_contract",
+      "inference": "Initialestimatedschedule250RON/hour is not verified awardedhourlyrate; do not addframework+subsequent.",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "observed_at": "2026-12-10T09:56:45+02:00"
     }
   ],
   "pipeline_records": [
@@ -13497,6 +13917,21 @@
       "observed_at": "2026-12-09T09:38:00+02:00",
       "source_report": "radar/sicap-2026-12-09.html",
       "change_kind": "extension_not_new_tender"
+    },
+    {
+      "notice": "MC1040385",
+      "url": "https://www.e-licitatie.ro/pub/notices/mc-notice/view/100171139",
+      "authority": "Compania Nationala Aeroporturi Bucuresti SA",
+      "object": "IntegratedERP budget market consultation; implementation/integration/migration/licenses/support",
+      "published_at": "2026-12-09T10:58:00+02:00",
+      "deadline": "2026-12-28T10:00:00+02:00",
+      "consultation_end": "2026-12-28T10:01:00+02:00",
+      "estimated_value": null,
+      "future_tender_date": null,
+      "review_depth": "Official detail +list deadlines; cerinte.pdfnotaudited; finalreportnotuploaded",
+      "source_report": "radar/sicap-2026-12-10.html",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "change_kind": "new_pipeline"
     }
   ],
   "closed_deadlines": [
@@ -13554,6 +13989,18 @@
       "deadline": "2026-12-08T23:30:00+02:00",
       "observed_at": "2026-12-09T09:38:00+02:00",
       "note": "Deadline passed; no new extension verified today. MC consultation end is not proposal deadline."
+    },
+    {
+      "notice": "ADV1560314",
+      "deadline": "2026-12-09T17:30:00+02:00",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "note": "Priorconfirmeddeadlinepassed; no new extensionverifiedtoday; not asserted awarded/cancelled."
+    },
+    {
+      "notice": "ADV1558513",
+      "deadline": "2026-12-09T23:59:00+02:00",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "note": "Priorconfirmeddeadlinepassed; no new extensionverifiedtoday; not asserted awarded/cancelled."
     }
   ],
   "change_records": [
@@ -13657,30 +14104,54 @@
       "score_before": 49,
       "score_after": 49,
       "attachment_unread": "/00025download15stimeout; other amendments not assumed"
+    },
+    {
+      "notice": "SCH019123",
+      "parent_notice": "CN1097896",
+      "url": "https://www.e-licitatie.ro/pub/notices/chg-notice/view/101429026/1",
+      "parent_url": "https://e-licitatie.ro/pub/notices/c-notice/v2/view/100213659",
+      "authority": "Comuna Filipestii de Targ",
+      "value_without_vat": 3625084,
+      "currency": "RON",
+      "new_deadline": "2027-01-15T15:00:00+02:00",
+      "old_deadline": null,
+      "published_at": "2026-12-09T08:15:00+02:00",
+      "reason": "ConsolidatedclarificationresponseandremedyunderANAPopinion; submission/opening/validitychanged.",
+      "score": null,
+      "verdict": null,
+      "source_report": "radar/sicap-2026-12-10.html",
+      "observed_at": "2026-12-10T09:56:45+02:00",
+      "review_depth": "SCHeForms+parentnotice; technicalannexes/clarificationsnotaudited",
+      "change_kind": "recovered_previously_unanalysed_deadline_change_not_new_tender"
     }
   ],
   "observation_window": {
-    "from": "2026-12-02T00:00:00+02:00",
-    "to": "2026-12-09T09:38:00+02:00",
+    "from": "2026-12-03T00:00:00+02:00",
+    "to": "2026-12-10T09:56:45+02:00",
     "recovery_from": "2026-11-10T00:00:00+02:00",
-    "consultation_recovery_from": "2026-11-03T00:00:00+02:00",
-    "history_before_recovery": "unknown lower bound",
-    "complete": false
+    "history_before_recovery": "unknown lowerbound; older documented gaps retained",
+    "complete": false,
+    "overlap_minimum_hours": 36
   },
   "urgent_rechecks": {
-    "observed_at": "2026-12-09T09:38:00+02:00",
+    "observed_at": "2026-12-10T09:56:45+02:00",
     "existing_not_new": [
       {
-        "notice": "ADV1560314",
-        "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100750067",
-        "deadline": "2026-12-09T17:30:00+02:00",
-        "verified": "official notice deadline only; no rescore"
+        "notice": "ADV1560615",
+        "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100750456",
+        "deadline": "2026-12-10T11:00:00+02:00",
+        "score_unchanged": 55,
+        "value_without_vat": 49000,
+        "currency": "RON",
+        "verified": "Officialnotice;35users12months;activation<=3workingdaysnolater15Dec;invoice<=18Dec"
       },
       {
-        "notice": "ADV1558513",
-        "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100750253",
-        "deadline": "2026-12-09T23:59:00+02:00",
-        "verified": "official notice deadline; v2DOCX download15stimeout; impact unverified; no rescore"
+        "notice": "SCN1182839",
+        "url": "https://www.e-licitatie.ro/pub/notices/simplified-notice/v2/view/100248165",
+        "deadline": "2026-12-16T15:00:00+02:00",
+        "clarification_deadline_calculated": "2026-12-10",
+        "hour_not_confirmed": true,
+        "verified": "OfficialnoticeI3D-6;technicaldocumentsstilloutstanding"
       }
     ]
   },
@@ -18949,6 +19420,113 @@
     "capture_window": {
       "from": "2026-12-09T09:22:00+02:00",
       "to": "2026-12-09T09:38:00+02:00"
+    },
+    "complete": false
+  },
+  "metadata_recovery_2026_12_10": {
+    "capture_window": {
+      "from": "2026-12-10T09:46:00+02:00",
+      "to": "2026-12-10T09:56:45+02:00"
+    },
+    "common_list": {
+      "published_from": "2026-12-03T00:00:00+02:00",
+      "tender_from": "2026-12-10T00:00:00+02:00",
+      "types": "all",
+      "states": "all",
+      "cpv": null,
+      "text": null,
+      "total": 490,
+      "unique_rows": 490,
+      "pages": 5,
+      "all_pages_traversed": true,
+      "by_type": {
+        "CN": 185,
+        "SCN": 230,
+        "RFQ": 0,
+        "RFD": 69,
+        "PC": 6,
+        "DC": 0
+      }
+    },
+    "ADV": {
+      "published_from": "2026-12-03T00:00:00+02:00",
+      "all_types": true,
+      "cpv": null,
+      "text": null,
+      "total": 1121,
+      "unique_confirmed": 1021,
+      "remaining_at_least": 100,
+      "pages_controls_visited": "1-12 plus replay",
+      "all_results_traversed": false,
+      "pagination_issue": "Some next-page actions retained previous rows; replay15swaittimedout; deduplicatedactualnoticefieldnotfirstIDintitle.",
+      "resume": "Requery overlapping date slices/filters; do not resume from page index."
+    },
+    "SCH": {
+      "published_from": "2026-11-10T00:00:00+02:00",
+      "all_types": true,
+      "total": 516,
+      "unique": 516,
+      "pages": 6,
+      "all_pages_traversed": true,
+      "impact_audited": [
+        "SCH019123"
+      ]
+    },
+    "MC": {
+      "published_from": "2026-11-10T00:00:00+02:00",
+      "total": 352,
+      "unique": 352,
+      "pages": 4,
+      "all_pages_traversed": true,
+      "key": "actualnoticefield—notreferencedparentIDintitle",
+      "detail_read": "MC1040385"
+    },
+    "SAD": {
+      "all_dates": true,
+      "all_states": true,
+      "total": 91,
+      "rows": 91,
+      "pages": 1
+    },
+    "PI": {
+      "published_from": "2026-12-03T00:00:00+02:00",
+      "total": 6,
+      "rows": 6,
+      "software_component_confirmed": false
+    },
+    "plans": {
+      "published_from": "2026-12-03T00:00:00+02:00",
+      "total_initial": 198,
+      "rendered_rows_final": 199,
+      "mutable_list": true,
+      "internal_items_audited": 0
+    },
+    "classic_erates": {
+      "published_from": "2026-12-03T00:00:00+02:00",
+      "total": 0,
+      "rows": 0
+    },
+    "catalog": {
+      "published_from_filter": "2026-12-03T06:50:00+02:00",
+      "published_to_filter": "2026-12-11T00:00:00+02:00",
+      "text": "cloud",
+      "state": "in_progress",
+      "rows_displayed_read": 2,
+      "global_total": null,
+      "all_named_supplier": true,
+      "detail_urls_not_obtained": true,
+      "remaining": "Otherterms/states/CPV,03Dec00-06:50,history"
+    },
+    "awards": {
+      "published_from": "2026-11-10T00:00:00+02:00",
+      "text": "software",
+      "all_types": true,
+      "total": 44,
+      "rows": 44,
+      "pages": 1,
+      "details_read": [
+        "CAN1174109"
+      ]
     },
     "complete": false
   }
