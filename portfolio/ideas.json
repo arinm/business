@@ -2,8 +2,8 @@
   {
     "slug": "dubqa-sprint-ro",
     "title": "DubQA Sprint RO",
-    "score": 74,
-    "status": "Challenger #1 — gate deschis",
+    "score": 66,
+    "status": "Watch — concurent exact; gate deschis până la 11 decembrie",
     "aliases": [
       "Romanian AI dubbing QA",
       "dublaj AI română",
@@ -17,7 +17,8 @@
     "risk": "El Turco este concurent exact; marja depinde de review uman, iar calitatea motoarelor crește.",
     "next": "Două plăți sau un pilot ≥€100",
     "related": [
-      "radar/oportunitati-2026-12-09.html"
+      "radar/oportunitati-2026-12-09.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "dubbing",
@@ -26,14 +27,14 @@
       "human QA",
       "video"
     ],
-    "scoreDate": "2026-12-09",
-    "lastCommitteeReview": null
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "gamelqa-ro-express",
     "title": "GameLQA RO Express",
-    "score": 70,
-    "status": "Challenger nou — fără gate",
+    "score": 61,
+    "status": "Watch — LQA matur; pilot plătit lipsă",
     "aliases": [
       "Romanian game localization QA",
       "LQA română",
@@ -47,7 +48,8 @@
     "risk": "Cererea pentru română poate fi mică; furnizorii LQA maturi oferă deja serviciul.",
     "next": "Un pilot plătit ≥€399",
     "related": [
-      "radar/oportunitati-2026-12-09.html"
+      "radar/oportunitati-2026-12-09.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "gaming",
@@ -55,14 +57,14 @@
       "Romanian",
       "QA"
     ],
-    "scoreDate": "2026-12-09",
-    "lastCommitteeReview": null
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "bidmatrix-ro",
     "title": "BidMatrix RO",
-    "score": 68,
-    "status": "Challenger nou — fără gate",
+    "score": 58,
+    "status": "Signal — ContractWIN contestă wedge-ul; avans lipsă",
     "aliases": [
       "SICAP evidence matrix",
       "tender compliance matrix",
@@ -76,7 +78,8 @@
     "risk": "ContractWIN și e-SICAP sunt concurenți direcți; trustul juridic încetinește vânzarea.",
     "next": "Un caiet real și avans €195",
     "related": [
-      "radar/oportunitati-2026-12-09.html"
+      "radar/oportunitati-2026-12-09.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "SICAP",
@@ -84,14 +87,14 @@
       "evidence matrix",
       "Romania"
     ],
-    "scoreDate": "2026-12-09",
-    "lastCommitteeReview": null
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "examroute-speak",
     "title": "ExamRoute Speak",
-    "score": 66,
-    "status": "Challenger nou — fără gate",
+    "score": 54,
+    "status": "Signal — PrepFranco contestă prețul și scoring-ul",
     "aliases": [
       "TEF speaking Romania",
       "TCF oral mock",
@@ -105,7 +108,8 @@
     "risk": "TAM românesc îngust, scoring contestabil și competitori globali.",
     "next": "Cinci plăți sau două pachete profesor",
     "related": [
-      "radar/oportunitati-2026-12-09.html"
+      "radar/oportunitati-2026-12-09.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "education",
@@ -114,8 +118,8 @@
       "speaking",
       "Romania"
     ],
-    "scoreDate": "2026-12-09",
-    "lastCommitteeReview": null
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "crypto-d212-preflight-ro",
@@ -187,8 +191,8 @@
   {
     "slug": "accounting-practice-risk-queue",
     "title": "Accounting Practice Risk Queue + e-TVA Explainability",
-    "score": 74,
-    "status": "Watch — data și pilot plătit lipsă",
+    "score": 55,
+    "status": "Pause — Brivio/NION/Odoo contestă wedge-ul; date și pilot lipsă",
     "aliases": [
       "e-TVA explainability",
       "P300ETVA D300",
@@ -207,7 +211,8 @@
       "briefings/chatgptANALIZA-2026-11-18.html",
       "briefings/chatgptANALIZA-2026-11-20.html",
       "briefings/2026-11-24.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "accounting",
@@ -217,8 +222,8 @@
       "ANAF",
       "Romania"
     ],
-    "scoreDate": "2026-11-20",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "returguard-ro-cee",
@@ -259,7 +264,7 @@
     "slug": "wound-handoff-ro",
     "title": "Wound Handoff RO",
     "score": 62,
-    "status": "Watch — intră #10 cu gate deschis",
+    "status": "Watch — pilot și validare MDR/GDPR lipsă",
     "aliases": [
       "wound documentation",
       "home care handoff",
@@ -276,7 +281,8 @@
     "related": [
       "radar/oportunitati-2026-12-01.html",
       "radar/oportunitati-2026-12-03.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "healthcare",
@@ -285,14 +291,14 @@
       "handoff",
       "Romania"
     ],
-    "scoreDate": "2026-12-03",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "bioaudio-evidence-pack",
     "title": "BioAudio Evidence Pack",
     "score": 58,
-    "status": "Watch în afara Top 10",
+    "status": "Watch — seturi reale și buget lipsă",
     "aliases": [
       "biodiversity audio",
       "environmental evidence",
@@ -308,7 +314,8 @@
     "next": "Două seturi reale și un pilot plătit",
     "related": [
       "radar/oportunitati-2026-12-01.html",
-      "radar/oportunitati-2026-12-03.html"
+      "radar/oportunitati-2026-12-03.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "biodiversity",
@@ -317,8 +324,8 @@
       "environmental evidence",
       "Europe"
     ],
-    "scoreDate": "2026-12-03",
-    "lastCommitteeReview": "2026-12-06"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "supplier-evidence-pack-ro-cee",
@@ -357,8 +364,8 @@
   {
     "slug": "handoverchain",
     "title": "HandoverChain",
-    "score": 69,
-    "status": "Watch — inspector plătitor lipsă",
+    "score": 55,
+    "status": "Pause — produse white-label ieftine; inspector plătitor lipsă",
     "aliases": [
       "apartament nou",
       "snagging",
@@ -376,7 +383,8 @@
     "related": [
       "radar/oportunitati-2026-12-01.html",
       "radar/oportunitati-2026-11-29.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "proptech",
@@ -385,8 +393,8 @@
       "garantie",
       "Romania"
     ],
-    "scoreDate": "2026-12-01",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "visitproof-horeca",
@@ -523,7 +531,7 @@
     "slug": "pid-bridge-eu",
     "title": "PID Bridge EU",
     "score": 63,
-    "status": "Watch — feed și pilot lipsă",
+    "status": "Watch — feed și pilot lipsă; gate 13 decembrie",
     "aliases": [
       "M-PID",
       "NS-PID",
@@ -547,7 +555,8 @@
       "radar/oportunitati-2026-11-25.html",
       "radar/oportunitati-2026-11-23.html",
       "radar/oportunitati-2026-11-21.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "customs",
@@ -557,14 +566,14 @@
       "Romania",
       "EU"
     ],
-    "scoreDate": "2026-11-29",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "bilet-clar",
     "title": "Bilet Clar",
     "score": 68,
-    "status": "Watch — gate clinic încă deschis",
+    "status": "Watch — pilot clinic și aprobare clinician lipsă",
     "aliases": [
       "externare accesibilă",
       "discharge instructions",
@@ -583,7 +592,8 @@
       "radar/oportunitati-2026-11-23.html",
       "radar/oportunitati-2026-11-21.html",
       "radar/oportunitati-2026-11-19.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "healthcare",
@@ -593,8 +603,8 @@
       "Romania",
       "QR"
     ],
-    "scoreDate": "2026-11-23",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "grija-la-telefon",
@@ -800,8 +810,8 @@
   {
     "slug": "ai-native-accounting",
     "title": "AI-native Accounting RO/CEE",
-    "score": 60,
-    "status": "Pause — CECCAR, preț și distribuție bancară",
+    "score": 50,
+    "status": "Pause — regula CECCAR 51% și execuție solo nefezabilă",
     "aliases": [
       "AI accounting",
       "contabilitate AI",
@@ -821,7 +831,8 @@
       "radar/investment-committee-2026-09-30.html",
       "radar/investment-committee-2026-09-27.html",
       "briefings/chatgptANALIZA-2026-08-26.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "contabilitate",
@@ -829,8 +840,8 @@
       "software",
       "IMM"
     ],
-    "scoreDate": "2026-12-08",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "payment-fraud-bec-guard",
@@ -972,7 +983,7 @@
     "slug": "made-in-eu-preflight",
     "title": "Made-in-EU Local-Content Preflight",
     "score": 68,
-    "status": "Watch — BOM și buyer lipsă",
+    "status": "Watch — lider condiționat; BOM și buyer lipsă",
     "aliases": [
       "Made in EU",
       "local content",
@@ -991,7 +1002,8 @@
       "radar/investment-committee-2026-09-30.html",
       "radar/investment-committee-2026-09-27.html",
       "radar/oportunitati-2026-09-26.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
     "tags": [
       "procurement",
@@ -1000,8 +1012,8 @@
       "Made in EU",
       "CEE"
     ],
-    "scoreDate": "2026-11-28",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "kidspass",
@@ -1348,8 +1360,8 @@
   {
     "slug": "auditevidence-lite",
     "title": "AuditEvidence Lite",
-    "score": 72,
-    "status": "Watch — pilot plătit lipsă",
+    "score": 60,
+    "status": "Watch — pricing SMB contestă oferta; pilot lipsă",
     "aliases": [
       "audit evidence",
       "control evidence",
@@ -1370,16 +1382,17 @@
     ],
     "related": [
       "radar/oportunitati-2026-12-03.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
-    "scoreDate": "2026-12-03",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "ai-exit-vault",
     "title": "AI Exit Vault",
-    "score": 72,
-    "status": "Watch — trei plăți lipsă",
+    "score": 52,
+    "status": "Pause — free/low-cost competitors; plățile lipsesc",
     "aliases": [
       "AI data export",
       "ChatGPT export",
@@ -1400,16 +1413,17 @@
     ],
     "related": [
       "radar/oportunitati-2026-12-03.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
-    "scoreDate": "2026-12-03",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "cellproof",
     "title": "CellProof",
-    "score": 69,
-    "status": "Watch — acces industrial lipsă",
+    "score": 55,
+    "status": "Pause — GullySystem și OEE matur; accesul la celulă lipsește",
     "aliases": [
       "robot cell handoff",
       "production evidence",
@@ -1430,10 +1444,11 @@
     ],
     "related": [
       "radar/oportunitati-2026-12-03.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
-    "scoreDate": "2026-12-03",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "reel2routine-ro",
@@ -1460,16 +1475,17 @@
     ],
     "related": [
       "radar/oportunitati-2026-12-03.html",
-      "radar/investment-committee-2026-12-08.html"
+      "radar/investment-committee-2026-12-08.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
-    "scoreDate": "2026-12-03",
-    "lastCommitteeReview": "2026-12-08"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "claimproof-desk",
     "title": "ClaimProof Desk",
     "score": 63,
-    "status": "Watch / human review",
+    "status": "Watch — acces legal, reviewer și pilot lipsă",
     "aliases": [
       "insurance claim evidence",
       "warranty claim",
@@ -1489,9 +1505,11 @@
       "human in loop"
     ],
     "related": [
-      "radar/oportunitati-2026-12-03.html"
+      "radar/oportunitati-2026-12-03.html",
+      "radar/investment-committee-2026-12-10.html"
     ],
-    "scoreDate": "2026-12-03"
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   },
   {
     "slug": "agentready-action-map",
@@ -1525,5 +1543,36 @@
     ],
     "scoreDate": "2026-12-07",
     "lastCommitteeReview": "2026-12-08"
+  },
+  {
+    "slug": "rollup-administrare-cladiri-cee",
+    "title": "Roll-up AI administrare clădiri CEE",
+    "score": 52,
+    "status": "Signal — model validat în Polonia, nefezabil solo",
+    "aliases": [
+      "property management roll-up",
+      "administrator bloc AI",
+      "Nava CEE"
+    ],
+    "buyer": "Firme mici de administrare rezidențială și asociații de proprietari.",
+    "problem": "Administrarea, contabilitatea, documentele, reparațiile și relația cu locatarii sunt fragmentate în firme mici.",
+    "wedge": "Achiziție sau participare în operatori locali, apoi automatizarea documentelor și relației cu locatarii; nu simplu SaaS.",
+    "test": "Verifică 10 administratori, trei tranzacții/succesiuni și economia per apartament înainte de orice capital.",
+    "gate": "Un operator cu minimum 20 de blocuri deschide datele și acceptă discuție de tranzacție sau pilot plătit.",
+    "risk": "Necesită capital, operator și M&A; BlocManagerNET este foarte ieftin, iar Nava are peste 35 mil. EUR disponibili.",
+    "next": "Un operator real și economics per apartament",
+    "related": [
+      "briefings/2026-12-10.html",
+      "radar/investment-committee-2026-12-10.html"
+    ],
+    "tags": [
+      "proptech",
+      "property management",
+      "roll-up",
+      "CEE",
+      "AI"
+    ],
+    "scoreDate": "2026-12-10",
+    "lastCommitteeReview": "2026-12-10"
   }
 ]
