@@ -3024,12 +3024,45 @@
     "note": "0 HOT confirmed in partial verification. Domnesti WATCH47 after public notice+lot detail, CS/fisa download timed out. APASERV SKIP26. Filipeștii deadline change recovered without assigning a new commercial score. ADV1021unique/1121displayed;100rowsoutstanding. All14completecursorsremainnull."
   },
   "publication": {
-    "state": "publication_requested_verification_pending",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-10.html",
     "expected_base": "07af967fb1e1c2f1f4471c26d1b6148434fbc7a8",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-10.html",
-    "coverage_complete": false
+    "coverage_complete": false,
+    "report_commit": "8c4c4890d29bab97d34f50fbfd6bb08b328e92bc",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-10 08:03:45 UTC",
+    "workflows": [
+      {
+        "id": 48500978491,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48500978491"
+      },
+      {
+        "id": 48500976508,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48500976508"
+      }
+    ],
+    "verification": "Allfourcommittedfilesmatchedexactly;bothPagesworkflowssucceeded;report,radarcardandhomepageintroHTTP200andexactgeneratedcontent. All14completecoveragecursorsremainnull;ADV100rowsoutstanding.",
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "exact_generated_content": true,
+      "report_bytes": 28402,
+      "radar_index_bytes": 33880,
+      "homepage_bytes": 106560,
+      "checked_paths": [
+        "radar/sicap-2026-12-10.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
