@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 10 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 22 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Joi, 10 decembrie 2026</span><span>Ediția analizată: nr. 22</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 22, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-10.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e conectorul AI pentru cabinetele de contabilitate peste SmartBill și Oblio: niciun producător român nu are încă un conector oficial, deși în Japonia freee, Money Forward și Yayoi îl oferă deja. Turele part-time și videoul cu Moș Crăciun merg doar ca nișe, pentru că există deja concurenți în România</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Conector AI (Claude/ChatGPT) pentru cabinete: extras bancar, reconciliere și remindere peste SmartBill și Oblio</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO, estul UE)</b><span>Ture scurte part-time pentru HoReCa, retail și curățenie, cu calculator de cost după noua lege</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Video personalizat cu Moș Crăciun în română, generat cu AI, vândut prin reclame până pe 24 decembrie</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Conector AI pentru contabilitate:</strong> pentru SmartBill și Oblio există doar conectori făcuți de alții, care emit facturi. Niciunul nu face categorizare, reconciliere sau o vedere a cabinetului pe toți clienții. CECCAR are peste 47.000 de membri. În Franța, Germania și Japonia producătorii își oferă singuri conectorul, adesea gratuit. Același lucru se poate întâmpla și în România, și asta e riscul principal.</li>
+    <li><strong>Ture part-time:</strong> Giggle (din Ungaria) și Tura9 (Timișoara) lucrează deja pe piață, dar nu își publică tarifele. Contractele part-time au scăzut de la 1,18 mil. în 2022 la 939.561 la finalul lui 2025, deci noua lege poate readuce o parte din ele. Bariera e juridică: o tură de 4 ore cere fie autorizație de agent de muncă temporară, fie un contract în Revisal pentru fiecare tură. Japonia e dominată de Timee, care ia un comision mediu de 28,8%.</li>
+    <li><strong>Video cu Moș Crăciun:</strong> n-am găsit un vânzător românesc cu prețuri în lei. Portable North Pole are însă site în română, iar Synthesia și CapCut fac gratuit un video cu numele copilului. În Polonia, Poșta vinde videouri de la 37,79 zł (≈9 €). Mai rămân 14 zile de sezon.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Conector AI pentru cabinetele de contabilitate, peste SmartBill, Oblio și Saga</h2>
+  <p class="dek">Un plugin (MCP) pentru Claude sau ChatGPT care citește extrasul bancar și facturile din SmartBill sau Oblio, categorizează tranzacțiile, face reconcilierea și trimite remindere de plată. Ar funcționa pe toți clienții unui cabinet, după modelul QuickBooks. Cine plătește: cabinetele de contabilitate (per client administrat) și IMM-urile. Vine din semnalul <a href="../editii/ed-2026-12-10.html#ai">„QuickBooks în Claude: contabilitatea IMM-urilor americane se face din chat”</a> (02 · AI) și din a treia mișcare a ediției. Analizele din <a href="an-2026-11-28.html">28 noiembrie</a> și <a href="an-2026-12-01.html">1 decembrie</a> au acoperit deja raportul de anomalii SPV–extras și recuperarea facturilor. Aici e nou stratul de agent, adică lucrul din chat.</p>
+
+  <div class="item"><h3>O precizare la premisă</h3>
+    <p>N-am găsit în surse independente cifra din ediție de „peste 85.000 de firme în beta”. În directorul de conectori Claude apare <strong>„QuickBooks Labs (Beta)”</strong>, adăugat în octombrie 2026. Are 120 de unelte, printre care categorizarea tranzacțiilor din feed-ul bancar, reconcilierea pe extras, remindere de plată și lucrul pe mai multe firme client. Vechiul conector QuickBooks iese din director pe 22 decembrie 2026. Cifra de 85.000 apare în presa românească, dar despre utilizatorii SmartBill în 2023. Direcția pieței e oricum clară: softurile de contabilitate devin unelte pe care agenții le folosesc direct.</p>
+    <p class="src"><a href="https://claude.com/connectors/intuit-quickbooks-labs">Claude · QuickBooks Labs</a> · <a href="https://claude.com/marketplace/connectors/quickbooks">Claude · QuickBooks</a> · <a href="https://www.forbes.ro/smartbill-integreaza-smart-accounts-primul-serviciu-automat-de-open-banking-autorizat-de-bnr-319148">Forbes România</a></p></div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Niciun producător român nu are un conector MCP oficial. Există conectori făcuți de terți, dar doar pentru facturare. AnythingMCP (HelpCode) are un conector SmartBill cu 22 de unelte: emite facturi și proforme și verifică statusul plății (ghid din 20 noiembrie 2026). UsefulAPI are un MCP pentru Oblio, „neafiliat cu Oblio”, care trimite facturi în SPV și înregistrează plăți. Mai există servere open-source pentru Oblio și pentru e-Factura. Cosmio (Cluj, lansat pe 18 noiembrie) face contabilitate externalizată cu AI și open banking, de la 290 lei/lună cu TVA, după o investiție de 200.000 € (raportat). SmartBill are deja date bancare prin Smart Accounts, serviciu de open banking autorizat de BNR, iar CEO-ul spune că firma vrea să devină „un coleg în echipa antreprenorului”.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>CECCAR are peste 47.000 de membri (raportat, 2024). În România sunt ~1,07 mil. de firme active (agregare privată, iulie 2026). Prin e-Factura au trecut 1,24 mld. de facturi în 2025, iar SPV are 3,67 mil. de utilizatori.</dd>
+    <dt>Prețuri</dt><dd>MCP-ul UsefulAPI pentru Oblio costă între 0 (50 de apeluri) și 95 $/lună (raportat). Softurile de bază pe care s-ar construi conectorul costă între ~2,4 și ~17 €/lună (vezi graficul). Un preț de 5 € pe client administrat pe lună e ipoteză de testat.</dd>
+    <dt>Bariere</dt><dd>La SmartBill, API-ul e inclus doar în pachetele Platinum și eCommerce, iar documentele create prin API se scad din plan. Saga e program desktop, fără un conector cunoscut. Cabinetele au obligații de secret profesional și GDPR față de datele clienților. Cel mai mare risc e ca SmartBill sau Oblio să lanseze singure varianta oficială.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: conectorii existenți acoperă doar emiterea de facturi. Golul e partea de cabinet: extras, reconciliere și remindere pe toți clienții, cu aprobare umană. Fereastra poate fi scurtă.</dd></dl>
+    <p class="src"><a href="https://anythingmcp.com/guides/connect-smartbill-to-claude">AnythingMCP</a> · <a href="https://mcpservers.org/servers/usefulapi-io-oblio">UsefulAPI Oblio MCP</a> · <a href="https://glama.ai/mcp/servers/valentinludu/oblio-mcp">oblio-mcp</a> · <a href="https://mcpservers.org/servers/github-com-foreverworks-mcps-tree-main-servers-anaf-efactura">MCP e-Factura</a> · <a href="https://www.revistabiz.ro/investitie-de-200-000-de-euro-in-cosmio-fintech-un-startup-romanesc-care-combina-ai-automatizarea-si-expertiza/">Revista Biz · Cosmio</a> · <a href="https://www.wall-street.ro/articol/finante-banci/smartbill-vrea-sa-devina-un-coleg-in-echipa-antreprenorului-ce-spune-ceo-ul.html">Wall-Street.ro</a> · <a href="https://financialintelligence.ro/profesia-contabila-la-ceas-aniversar-103-ani-de-la-infiintarea-celui-mai-mare-organism-profesional-din-romania/">Financial Intelligence · CECCAR</a> · <a href="https://startupcafe.ro/radiografia-firmelor-din-romania-peste-1-milion-activeaza-in-prezent-104239">StartupCafe</a> · <a href="https://cursdeguvernare.ro/anaf-primele-cifre-privind-utilizarea-infrastructurii-digitale-peste-12-mld-de-facturi-electronice-367-mil-de-utilizatori-spv.html">Curs de Guvernare</a> · <a href="https://www.infocontact.ro/tarife-smartbill-2026/">InfoContact</a> · <a href="https://www.apideck.com/integrations/country/romania/lang/ro.md">Apideck</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat (nișă în țările mici)</h3><dl>
+    <dt>Cine o face deja</dt><dd>Pennylane (Franța) are un MCP oficial, doar pentru citire, cu 29 de unelte. Cu el, un cabinet poate lucra pe tot portofoliul de clienți, de la planul Essentiel în sus. Xero are un server MCP oficial. În Germania au MCP oficial Lexware Office (doar pe nivelul XL), easybill, Qonto și Norman. DATEV și sevDesk au doar conectori făcuți de terți (după Norman, care e concurent).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Banii intră în agenții pentru contabilitate. Sumary (Danemarca/Marea Britanie) a luat 25 mil. $ seed în noiembrie 2026. Kabilio (Spania) a luat 10 mil. € și spune că lucrează cu aproape 500 de cabinete. Integral (Germania) a luat 18 mil. €, mika (Germania) 6 mil. €, iar Neno (Olanda) 6,6 mil. € (raportat).</dd>
+    <dt>Prețuri</dt><dd>Conectorii oficiali sunt incluși în abonamente, adică nu se plătesc separat. N-am găsit prețuri pentru conectorii DATEV făcuți de terți (pagina a refuzat accesul).</dd>
+    <dt>Bariere</dt><dd>Producătorii mari livrează singuri conectorul. Startupurile finanțate vând direct cabinetelor. Se aplică GDPR, AI Act și, din 2030, ViDA.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pe piețele mari. Golul rămâne doar în țările cu softuri locale fără MCP oficial, cum e România. Pentru restul Europei de Est n-am date.</dd></dl>
+    <p class="src"><a href="https://claude.com/marketplace/connectors/pennylane-mcp">Claude · Pennylane</a> · <a href="https://mcpservers.org/servers/XeroAPI/xero-mcp-server">Xero MCP</a> · <a href="https://norman.finance/de/blog/mcp-server-buchhaltung">Norman</a> · <a href="https://fintech.global/2026/11/10/sumary-raises-25m-to-challenge-europes-accounting-sector/">FinTech Global · Sumary</a> · <a href="https://thenextweb.com/news/kabilio-raises-e10m-to-bring-ai-agents-to-accounting-firms">The Next Web · Kabilio</a> · <a href="https://tech.eu/2026/09/16/integral-lands-eur18m-series-a-for-ai-native-accounting-and-tax-services/">Tech.eu · Integral</a> · <a href="https://tech.eu/2026/09/23/german-ai-startup-mika-raises-eur6m-to-simplify-accounting-and-tax-for-smes">Tech.eu · mika</a> · <a href="https://tech.eu/2026/08/25/dutch-ai-native-financial-services-startup-neno-secures-eur66m-for-european-expansion/">Tech.eu · Neno</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Cei trei mari producători japonezi de software contabil au deja MCP oficial. freee are unul open-source pe GitHub și, din martie 2026, și o versiune remote, pentru înregistrări contabile și facturi. Money Forward are MCP din martie 2026, fără cost suplimentar, iar din iunie funcționează și cu Microsoft 365 Copilot. Yayoi îl anunță din decembrie 2026. În India, Zoho Books are MCP oficial cu reconciliere bancară și remindere de plată (aprilie 2026).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Japonia are 82.756 de consultanți fiscali (zeirishi) înregistrați (noiembrie 2026). Money Forward oferă suport pentru MCP doar cabinetelor partenere, deci distribuția trece prin rețelele producătorilor.</dd>
+    <dt>Prețuri</dt><dd>freee pentru firme: 5.480 ¥, 8.980 ¥ și 39.780 ¥ pe lună, cu MCP-ul inclus (raportat).</dd>
+    <dt>Bariere</dt><dd>Conectorul e gratuit, oferit chiar de producător. Mai sunt bariera de limbă și distribuția prin parteneri locali.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Un jucător din România nu are o șansă realistă aici (estimare). Japonia e utilă ca semnal: acolo producătorii au livrat conectorul în mai puțin de un an.</dd></dl>
+    <p class="src"><a href="https://github.com/freee/freee-mcp">freee MCP (GitHub)</a> · <a href="https://www.freee.co.jp/kb/kb-ai/freee-mcp/">freee</a> · <a href="https://biz.moneyforward.com/accounting/smb/function/mcp/">Money Forward</a> · <a href="https://cloud.watch.impress.co.jp/docs/news/2120736.html">Impress Cloud Watch</a> · <a href="https://www.yayoi-kk.co.jp/kaikei/kaikei-next/function/mcp/">Yayoi</a> · <a href="https://www.freee.co.jp/accounting/small-medium/pricing/">freee · prețuri</a> · <a href="https://www.agaroot.jp/zeirishi/column/tax-accountants/">Agaroot</a> · <a href="https://www.zoho.com/blog/books/model-context-protocol-accounting-software.html">Zoho Books</a></p></div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Softurile românești peste care s-ar construi conectorul</strong><span>euro pe lună, fără TVA, plan de facturare</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="SmartBill eCommerce, cu API: 17,27 €/lună (raportat)"><span class="bl">SmartBill eCommerce</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">17,27 €</span></div><div class="bar" role="listitem" data-tip="SmartBill Facturare Platinum, cu API: 9,82 €/lună (raportat)"><span class="bl">SmartBill Platinum</span><span class="bt"><i style="--v:56.9%"></i></span><span class="bv">9,82 €</span></div><div class="bar" role="listitem" data-tip="SmartBill Facturare Gold, fără API: 8,62 €/lună (raportat)"><span class="bl">SmartBill Gold</span><span class="bt"><i style="--v:49.9%"></i></span><span class="bv">8,62 €</span></div><div class="bar" role="listitem" data-tip="SmartBill Facturare Silver, fără API: 5,84 €/lună (raportat)"><span class="bl">SmartBill Silver</span><span class="bt"><i style="--v:33.8%"></i></span><span class="bv">5,84 €</span></div><div class="bar" role="listitem" data-tip="Oblio: 29 €/an, ≈2,42 €/lună (estimare), cu API inclus"><span class="bl">Oblio*</span><span class="bt"><i style="--v:14.0%"></i></span><span class="bv">2,42 €</span></div></div><p class="src">Surse: <a href="https://www.infocontact.ro/tarife-smartbill-2026/">InfoContact</a> (SmartBill Silver, Gold, Platinum), <a href="https://quasa.io/ro/media/smartbill-sau-oblio-factura-ieftina-devine-scumpa-cand-magazinul-creste">Quasa</a> (eCommerce, Oblio). *Preț anual împărțit la 12, calculul redacției. Doar Platinum, eCommerce și Oblio includ accesul la API.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> pornești de la serverele MCP open-source pentru Oblio, unde API-ul e inclus în plan, și construiești un demo. Demo-ul încarcă extrasul bancar, propune categoriile și potrivirea cu facturile și scrie reminderele, toate cu aprobarea omului. Faci o pagină „Asistent AI pentru cabinete: extras, reconciliere și remindere în Claude/ChatGPT, 5 € per client administrat pe lună”, cu listă de așteptare. O distribui în grupurile de contabili de pe Facebook și LinkedIn și suni 10 cabinete cu 30–150 de clienți.</p>
+    <p><strong>Ce măsori:</strong> câte cabinete se înscriu pe listă, câte acceptă un pilot cu date reale (prag orientativ: 3 din 10) și ce volum de extrase au pe lună.</p>
+    <p><strong>Ce ar invalida ideea:</strong> cabinetele refuză accesul la datele clienților din cauza secretului profesional sau a GDPR; spun că reconcilierea e deja rezolvată de open banking-ul din SmartBill; SmartBill sau Oblio anunță un MCP oficial gratuit, cum au făcut freee și Money Forward.</p></div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Ture scurte part-time pentru HoReCa, retail și curățenie, după noua lege a contribuțiilor</h2>
+  <p class="dek">O platformă pe care angajatorul postează o tură de 2–4 ore, iar lucrători verificați o preiau. Pornirea se face low-budget, cu un calculator al costului part-time după noua lege, folosit ca magnet de clienți. Cine plătește: angajatorii, printr-un comision pe tura plasată (estimarea ediției: 8–15%) sau un abonament. Vine din semnalul <a href="../editii/ed-2026-12-10.html#ro-eu">„Part-time-ul nu mai e taxat ca salariul minim: legea e votată, mai lipsește promulgarea”</a> (04 · Oportunități RO/UE) și din a doua mișcare a ediției.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Giggle, venit din Ungaria, lucrează pe modelul cu zilieri. S-a lansat oficial în România în februarie 2025 și avea peste 7.000 de lucrători și peste 40 de angajatori după două luni. În Ungaria a ocupat peste 70.000 de joburi (raportat). Tura9 e o aplicație HoReCa pentru joburi temporare și permanente, prezentă mai ales în Timișoara. Are ~1.000 de joburi și angajări și o investiție sub 100.000 € (raportat); plătește doar angajatorul. DeLucru se ocupă de muncă ocazională pentru meseriași. Agențiile clasice de muncă temporară nu au fost verificate una câte una.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Contractele part-time erau 1.182.428 pe 31 mai 2022. După anunțul taxării la nivelul salariului minim au coborât la 985.655 (4 august 2022), iar pe 31 decembrie 2025 erau 939.561, din 6.477.997 de contracte active (raportat, Ministerul Muncii). Federația Patronatelor din Industria Ospitalității (FPIOR) raportează un deficit de personal în HoReCa de 20–25% la nivel național și de până la 50% în stațiuni, în sezon.</dd>
+    <dt>Prețuri</dt><dd>Nici Giggle, nici Tura9 nu își publică tarifele. Comisionul de 8–15% n-are încă un reper local.</dd>
+    <dt>Bariere</dt><dd>Un agent de muncă temporară are nevoie de autorizație pe 2 ani și de o garanție de 25 de salarii minime brute (HG 1256/2011, după o sursă din 2012, de verificat). Regimul de zilier e permis în restaurante, baruri și catering (CAEN 5610, 5630, 5621), cu înscriere în registrul transmis la ITM înainte de începerea lucrului și maximum 90 de zile pe an la același beneficiar. Pentru retail și curățenie nu l-am verificat. O platformă care doar pune în legătură părțile lasă angajatorul să facă câte un contract în Revisal pentru fiecare tură, ceea ce e greoi la ture de 4 ore. În plus, directiva UE privind munca prin platforme trebuia transpusă până pe 2 decembrie 2026.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: există jucători, dar niciunul nu domină și niciunul nu are tarife transparente. Șansa realistă e o verticală sau un oraș, cu calculatorul de cost și alegerea formei legale (zilier, part-time sau agenție) livrate ca serviciu.</dd></dl>
+    <p class="src"><a href="https://economedia.ro/giggle-platforma-pentru-munca-flexibila-lansata-oficial-in-romania-aplicatia-conecteaza-companiile-cu-lucratorii-pentru-sarcini-temporare.html">Economedia · Giggle</a> · <a href="https://www.romania-insider.com/giggle-flexible-work-platform-launch-romania-2025">Romania Insider</a> · <a href="https://www.capital.ro/parte-solutie-mihai-lilea-rezolvare-problemelor-horeca-ajutorul-tura9.html">Capital · Tura9</a> · <a href="https://www.revistabiz.ro/delucru-ro-platforma-care-aduce-munca-ocazionala-in-era-digitala/">Revista Biz · DeLucru</a> · <a href="https://www.economica.net/ministerul-muncii-numarul-contractelor-de-munca-cu-norma-intreaga-a-crescut-dupa-anuntul-privind-taxarea-celor-part-time-la-nivelul-salariului-minim_603613.html">Economica.net</a> · <a href="https://www.capital.ro/numarul-contractelor-de-munca-active-din-romania-a-scazut-in-2025-peste-249-000-de-contracte-au-disparut-intr-un-singur-an.html">Capital · contracte 2025</a> · <a href="https://www.capital.ro/deficitul-de-forta-de-munca-in-horeca-atinge-si-50-in-statiunile-turistice.html">Capital · deficit HoReCa</a> · <a href="https://www.romania-insider.com/p-tax-flash-conditions-and-procedure-of-authorizing-temporary-work-agency">Romania Insider · agent de muncă temporară</a> · <a href="https://startupcafe.ro/domenii-zilieri-restaurante-bar-catering-2019-htm-9795">StartupCafe · zilieri</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat în Vest, nișă în Est</h3><dl>
+    <dt>Cine o face deja</dt><dd>Indeed Flex (Marea Britanie), Temper (Olanda, Marea Britanie, Franța), Brigad (Franța, peste 10.000 de clienți, raportat), Jobandtalent și Zenjob.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Giggle citează o proiecție de 43 mil. de lucrători pe platforme în UE, față de 28,3 mil. în 2022 (raportat). Capitalul vine, dar mai greu: Jobandtalent a luat 92 mil. € în aprilie 2025 la o evaluare de 1,3 mld. €, în scădere față de 2,35 mld. $ în 2021. Zenjob a strâns o serie D de 50 de milioane.</dd>
+    <dt>Prețuri</dt><dd>Indeed Flex: 15% din plata lucrătorului plus contribuțiile la asigurările sociale britanice (raportat). Temper: taxă fixă de 4,90 €/oră în Olanda și 3,50 £/oră în Marea Britanie, iar lucrătorul costă de la 16 €/oră (raportat). La o tură plătită cu 21 €/oră, taxa Temper înseamnă ~23% (estimare).</dd>
+    <dt>Bariere</dt><dd>Directiva (UE) 2024/2831 privind munca prin platforme: prezumția de raport de muncă acolo unde platforma dirijează și controlează munca, reguli pentru managementul algoritmic și raportare către autorități. Se adaugă regulile naționale pentru munca temporară.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Vest, unde jucătorii sunt bine finanțați, deși runda în scădere a Jobandtalent arată că modelul nu e ușor. Estul Europei pare prost deservit (estimare): în căutări n-au apărut Brigad, Temper sau Indeed Flex în România, iar singurul care se extinde e Giggle.</dd></dl>
+    <p class="src"><a href="https://indeedflex.co.uk/?p=1934">Indeed Flex</a> · <a href="https://go.temper.works/business/pricing">Temper</a> · <a href="https://www.brigad.co/en-gb/mkt-business/brigad-solution-hospitality">Brigad</a> · <a href="https://techcrunch.com/2025/04/10/jobandtalent-raises-103m-on-a-down-round-1-5b-valuation-as-it-looks-to-ai-to-recruit-temps">TechCrunch · Jobandtalent</a> · <a href="https://www.unleash.ai/gig-economy/news/zenjob-closes-50m-series-d">Unleash · Zenjob</a> · <a href="https://www.lexisnexis.co.uk/legal/news/commission-calls-for-implementation-of-the-platform-work-directive">LexisNexis · directiva platformelor</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Timee (タイミー, listată la Bursa din Tokyo) domină piața. A doua e Sharefull (grupul Persol): peste 7,5 mil. de descărcări și ~55.000 de firme (august 2024, raportat). Mercari Hello s-a închis pe 18 decembrie 2025, după ~1,5 ani, din cauza „schimbărilor pieței și ale utilizării” (raportat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Timee a intermediat ture de 36,17 mld. ¥ într-un singur trimestru (T1 al anului fiscal 2026, +21%), cu venituri de 10,86 mld. ¥, 13,4 mil. de lucrători înregistrați și 440.000 de conturi de firme (raportat). Piața de „spot work” avea 64,8 mld. ¥ în anul fiscal 2022, după Yano.</dd>
+    <dt>Prețuri</dt><dd>Comisionul mediu al Timee e de 28,8% din valoarea turelor (raportat).</dd>
+    <dt>Bariere</dt><dd>După ghidul Ministerului Muncii din iulie 2025, contractul se consideră încheiat în momentul în care lucrătorul aplică, iar din septembrie 2025 angajatorul nu mai poate anula tura în ultimul moment, în principiu. La asta se adaugă limba și distribuția locală.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Dacă nici Mercari n-a rezistat, un jucător din România nu are o șansă realistă. Japonia arată doar că modelul ține la un comision de ~29%. Pentru Asia de Sud-Est și India nu avem date.</dd></dl>
+    <p class="src"><a href="https://corp.timee.co.jp/conts/wp-content/uploads/2026/03/Presentation_for_FY2026.4_1Q_Financial_Results.pdf">Timee · rezultate T1</a> · <a href="https://www.businessinsider.jp/article/293165/">Business Insider Japan</a> · <a href="https://k-tai.watch.impress.co.jp/docs/news/2054859.html">Impress · Mercari Hello</a> · <a href="https://www.itmedia.co.jp/business/spv/2510/17/news040.html">ITmedia</a> · <a href="https://www.sbbit.jp/article/fj/172980">SBbit · ghidul ministerului</a></p></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> un landing cu calculatorul „Cât costă o tură de 4 ore: part-time după noua lege, zilier sau agenție”. Îl trimiți la 50–80 de restaurante, cafenele și firme de curățenie dintr-un singur oraș, prin mesaje, grupuri HoReCa și telefon. La final întrebi: „Vă trimitem un om verificat la următoarea tură, cu un comision de 12%?”</p>
+    <p><strong>Ce măsori:</strong> câți lasă emailul după calculator, câte ture reale sunt cerute și câți acceptă comisionul.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 ture cerute din ~50 de contacte calificate; răspunsuri de tipul „folosim Giggle sau zilieri și ne ajunge”; un jurist confirmă că, fără autorizație de agent de muncă temporară, turele part-time de câteva ore cer câte un contract în Revisal de la angajator.</p></div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Video personalizat cu Moș Crăciun, în română, generat cu AI</h2>
+  <p class="dek">Un video în care Moșul strigă copilul pe nume, cu voce românească, vândut ca plată unică de 49–79 de lei prin reclame Meta până pe 24 decembrie. Formula se poate refolosi de 1 iunie, de Paște și la zile de naștere. Cine plătește: părinții și bunicii. Vine din semnalul <a href="../editii/ed-2026-12-10.html#idei">„Videoclipuri personalizate de Crăciun cu AI: produs de trei săptămâni, vândut prin reclame”</a> (01 · Idei) și din prima mișcare a ediției.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Portable North Pole (PNP) are site în 20 de limbi, printre care româna, dar conversația live cu Moșul merge doar în 6 limbi, fără română (raportat). N-am putut confirma dacă videourile PNP au voce românească. Synthesia oferă gratuit un video AI cu Moșul, cu script de maximum 250 de caractere, în peste 140 de limbi. Dreamina (CapCut) are un generator în română. Un startup din Târgu Mureș a anunțat în 2024 mesaje video AI de la Moș și chat interactiv, fără preț public. Telekom a avut în 2020 „Sună Moșu”, apeluri video la 1 € plus TVA. N-am găsit un produs românesc plătit, cu prețuri în lei.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>3.669.800 de rezidenți sub 18 ani la 1 ianuarie 2026 și 145.700 de nou-născuți în 2025 (INS, prin Edupedu). Asta înseamnă ~2 mil. de copii de 0–9 ani (estimare, calculată egal pe vârste). 6 din 10 români alocă cel mult 700 de lei pentru cadouri (sondaj tbi bank, decembrie 2024).</dd>
+    <dt>Prețuri</dt><dd>Nu există un reper românesc. 49–79 de lei înseamnă ≈10–16 € (estimare), peste Poșta poloneză (~9 €) și sub Nordpolgruß (19,90 €).</dd>
+    <dt>Bariere</dt><dd>Numele și eventual poza copilului sunt date personale ale unui minor, deci trebuie consimțământul părintelui și ștergere rapidă. Din 2 august 2026, AI Act (art. 50) cere ca un conținut deepfake să fie marcat ca generat cu AI, ceea ce poate strica „magia”. Reclamele trebuie țintite la părinți, iar regulile Meta n-au fost verificate. Concurența gratuită e la un click.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nu e nimeni dedicat în lei, dar un simplu „video cu numele” e ușor de înlocuit cu o unealtă gratuită. Diferențierea trebuie să vină dintr-un Moș „de-al nostru”, cu voce românească naturală, livrare în câteva minute și pachet cu scrisoare și apel.</dd></dl>
+    <p class="src"><a href="https://www.portablenorthpole.com/llms.txt">PNP</a> · <a href="https://www.synthesia.io/santa">Synthesia</a> · <a href="https://dreamina.capcut.com/ro-ro/ai-video/custom-santa-video">Dreamina</a> · <a href="https://spotmedia.ro/stiri/it/premiera-in-romania-copiii-pot-vorbi-cu-mos-craciun-pe-un-chat-interactiv">Spotmedia</a> · <a href="https://www.revistabiz.ro/suna-mosu-noul-program-work-from-home-initiat-de-telekom/">Revista Biz · Sună Moșu</a> · <a href="https://www.edupedu.ro/romania-a-avut-in-2025-cei-mai-putini-nou-nascuti-inregistrati-din-ultimii-96-de-ani-populatia-de-copii-a-scazut-cu-20-in-ultimii-20-de-ani/">Edupedu · INS</a> · <a href="https://adevarul.ro/economie/6-din-10-romani-aloca-sub-700-de-lei-pentru-2408917.html">Adevărul · tbi bank</a> · <a href="https://www.cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026">Cooley · AI Act art. 50</a></p></div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>PNP acoperă și poloneza, ceha, slovaca, maghiara, bulgara, greaca și croata și raportează peste 31 de milioane de instalări. Elfi (Polonia) face video de 6–9 minute cu numele și pozele copilului, are domenii în Marea Britanie, Franța și Brazilia și e vândut și prin Poșta poloneză. Fonia (Polonia, 2026) oferă un apel interactiv de la Moș gratuit pentru utilizatorii noi. Nordpolgruß (Germania) cere 19,90 € pentru video (din ediție, neverificat separat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Comenzile online de filme și scrisori de la Moș prin Poczta Polska au fost „de aproape 4 ori mai mari” de la un an la altul în decembrie 2025 (raportat). N-am găsit finanțări recente în nișă.</dd>
+    <dt>Prețuri</dt><dd>În Polonia, de la 37,79 la 67,79 zł per comandă (vezi graficul). 37,79 zł ≈ 8,9 € (estimare). Elfi cu reducere: 41,99 zł.</dd>
+    <dt>Bariere</dt><dd>Aceleași cerințe de GDPR pentru minori și AI Act. PNP acoperă deja aproape toate limbile din Est, iar apelurile gratuite coboară prețul la care se așteaptă clienții.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: un lider global cu limbile din Est, distribuție prin poștă în Polonia și oferte gratuite.</dd></dl>
+    <p class="src"><a href="https://www.portablenorthpole.com/llms.txt">PNP</a> · <a href="https://www.stacksocial.com/sales/elfi-video-from-santa-1-child">StackSocial · Elfi</a> · <a href="https://ie.trustpilot.com/review/www.elfisanta.uk">Trustpilot · Elfi UK</a> · <a href="https://www.poczta-polska.pl/en/news/swieta-z-poczta-polska-filmy-i-listy-od-mikolaja-hitem-sprzedazy/">Poczta Polska</a> · <a href="https://www.telepolis.pl/wiadomosci/fonia-telefon-od-swietego-mikolaja-swieta-2026">Telepolis · Fonia</a></p></div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>Japan Post intermediază scrisori de la Oficiul Poștal al lui Moș Crăciun din Finlanda; clientul plătește doar timbrul de 100 ¥ pentru cartea poștală de răspuns. Aplicațiile japoneze gratuite fac apel sau video cu Moșul, dar fără numele copilului; un articol recomandă ChatGPT pentru personalizare. HeyGen are un generator de video AI cu Moș în japoneză. În Coreea, aplicația „Apel de la Moș Crăciun” e gratuită, cu pachete de puncte de la 900 la 11.000 ₩.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Părinții japonezi alocă în medie 9.125 ¥ pentru cadoul de Crăciun al copilului în 2026, în creștere al treilea an la rând (sondaj Bandai, 600 de părinți cu copii de 3–12 ani).</dd>
+    <dt>Prețuri</dt><dd>N-am găsit un serviciu japonez plătit de video cu numele copilului.</dd>
+    <dt>Bariere</dt><dd>Voce japoneză naturală, încrederea într-o marcă străină, plățile locale. Alternativele gratuite domină.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente: obiceiul există și se cheltuie bani pe cadouri, dar n-avem dovezi de cerere plătită pentru video. Pentru Filipine n-am găsit date utile. Fără partener local, șansele unui jucător din România sunt mici.</dd></dl>
+    <p class="src"><a href="https://www.post.japanpost.jp/int/ems/greeting/special/santaletter.html">Japan Post</a> · <a href="https://app-liv.jp/articles/153296/">App-Liv</a> · <a href="https://www.heygen.com/ja-jp/tool/ai-santa-video">HeyGen</a> · <a href="https://apps.apple.com/kr/app/%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B9%E3%81%8B%E3%82%89%E9%9B%BB%E8%A9%B1/id6737301527">App Store Coreea</a> · <a href="https://resemom.jp/article/2026/12/03/88538.html">ReseMom · Bandai</a></p></div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Video de la Moș Crăciun în Polonia</strong><span>zloți per comandă</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Poczta Polska, Premium (video + apel), mai mulți copii: 67,79 zł"><span class="bl">Poșta, Premium frați</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">67,79 zł</span></div><div class="bar" role="listitem" data-tip="Poczta Polska, Ekspres film + apel, 1 copil: 57,79 zł"><span class="bl">Poșta, Ekspres</span><span class="bt"><i style="--v:85.2%"></i></span><span class="bv">57,79 zł</span></div><div class="bar" role="listitem" data-tip="Poczta Polska, Standard, mai mulți copii: 57,79 zł"><span class="bl">Poșta, Standard frați</span><span class="bt"><i style="--v:85.2%"></i></span><span class="bv">57,79 zł</span></div><div class="bar" role="listitem" data-tip="Poczta Polska, Premium (video + apel), 1 copil: 47,79 zł"><span class="bl">Poșta, Premium</span><span class="bt"><i style="--v:70.5%"></i></span><span class="bv">47,79 zł</span></div><div class="bar" role="listitem" data-tip="Elfi, cu reducere de 30% (Pepper.pl): 41,99 zł"><span class="bl">Elfi (-30%)</span><span class="bt"><i style="--v:61.9%"></i></span><span class="bv">41,99 zł</span></div><div class="bar" role="listitem" data-tip="Poczta Polska, Standard, 1 copil: 37,79 zł (≈8,9 €, estimare)"><span class="bl">Poșta, Standard</span><span class="bt"><i style="--v:55.7%"></i></span><span class="bv">37,79 zł</span></div></div><p class="src">Surse: <a href="https://sklep.poczta-polska.pl/en/Categories/Christmas-2024/Santa-Claus/Santa-Claus-Video/">magazinul Poczta Polska</a> (pagina e din sezonul 2024), <a href="https://www.pepper.pl/promocje/film-wideo-od-mikolaja-30-at-elfi-1386094">Pepper.pl</a>. Pentru comparație, intervalul propus în ediție, 49–79 lei, înseamnă ≈10–16 € (estimare).</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci (11–18 decembrie):</strong> în prima zi, o pagină în română cu un video-mostră de 30–45 de secunde („Moșul îi spune pe nume lui Andrei”), cu voce românească naturală, plată unică de 49 de lei sau 79 de lei cu apel inclus. Pagina are consimțământ GDPR și mențiunea „generat cu AI”, adresată părintelui. Apoi rulezi reclame Meta către părinții de 25–45 de ani, cu 300–500 de lei (estimare), și livrezi manual primele comenzi în maximum 2 ore.</p>
+    <p><strong>Ce măsori:</strong> costul pe click, procentul de vizite care ajung la plată, costul pe client față de 49 de lei și comenzile pe zi.</p>
+    <p><strong>Ce ar invalida ideea:</strong> conversie sub ~1% sau cost pe client peste preț; comentarii de tipul „îl fac gratis pe Synthesia sau PNP”; Meta respinge reclamele pentru că implică minori. Dacă testul eșuează acum, același canal se poate testa din nou pentru 1 iunie.</p></div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 10 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din <a href="../editii/ed-2026-12-10.html">ediția nr. 22</a> după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus. Ele nu repetă ideile din analizele din <a href="an-2026-12-07.html">7 decembrie</a>, <a href="an-2026-12-04.html">4 decembrie</a>, <a href="an-2026-12-01.html">1 decembrie</a>, <a href="an-2026-11-28.html">28</a> și <a href="an-2026-11-25.html">25 noiembrie</a>. Ideea 1 se apropie de rapoartele de reconciliere analizate deja, așa că aici s-a verificat doar stratul de agent. Am lăsat deoparte monitorul taxelor locale (depinde de o ordonanță nepublicată și de voturi ce se încheie pe 31 decembrie), feed-ul „citibil de agenți” (apropiat de auditul analizat pe 1 decembrie) și auditul agenților de cod (cerere încă neclară). Fiecare cifră are link la sursă. <strong>Verdicte:</strong> „loc liber” = n-am găsit pe nimeni care să facă exact asta pe piața respectivă; „loc pentru nișă sau diferențiere” = există jucători, dar un segment, o limbă sau un model de preț rămân neacoperite; „aglomerat” = mai mulți jucători serviți bine, la prețuri mici; „date insuficiente” = nu există destule surse. <strong>„Raportat”</strong> = cifră declarată de companie sau de sursă, neauditată. <strong>„Estimare”</strong> = calculul nostru, pornind de la cifrele citate. Prețurile propuse în testele de 7 zile sunt ipoteze, nu cifre din surse.</p>
+  <p>Limitări (după a doua încercare): pagina de întrebări frecvente PNP a cerut aprobare de acces, care a expirat în rularea automată, așa că prețurile Magic Pass și vocea în română a videourilor PNP rămân neconfirmate. Articolul Wall-Street.ro cu CEO-ul SmartBill s-a deschis de două ori doar cu rezumatul, deci nu știm dacă SmartBill plănuiește agenți sau MCP. Pagina de prețuri pentru conectorii DATEV (taxandbytes.de), două articole FrenchWeb despre Brigad (finanțare, comision) și comparația de prețuri photoaistudio.com au refuzat accesul automat sau au dat eroare. Comunicatul Yano despre piața japoneză de „spot work” are cifrele doar în imagini. Cifra de „85.000 de firme în beta” pentru QuickBooks din ediție n-a putut fi confirmată. Prețurile Nordpolgruß vin din ediție. Pagina Poczta Polska e din sezonul 2024. Condițiile pentru agenții de muncă temporară vin dintr-o sursă din 2012. N-am verificat individual tarifele agențiilor Adecco, Gi Group, Lugera și Manpower, regulile Meta pentru reclamele care implică minori și nici piețele din Asia de Sud-Est și India pentru ideile 2 și 3. Profit.ro blochează accesul automat. Pentru Japonia s-a căutat și în japoneză; numele și cifrele au fost traduse.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 1 cere verificarea obligațiilor de secret profesional și GDPR ale cabinetelor. Ideea 2 cere un jurist de dreptul muncii pentru forma legală (zilier, part-time sau agent de muncă temporară) și pentru transpunerea directivei privind munca prin platforme. Ideea 3 cere verificarea consimțământului parental, a marcajului AI și a regulilor Meta.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
