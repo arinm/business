@@ -3318,13 +3318,46 @@
     "note": "Zero confirmed new opportunities because liveverificationunavailable, not absence of market. NohistoricalWATCHrevalidated; allscoresunchanged; allpreviousbacklogincludingADV100retained; no complete cursor advanced."
   },
   "publication": {
-    "state": "publication_requested_verification_pending",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-11.html",
     "expected_base": "c7ed0e08458a0a25bb1e80f107d205d5e3b31e98",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-11.html",
     "coverage_complete": false,
-    "source_verification_state": "unavailable"
+    "source_verification_state": "unavailable",
+    "report_commit": "b1e9f6656a7101d84e05a24f49d6fd367ecc3092",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-11 07:33:21 UTC",
+    "workflows": [
+      {
+        "id": 48737173815,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48737173815"
+      },
+      {
+        "id": 48737172001,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/48737172001"
+      }
+    ],
+    "verification": "Allfourcommittedfilesmatchedexactly;bothPagesworkflowssucceeded;report,radarcardandhomepageintroHTTP200andexactgeneratedcontent. SICAPsourceverificationremainsunavailable;all14completecursorsunchanged;all58decisionsandbacklogsretained.",
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "exact_generated_content": true,
+      "report_bytes": 20595,
+      "radar_index_bytes": 35076,
+      "homepage_bytes": 107358,
+      "checked_paths": [
+        "radar/sicap-2026-12-11.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
