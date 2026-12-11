@@ -1,5 +1,88 @@
 [
   {
+    "slug": "condo-handover-evidence-pack",
+    "title": "Condo Handover Evidence Pack RO/CEE",
+    "score": 77,
+    "status": "Validate service-first",
+    "aliases": [
+      "predare administrator",
+      "administrator handover",
+      "asociatie proprietari gap log"
+    ],
+    "buyer": "Firmă de administrare care preia o asociație de proprietari.",
+    "problem": "Documentele, soldurile, contractele, accesul și incidentele trebuie predate rapid, dar primirea nu înseamnă verificare.",
+    "wedge": "Inventar primit/verificat, reconciliere și gap log cu probe; nu contabilitate lunară.",
+    "test": "12 contacte București/Cluj cu o predare în 30 zile și ofertă audit 500 lei.",
+    "gate": "O predare reală și avans de minimum 500 lei înainte de MVP.",
+    "risk": "Eveniment rar, date sensibile, acces blocat și funcție ușor de copiat.",
+    "next": "Un avans de 500 lei din 12 contacte.",
+    "related": [
+      "radar/oportunitati-2026-12-11.html"
+    ],
+    "tags": [
+      "proptech",
+      "handover",
+      "evidence",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-11"
+  },
+  {
+    "slug": "interview-english-drill-ro",
+    "title": "Interview English Drill RO",
+    "score": 64,
+    "status": "Test-only",
+    "aliases": [
+      "interview English",
+      "tech interview speaking"
+    ],
+    "buyer": "Developer român care susține interviuri tech în engleză.",
+    "problem": "Are nevoie urgentă de practică vocală și feedback specific rolului.",
+    "wedge": "Simulare vocală și rubrică localizată pentru interviuri tech, nu tutor generic.",
+    "test": "Checkout 79 lei către 20 developeri și cinci coachi.",
+    "gate": "Cinci plăți sau doi coachi cu câte cinci credite.",
+    "risk": "Concurență globală și nevoie episodică.",
+    "next": "Cinci plăți înainte de build.",
+    "related": [
+      "radar/oportunitati-2026-12-11.html"
+    ],
+    "tags": [
+      "education",
+      "consumer",
+      "career",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-11"
+  },
+  {
+    "slug": "elder-remote-ro",
+    "title": "Elder Remote RO",
+    "score": 61,
+    "status": "Watch",
+    "aliases": [
+      "parent remote setup",
+      "TV remote senior"
+    ],
+    "buyer": "Adult care configurează telefonul și televizorul unui părinte.",
+    "problem": "Interfețele și depanarea de la distanță sunt prea complexe pentru utilizatori vârstnici.",
+    "wedge": "Setup de familie cu butoane mari și fallback ghidat, nu telecomandă generică.",
+    "test": "Test pe cinci modele TV și precomenzi anuale.",
+    "gate": "Zece familii plătesc anticipat 19,99 EUR/an.",
+    "risk": "Fragmentare hardware, suport ridicat și gratuite.",
+    "next": "Testează cinci modele și zece precomenzi.",
+    "related": [
+      "radar/oportunitati-2026-12-11.html"
+    ],
+    "tags": [
+      "consumer",
+      "family",
+      "accessibility",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-11"
+  },
+  {
     "slug": "dubqa-sprint-ro",
     "title": "DubQA Sprint RO",
     "score": 66,
