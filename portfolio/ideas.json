@@ -2,8 +2,8 @@
   {
     "slug": "condo-handover-evidence-pack",
     "title": "Condo Handover Evidence Pack RO/CEE",
-    "score": 77,
-    "status": "Validate service-first",
+    "score": 62,
+    "status": "Watch — concurent direct; service-first",
     "aliases": [
       "predare administrator",
       "administrator handover",
@@ -14,10 +14,11 @@
     "wedge": "Inventar primit/verificat, reconciliere și gap log cu probe; nu contabilitate lunară.",
     "test": "12 contacte București/Cluj cu o predare în 30 zile și ofertă audit 500 lei.",
     "gate": "O predare reală și avans de minimum 500 lei înainte de MVP.",
-    "risk": "Eveniment rar, date sensibile, acces blocat și funcție ușor de copiat.",
-    "next": "Un avans de 500 lei din 12 contacte.",
+    "risk": "BlocPay acoperă deja procesul-verbal de preluare, soldurile și restanțele la abonament 0 lei; eveniment rar, acces dificil, WTP nedovedit.",
+    "next": "O predare reală și avans 500 lei din 12 contacte până la 13 decembrie; altfel Pause.",
     "related": [
-      "radar/oportunitati-2026-12-11.html"
+      "radar/oportunitati-2026-12-11.html",
+      "radar/investment-committee-2026-12-12.html"
     ],
     "tags": [
       "proptech",
@@ -26,7 +27,7 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-11"
+    "scoreDate": "2026-12-12"
   },
   {
     "slug": "interview-english-drill-ro",
@@ -86,7 +87,7 @@
     "slug": "dubqa-sprint-ro",
     "title": "DubQA Sprint RO",
     "score": 66,
-    "status": "Watch — concurent exact; gate deschis până la 11 decembrie",
+    "status": "Pause — gate de plată expirat",
     "aliases": [
       "Romanian AI dubbing QA",
       "dublaj AI română",
@@ -98,10 +99,11 @@
     "test": "Raport demo pentru un clip public și ofertă 299 lei/10 minute către 25 prospecte.",
     "gate": "Două plăți la 299 lei sau un pilot B2B de minimum €100 în 48h.",
     "risk": "El Turco este concurent exact; marja depinde de review uman, iar calitatea motoarelor crește.",
-    "next": "Două plăți sau un pilot ≥€100",
+    "next": "Reia numai cu două plăți la 299 lei sau un pilot B2B ≥100 EUR; fără build.",
     "related": [
       "radar/oportunitati-2026-12-09.html",
-      "radar/investment-committee-2026-12-10.html"
+      "radar/investment-committee-2026-12-10.html",
+      "radar/investment-committee-2026-12-12.html"
     ],
     "tags": [
       "dubbing",
