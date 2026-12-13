@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 13 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 22 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Duminică, 13 decembrie 2026</span><span>Ediția analizată: nr. 23</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 23, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-13.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e monitorizarea părinților rămași acasă cu senzori pe care nu trebuie să-i poarte, plătită de copiii din diaspora: în România se vând doar brățări SOS. SEO-ul livrat direct în codul site-urilor de software are cel mai ieftin test, iar migrarea din Etsy e o piață de câteva mii de magazine</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Monitorizarea vârstnicilor cu senzori în casă, fără brățară, abonament plătit de copiii din diaspora</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO, UE)</b><span>SEO și vizibilitate în ChatGPT pentru firmele de software, livrate ca pull request, la preț fix lunar</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Migrare din Etsy pe magazin propriu și pe eMAG pentru artizanii români, după termenii despre AI din 16 decembrie</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Monitorizarea vârstnicilor:</strong> Telesenior și Tibesmed vând brățări și pandantive SOS cu dispecerat, de la 79 la 129 de lei pe lună. N-am găsit pe nimeni care să combine senzori în casă, care detectează lipsa de activitate, cu vânzare directă către diaspora. În Germania și Japonia piața e ocupată, iar prețurile sunt mici.</li>
+    <li><strong>SEO livrat ca pull request:</strong> uneltele de monitorizare a vizibilității în AI sunt aglomerate și foarte finanțate. Peec AI din Berlin are peste 10 mil. $ ARR. Puțini fac însă modificările efectiv în codul site-ului. În România piața de software de produs e mică, deci e bună doar ca piață de test pentru o ofertă vândută în Europa.</li>
+    <li><strong>Migrarea din Etsy:</strong> nu există o agenție românească specializată, dar ultima cifră publică e de 1.023 de magazine Etsy din România, din 2016. Uneltele de migrare și listare costă între 9 și 35 $ pe lună. Valoarea poate veni doar din munca făcută pentru artizan: eMAG, actele fiscale, configurarea.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Monitorizarea părinților care locuiesc singuri, cu senzori în casă, plătită de copiii din diaspora</h2>
+  <p class="dek">Senzori de mișcare și de cădere instalați în casă, plus un gateway 4G, cu alertă trimisă copiilor și, la nevoie, unui dispecerat. Abonament lunar fără cost inițial, construit din senzori existenți, nu din hardware propriu. Vine din semnalul „DenPods: senzori de cădere pentru vârstnici vânduți ca abonament, 100.000 $ ARR din precomenzi” (149 $ pe lună, raportat), secțiunea 01 din <a href="../editii/ed-2026-12-13.html">ediția din 13 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Telesenior vinde abonamente cu brățară sau pandantiv și dispecerat. Pagina are o secțiune dedicată familiilor, iar prin Orange există o ofertă cu 10% reducere. Tibesmed (București și Ilfov) vinde teleasistență de la pachetul Red SOS Basic până la Red Elite, care detectează căderile. La Sfântu Gheorghe, primăria acoperă 70% dintr-un ceas Assisto cu detecție de cădere, oferit prin Fundația Diakónia, pentru peste 100 de beneficiari (octombrie 2025). N-am găsit pe nimeni cu senzori în casă vânduți direct diasporei.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>3,7 mil. de persoane de 65 de ani și peste la finalul lui 2022 și ~1,3 mil. de persoane care locuiesc singure (INS, citat de TVR Info). Articolul nu spune clar vârsta celor 1,3 mil. Circa 3,1 mil. de români trăiau în alt stat UE în 2024, după Eurostat: 1,07 mil. în Italia, 776.000 în Germania, 620.000 în Spania. Ordin de mărime (estimare): 1% din cei 1,3 mil. la 129 de lei pe lună ar fi ~13.000 de clienți și ~20 mil. de lei pe an.</dd>
+    <dt>Prețuri</dt><dd>Telesenior: 99 de lei pe lună (Esențial) și 129 de lei (Asist, cu detecție de cădere), plus 80 de lei la activare. Tibesmed: de la 79 la 899 de lei pe lună, prețuri marcate ca „orientative”. Sfântu Gheorghe: beneficiarul plătește 30 de lei pe lună. Toate raportate.</dd>
+    <dt>Bariere</dt><dd>Datele despre activitate și căderi sunt date de sănătate (GDPR, art. 9): e nevoie de consimțământul explicit al vârstnicului, nu doar al copilului care plătește. Dacă produsul promite „monitorizare medicală”, poate intra sub regulamentul dispozitivelor medicale (MDR); formularea „siguranță și alertă” reduce riscul. La țară lipsesc adesea Wi-Fi-ul și un instalator. N-am găsit decontare CNAS.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: brățara SOS e deja vândută la 79–129 de lei. Diferențierea trebuie să fie „nu poartă nimic” și „aflu dacă nu s-a mai mișcat de dimineață”, vândută copiilor din Italia, Germania și Spania.</dd></dl>
+    <p class="src"><a href="https://telesenior.ro/pachete">Telesenior · pachete</a> · <a href="https://avantaje-publisind.ro/avantaje/telefonie-mobila/orange-telesenior/">Orange · Telesenior</a> · <a href="https://tibesmed.ro/servicii-medicale/teleasistenta/">Tibesmed</a> · <a href="https://adevarul.ro/stiri-interne/evenimente/un-oras-din-romania-ofera-sprijin-seniorilor-2477288.html">Adevărul · Sfântu Gheorghe</a> · <a href="https://tvrinfo.ro/1-3-milioane-de-persoane-in-varsta-locuiesc-singure-in-romania-potrivit-ins-scaderea-natalitatii-si-migratia-au-creat-genera-ia-bunicilor-singuri_935740/">TVR Info · INS</a> · <a href="https://www.romania-insider.com/romania-first-eu-citizens-living-another-member-state-2025">Romania Insider · Eurostat</a> · <a href="https://www.aal-europe.eu/wp-content/uploads/2021/04/AAL-and-the-new-EC-Medical-Devices-regulation-final.pdf">AAL · MDR</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat (nișă pentru senzorii fără brățară)</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Germania, butonul de urgență la domiciliu (Hausnotruf) e vândut de ASB, DRK, Johanniter, Malteser și firme private. În Marea Britanie, Taking Care (Age UK) vinde alarme digitale cu detecție de cădere. La senzorii fără nimic purtat pe corp sunt firme finanțate, dar țintite mai ales pe centrele de îngrijire: Nobi (Belgia), Kepler Vision (Olanda), Vayyar (Israel).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Nobi a strâns 35 mil. € în Seria B (ianuarie 2025), Kepler Vision 1,5 mil. € de la ROM InWest (aprilie 2024), Vayyar 108 mil. $ în Seria E (iunie 2022). În Marea Britanie, trecerea liniilor analogice la digital are termen 31 ianuarie 2027 și afectează ~1,8 mil. de utilizatori de teleasistență.</dd>
+    <dt>Prețuri</dt><dd>Germania: 25,50 € pe lună la ASB, DRK, Johanniter și Malteser, exact suma decontată de casa de îngrijire (Pflegekasse) de la gradul 1; privații cer 30–34,95 € (vezi graficul). Age UK: 34,19 £ pe lună cu TVA, plus 83,99 £ la instalare. Toate raportate.</dd>
+    <dt>Bariere</dt><dd>Prețul e fixat de decontare în Germania, iar organizațiile caritabile mari au încrederea. Se aplică GDPR și, după caz, MDR. Pentru AI Act n-am găsit o sursă verificată pe acest tip de produs.</dd>
+    <dt>Verdict</dt><dd>Aglomerat la butonul SOS clasic. Nișă doar la senzorii fără brățară pentru familii. N-avem date despre țări prost deservite. Pentru un antreprenor român, Europa contează mai ales ca loc unde stau cumpărătorii, nu ca piață de concurat.</dd></dl>
+    <p class="src"><a href="https://www.aroundhome.de/notrufsystem/preise">Aroundhome · prețuri Hausnotruf</a> · <a href="https://personalalarms.ageuk.org.uk/pages/age-co-fall-alarm">Age UK</a> · <a href="https://www.which.co.uk/news/article/digital-voice-migration-deadline-pushed-back-to-2027-aGpVk3g7vWlP">Which?</a> · <a href="https://manda.be/articles/belgian-agetech-company-nobi-raises-35-million-euros-in-series-b-funding/">Nobi</a> · <a href="https://pharmiweb.com/press-release/2024-04-11/rom-inwest-invests-15-million-into-ai-and-computer-vision-company-kepler-vision-technologies">Kepler Vision</a> · <a href="https://techcrunch.com/2022/06/06/imaging-sensor-startup-vayyar-lands-108m-to-fuel-expansion/">TechCrunch · Vayyar</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Serviciile de supraveghere a vârstnicilor (mimamori) sunt oferite de Japan Post (apel telefonic sau vizita poștașului), de firmele de pază ALSOK și Secom și de Zojirushi, prin fierbătorul conectat i-POT, care anunță familia când nu e folosit.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>6,717 mil. de persoane de 65 de ani și peste locuiau singure în 2020, cu o proiecție de 10,839 mil. în 2050 (Cabinet Office, 2025). Mărimea pieței din studiile Yano: date insuficiente, paginile nu s-au deschis.</dd>
+    <dt>Prețuri</dt><dd>Japan Post: 1.070–1.280 ¥ pe lună pentru apel, 2.500 ¥ pentru vizită. ALSOK: 1.870–3.069 ¥. Zojirushi: 3.300 ¥. Toate raportate, toate sub prețurile din Europa.</dd>
+    <dt>Bariere</dt><dd>Încrederea în mărcile locale, vizitele fizice ale poștașului, produse ascunse în obiecte banale. Prețurile sunt foarte mici.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Un jucător mic din România n-are o șansă realistă (estimare). Lecția utilă: în Japonia se vinde „aflu dacă e bine” prin obiecte obișnuite, nu prin dispozitive medicale.</dd></dl>
+    <p class="src"><a href="https://www8.cao.go.jp/kourei/whitepaper/w-2025/gaiyou/pdf/1s1s2s.pdf">Cabinet Office · Cartea albă 2025</a> · <a href="https://www.post.japanpost.jp/life/mimamori/index.html">Japan Post</a> · <a href="https://news.mynavi.jp/article/chihou-152/">Mynavi · ALSOK</a> · <a href="https://internet.watch.impress.co.jp/docs/news/1485779.html">Impress · Zojirushi</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Butonul de urgență la domiciliu în Germania</strong><span>euro pe lună, preț de bază, februarie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="EasierLife: 34,95 €/lună (raportat)"><span class="bl">EasierLife</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">34,95 €</span></div><div class="bar" role="listitem" data-tip="Libify: 30,35 €/lună (raportat)"><span class="bl">Libify</span><span class="bt"><i style="--v:86.8%"></i></span><span class="bv">30,35 €</span></div><div class="bar" role="listitem" data-tip="ProVita: 30 €/lună (raportat)"><span class="bl">ProVita</span><span class="bt"><i style="--v:85.8%"></i></span><span class="bv">30,00 €</span></div><div class="bar" role="listitem" data-tip="ASB, DRK, Johanniter, Malteser: 25,50 €/lună, suma decontată de Pflegekasse (raportat)"><span class="bl">ASB, DRK, Johanniter, Malteser</span><span class="bt"><i style="--v:73.0%"></i></span><span class="bv">25,50 €</span></div></div><p class="src">Sursă: <a href="https://www.aroundhome.de/notrufsystem/preise">Aroundhome</a>. Pentru comparație, în România: Telesenior 99–129 de lei, ≈20–26 € (estimare la ~5 lei/€).</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română, „Senzori discreți pentru părinții tăi, fără brățară, 149 de lei pe lună, fără cost inițial”, cu precomandă și avans rambursabil de 50 de lei. O promovezi cu ~100–150 € pe Facebook și Instagram către românii din Italia, Germania, Spania și Marea Britanie și în 10 grupuri de diaspora. În paralel, 5–10 apeluri cu copii din diaspora: ce folosesc acum și dacă părintele ar purta o brățară.</p>
+    <p><strong>Ce măsori:</strong> avansurile plătite. Prag orientativ (estimare): sub ~5 avansuri la ~1.000 de vizitatori înseamnă cerere slabă.</p>
+    <p><strong>Ce ar invalida ideea:</strong> nimeni nu plătește avansul; oamenii cer doar butonul SOS, pe care Telesenior îl vinde deja la 99 de lei; cumpărătorii nu acceptă peste ~100 de lei; părinții refuză senzorii în casă.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>SEO și vizibilitate în ChatGPT pentru firmele de software, livrate ca pull request, la preț fix lunar</h2>
+  <p class="dek">Modificări tehnice și de conținut (schema, meta, llms.txt, pagini noi) trimise direct în codul site-ului, pentru site-uri pe Next.js sau Astro, cu abonament fix și fără ședințe. Vine din semnalul „FirstIndex: SEO livrat ca pull request pe GitHub, 1 mil. $ ARR în 66 de zile” (secțiunea 01) și din runda Curium (secțiunea 03) din <a href="../editii/ed-2026-12-13.html">ediția din 13 decembrie</a>.</p>
+
+  <div class="item"><h3>O precizare la premisă</h3>
+    <p>ARR Club confirmă cifrele FirstIndex: 2.000 $ pe lună sau un raport unic de 1.000 $, 1,01 mil. $ ARR la 66 de zile și peste 50 de clienți, toți firme de software (raportat). Modificările vin zilnic ca pull request și țintesc Google, ChatGPT, Perplexity și AI Overviews. Un profil StarterStory, compilat automat, dă un preț inițial de 1.000 $ pe lună și spune că cea mai mare parte a muncii o face Claude. Articolul Indie Hackers din 1 decembrie nu l-am găsit prin căutare.</p>
+    <p class="src"><a href="https://www.arr.club/signal/firstindex-hit-1m-arr-in-66-days-after-one-post-on-x">ARR Club · FirstIndex</a> · <a href="https://www.starterstory.com/businesses/firstindex">StarterStory</a></p>
+  </div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Agențiile SEO generaliste au adăugat optimizare pentru căutarea cu AI: SSB (Servicii SEO București) din 2025, AWISEE pe SaaS. GEOflux.ai, o unealtă românească, monitorizează vizibilitatea în ChatGPT și avea 15 clienți plătitori (raportat). N-am găsit o ofertă românească „modificări în repo, preț fix, doar pentru firme de software”.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>10.254 de firme de software au depus bilanț pe 2025, cu venituri în creștere cu 9% (ZF), dar fără separare între produs și outsourcing. 96% dintre firmele IT sunt microîntreprinderi (studiul ANIS). Startupurile românești au atras 103 mil. € în 40 de tranzacții în 2025, cu 20% mai puțin decât în 2024 (How to Web). Câte firme de software de produs există: date insuficiente.</dd>
+    <dt>Prețuri</dt><dd>SSB: de la 489 € pe lună pentru site-uri de prezentare. AWISEE dă ca preț tipic 500–1.000 € pe lună pentru startupuri și 1.000–3.000 € pentru firmele mijlocii. GEOflux: 100 sau 200 € pe lună. Toate raportate.</dd>
+    <dt>Bariere</dt><dd>Accesul de scriere în repo (soluție: pull request dintr-un fork), acord de confidențialitate și încredere. Multe firme au site-ul pe WordPress sau Webflow, nu în cod.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: oferta „în cod” lipsește, dar piața internă e mică. România e bună ca piață de test și pentru primele studii de caz.</dd></dl>
+    <p class="src"><a href="https://clutch.co/profile/ssb-servicii-seo-bucuresti">Clutch · SSB</a> · <a href="https://awisee.com/ro/blog/agenti-seo-romania/">AWISEE</a> · <a href="https://financiarul.ro/actualitate/geoflux-ai-vrea-venituri-de-50-000-de-euro-lunar-cu-optimizarea-pentru-chatgpt/">Financiarul · GEOflux</a> · <a href="https://www.zf.ro/business-hi-tech/vede-piata-it-cifrele-2025-peste-10-000-firme-software-companiile-23143961/galerie">ZF</a> · <a href="https://startupcafe.ro/piata-it-romania-23-miliarde-euro-un-sfert-exporturi-servicii-itc-studiu-anis-91343">StartupCafe · ANIS</a> · <a href="https://www.romania-insider.com/business/romanian-startups-funding-2025">Romania Insider · How to Web</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat la unelte, nișă la serviciul în cod</h3><dl>
+    <dt>Cine o face deja</dt><dd>Unelte de monitorizare: Peec AI (Berlin), Otterly.AI (Austria), Promptwatch (Amsterdam). Agenții SEO pentru SaaS, cum e Omnius (Londra), cu prețuri doar la cerere. Serviciul care face efectiv modificările în codul site-ului e încă rar.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Peec AI are peste 10 mil. $ ARR și o evaluare raportată de 200 mil. $ (iunie 2026), după o Serie A de 21 mil. $. Promptwatch a luat 6 mil. € seed (iulie 2026). În SUA, Profound a luat 180 mil. $ la o evaluare de 1,8 mld. $ (septembrie 2026), iar Curium 9 mil. $ seed (decembrie 2026).</dd>
+    <dt>Prețuri</dt><dd>Unelte (vezi graficul): Otterly de la 29 $ pe lună, Peec de la 95 $, AthenaHQ de la 295 $. Serviciul complet FirstIndex: 2.000 $. Între ele e loc pentru un preț de 500–900 € pe lună (estimare).</dd>
+    <dt>Bariere</dt><dd>AI Act, art. 50(4): din 2 august 2026, textul generat cu AI pe subiecte de interes public trebuie marcat, cu excepția celui revizuit de om. Accesul la repo cere un acord de prelucrare a datelor (GDPR).</dd>
+    <dt>Verdict</dt><dd>Aglomerat la monitorizare, unde câștigă uneltele de 29–95 $. Nișă pentru execuție: firme de software din Europa Centrală și de Est, Polonia și țările baltice, cu conținut în limba locală (estimare, fără date directe).</dd></dl>
+    <p class="src"><a href="https://thenextweb.com/news/peec-ai-200m-valuation-geo-ai-search">TNW · Peec AI</a> · <a href="https://tech.eu/2025/11/18/peec-ai-raises-21m-series-a-to-help-brands-win-in-ai-search/">Tech.eu · Peec AI</a> · <a href="https://tech.eu/2026/07/14/promptwatch-raises-eur6m-to-expand-its-end-to-end-ai-search-optimisation-platform/">Tech.eu · Promptwatch</a> · <a href="https://techcrunch.com/2024/12/18/ai-is-burying-company-web-sites-in-search-results-but-otterly-ai-thinks-it-can-help">TechCrunch · Otterly</a> · <a href="https://www.omnius.so/saas-seo-agency">Omnius</a> · <a href="https://thenextweb.com/news/profound-180m-series-d-ai-answer-engine-optimisation">TNW · Profound</a> · <a href="https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners">YourStory · Curium</a> · <a href="https://www.dglaw.com/eu-ai-act-guidance-expands-ai-disclosure-rules-for-advertisers-and-pr-teams/">DGLaw · AI Act</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Optimizarea pentru modelele AI (LLMO) e oferită de multe agenții japoneze cu prețuri publice: Uravation, Souzoh, TaTap, Nyle. Transcosmos a adoptat Profound pentru serviciul trans-GEO (25 noiembrie 2026).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Piața japoneză de software și servicii cloud: 3.686,8 mld. ¥ în anul fiscal 2024, cu o prognoză de 6.417 mld. ¥ în 2029 (ITR, prin ITmedia). Cifra nu e strict SaaS.</dd>
+    <dt>Prețuri</dt><dd>Tipic 200.000–500.000 ¥ pe lună, cu contract minim de 3–6 luni. Uravation: 200.000 ¥ pe lună plus 500.000 ¥ taxă inițială. Souzoh: de la 98.000 ¥. TaTap: 300.000 ¥. Toate raportate.</dd>
+    <dt>Bariere</dt><dd>Conținutul cere japoneză nativă, iar vânzarea merge prin relații și agenții mari.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Singura șansă realistă pentru un jucător din România e ca furnizor tehnic sub marca unei agenții japoneze (estimare).</dd></dl>
+    <p class="src"><a href="https://fyve.co.jp/web/blog/llmo-cost-breakdown-2026">Fyve · costuri LLMO</a> · <a href="https://uravation.com/llmo/llmo-taisaku-kaisha-hikaku/">Uravation · comparație</a> · <a href="https://nyle.co.jp/news/250424-01">Nyle</a> · <a href="https://martechedge.com/news/transcosmos-adopts-profound-to-strengthen-ai-search-optimization-in-japan">MarTech Edge · transcosmos</a> · <a href="https://blogs.itmedia.co.jp/business20/2026/12/saasitr.html">ITmedia · ITR</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Unelte de vizibilitate în căutarea cu AI</strong><span>dolari pe lună, abonament</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Peec AI Advanced: 495 $/lună (raportat)"><span class="bl">Peec AI Advanced</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">495 $</span></div><div class="bar" role="listitem" data-tip="Otterly Premium: 489 $/lună (raportat)"><span class="bl">Otterly Premium</span><span class="bt"><i style="--v:98.8%"></i></span><span class="bv">489 $</span></div><div class="bar" role="listitem" data-tip="AthenaHQ Starter: 295 $/lună (raportat)"><span class="bl">AthenaHQ Starter</span><span class="bt"><i style="--v:59.6%"></i></span><span class="bv">295 $</span></div><div class="bar" role="listitem" data-tip="Otterly Standard: 189 $/lună (raportat)"><span class="bl">Otterly Standard</span><span class="bt"><i style="--v:38.2%"></i></span><span class="bv">189 $</span></div><div class="bar" role="listitem" data-tip="Peec AI Starter: 95 $/lună (raportat)"><span class="bl">Peec AI Starter</span><span class="bt"><i style="--v:19.2%"></i></span><span class="bv">95 $</span></div><div class="bar" role="listitem" data-tip="Otterly Lite: 29 $/lună (raportat)"><span class="bl">Otterly Lite</span><span class="bt"><i style="--v:5.9%"></i></span><span class="bv">29 $</span></div></div><p class="src">Surse: <a href="https://www.shelby-ai.com/pricing/otterly/">Shelby · Otterly</a> · <a href="https://resources.rework.com/tools/aeo-ai-visibility/athenahq-vs-profound-vs-peec-ai">Rework · Peec AI, AthenaHQ</a>. Serviciul complet FirstIndex (2.000 $) lipsește din grafic, ca să rămână lizibil; uneltele doar măsoară, nu modifică site-ul.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> în zilele 1–2, o pagină cu oferta „SEO și vizibilitate în ChatGPT ca pull request-uri în repo, 590 € pe lună, fără contract minim”, cu audit gratuit. În zilele 2–5, alegi 40 de firme de software din România și CEE cu site pe Next.js sau Astro (se vede cu Wappalyzer) și trimiți fiecăreia un mesaj cu 3 probleme concrete găsite la ea: schema, llms.txt, meta sau ce spune ChatGPT despre produsul ei. Oferi un pull request demonstrativ gratuit.</p>
+    <p><strong>Ce măsori:</strong> în zilele 6–7, apelurile programate, pull request-urile acceptate și clienții plătitori. Prag orientativ: cel puțin 5 apeluri, 2 pull request-uri acceptate sau un client ori o scrisoare de intenție.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 răspunsuri din 40; refuzuri repetate de acces la repo; majoritatea au site-ul pe Webflow sau WordPress; clienții vor doar raportul de monitorizare, unde câștigă uneltele de 29–95 $.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Migrare din Etsy pe magazin propriu și pe eMAG pentru artizanii români</h2>
+  <p class="dek">Serviciu „făcut pentru tine”: magazin propriu cu produsele importate din Etsy, protecție împotriva colectării pentru AI, listare pe eMAG și Breslo, plus ajutor cu actele fiscale. Plătește artizanul: 500–1.500 de lei migrarea și 50–150 de lei pe lună listarea (estimarea redacției). Vine din semnalul „Etsy poate folosi produsele vânzătorilor pentru antrenarea AI din 16 decembrie” (secțiunea 04) și din prima mișcare din secțiunea 05 a <a href="../editii/ed-2026-12-13.html">ediției din 13 decembrie</a>.</p>
+
+  <div class="item"><h3>Contextul</h3>
+    <p>Termenii noi au apărut pe 26 octombrie, au fost revizuiți pe 23 noiembrie și intră în vigoare pe 16 decembrie 2026. Licența e perpetuă și irevocabilă, iar din textul din noiembrie a dispărut mențiunea „subject to opt-out rights”. Singura cale de opoziție e un email către responsabilul Etsy cu protecția datelor. Fortune descrie vânzători mari care au plecat, ca magazinul Cognitive Surplus, cu 67.000 de vânzări; Etsy are 5,8 mil. de vânzători activi în trimestrul 3 din 2026 (raportat). Nimeni n-a publicat câte magazine s-au închis. Go4IT a scris despre subiect pe 7 decembrie, fără vreun caz românesc.</p>
+    <p class="src"><a href="https://www.valueaddedresource.net/etsy-revises-ai-training-terms/">Value Added Resource</a> · <a href="https://fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping/">Fortune</a> · <a href="https://fourweekmba.com/ai-etsys-ai-terms-for-5-8m-sellers-take-effect-dec-16/">FourWeekMBA</a> · <a href="https://cybernews.com/ai-news/etsy-ai-training-seller-data/">Cybernews</a> · <a href="https://www.go4it.ro/content/content/inteligenta-artificiala/revolta-impotriva-inteligentei-artificiale-platforma-etsy-parasita-de-artisti-in-plin-sezon-al-sarbatorilor-19290891">Go4IT</a></p>
+  </div>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>easySales integrează magazinele cu eMAG și alte marketplace-uri. MerchantPro oferă magazin online cu import CSV, dar fără import din Etsy. CloudCart scrie deja ghiduri în română despre vânzarea pe Etsy. Gomag nu-și publică prețurile. N-am găsit o agenție românească specializată pe migrarea din Etsy.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente. Singura cifră publică: 1.023 de magazine Etsy din România, din 2016 (Marketplace Pulse). Chiar dublat sau triplat, numărul rămâne de câteva mii (estimare), iar câți vor să plece nu se știe. Canale alternative: Breslo, cu peste 200.000 de membri (raportat, 2018), și eMAG, cu peste 450 de vânzători de mărțișoare și vânzări în creștere cu 54% în 2026 (raportat).</dd>
+    <dt>Prețuri</dt><dd>easySales: de la 39 € pe lună (35 € pe plată anuală). MerchantPro: 0–59,99 $ pe lună. Toate raportate.</dd>
+    <dt>Bariere</dt><dd>Pentru eMAG, artizanul are nevoie de PFA, II sau SRL; dacă nu e plătitor de TVA, de un cod special de TVA (art. 317 din Codul fiscal); pragul OSS pentru vânzări în alte țări UE e de 10.000 € pe an. Pe magazin propriu pierde traficul Etsy. Pe Etsy plătea 4% + 0,30 € per comandă la plăți (raportat).</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu face serviciul complet în română, dar piața e mică și se poate termina după valul din decembrie. Merge doar ca serviciu cu om în spate, nu ca software.</dd></dl>
+    <p class="src"><a href="https://www.marketplacepulse.com/articles/etsy-shops-from-nearly-every-country-in-the-world-us-makes-up-75-percent">Marketplace Pulse</a> · <a href="https://easy-sales.com/en/pricing">easySales</a> · <a href="https://www.merchantpro.com/plans">MerchantPro</a> · <a href="https://cloudcart.com/ro/blog/vanzare-pe-etsy-din-romania">CloudCart</a> · <a href="https://startupcafe.ro/breslo-marketplace-handmade-manager-htm-5761">StartupCafe · Breslo</a> · <a href="https://startupcafe.ro/primavara-incepe-in-online-vanzarile-de-martisoare-pe-emag-au-crescut-cu-54-in-2026-95472">StartupCafe · eMAG</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat la unelte, nișă la serviciile locale</h3><dl>
+    <dt>Cine o face deja</dt><dd>Uneltele de listare multicanal și de migrare sunt multe: LitCommerce, Sellbrite, CedCommerce, LitExtension (migrare Etsy→Shopify de la 129 $). Marketplace-urile alternative cresc: Folksy (comision 6% sau 7,50 £ pe lună), UK Crafters Market, cu peste 1.000 de meșteșugari înscriși (raportat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente: n-am găsit finanțări recente în nișă și nici numărul de magazine care pleacă.</dd>
+    <dt>Prețuri</dt><dd>Abonamentele de intrare sunt între 9 și 35 $ pe lună (vezi graficul).</dd>
+    <dt>Bariere</dt><dd>Dreptul de opoziție din GDPR (art. 21) acoperă datele personale, nu neapărat designurile. Codul de practică al AI Act cere respectarea refuzului de colectare de text și date (art. 4(3) din Directiva 2019/790) exprimat prin robots.txt. Codul e voluntar, dar „magazin propriu cu refuzul configurat” e un argument de vânzare concret.</dd>
+    <dt>Verdict</dt><dd>Aglomerat la unelte, în engleză. Nișă pentru servicii în limbile locale din Est (România, Bulgaria, Ungaria), unde uneltele nu au suport (estimare).</dd></dl>
+    <p class="src"><a href="https://litcommerce.com/pricing/">LitCommerce</a> · <a href="https://www.capterra.com/p/149384/Sellbrite/pricing/">Capterra · Sellbrite</a> · <a href="https://apps.shopify.com/etsy-marketplace-integration">CedCommerce</a> · <a href="https://litextension.com/shopify-migration/etsy-to-shopify-migration.html">LitExtension</a> · <a href="https://shopappy.com/local-retail/local-marketplaces/etsy-ai-terms-uk-sellers-16-december">Shopappy</a> · <a href="https://uk.entrepreneur.com/business-news/uk-crafters-market-handmade-gifts-launch">Entrepreneur UK</a> · <a href="https://www.crowell.com/en/insights/client-alerts/code-of-practice-for-general-purpose-ai-models-published-compliance-just-got-clearer-participation-still-optional">Crowell · AI Act</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Japonia are platforme locale mature pentru handmade: minne și Creema (marketplace-uri), BASE și STORES (magazine proprii).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>N-am găsit semne de exod. minne promovează AI-ul: 75,1% dintre creatori l-au folosit, după un sondaj din octombrie 2026. Creema cere să declari cum ai participat la producție, fără mențiuni despre AI.</dd>
+    <dt>Prețuri</dt><dd>Comisioane: minne 10,5%, Creema 11%, BASE 3,6% + 3% fără abonament, STORES 5,5% fără abonament sau 3,6% la 1.980 ¥ pe lună (raportat).</dd>
+    <dt>Bariere</dt><dd>Ecosistem local ieftin, în japoneză, fără o problemă de rezolvat.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Un jucător din România sau UE n-are o șansă realistă (estimare).</dd></dl>
+    <p class="src"><a href="https://stockcrew.co.jp/insights/online-shop-individual-handmade">Stockcrew · comisioane</a> · <a href="https://netshop.impress.co.jp/r/prtimes/items/000005563.000000136">Netshop Impress · sondaj minne</a> · <a href="https://www.creema.jp/page/creative-standard">Creema</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Unelte de migrare și listare multicanal</strong><span>dolari pe lună, abonament de intrare</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="MerchantPro Premium: 34,99 $/lună (raportat)"><span class="bl">MerchantPro Premium</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">34,99 $</span></div><div class="bar" role="listitem" data-tip="LitCommerce: 29 $/lună (raportat)"><span class="bl">LitCommerce</span><span class="bt"><i style="--v:82.9%"></i></span><span class="bv">29 $</span></div><div class="bar" role="listitem" data-tip="Sellbrite Pro 100: 29 $/lună (raportat)"><span class="bl">Sellbrite Pro 100</span><span class="bt"><i style="--v:82.9%"></i></span><span class="bv">29 $</span></div><div class="bar" role="listitem" data-tip="CedCommerce Etsy Integration: 9 $/lună (raportat)"><span class="bl">CedCommerce</span><span class="bt"><i style="--v:25.7%"></i></span><span class="bv">9 $</span></div></div><p class="src">Surse: <a href="https://www.merchantpro.com/plans">MerchantPro</a> · <a href="https://litcommerce.com/pricing/">LitCommerce</a> · <a href="https://www.capterra.com/p/149384/Sellbrite/pricing/">Capterra</a> · <a href="https://apps.shopify.com/etsy-marketplace-integration">Shopify App Store</a>. Abonamentul propus, 50–150 de lei, e în aceeași gamă: diferența trebuie s-o facă munca, nu softul (estimare).</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română, „Ieși de pe Etsy în 72 de ore: magazin propriu cu protecție anti-AI și listare pe eMAG și Breslo”, cu formular și avans rambursabil de 100 de lei pentru o migrare de 500 de lei. O promovezi în grupurile de Facebook de handmade și târguri, în comunitatea Breslo și prin mesaje pe Instagram către artizanii care au link de Etsy în bio. Nu-i contacta prin mesageria Etsy, ca să nu încalci regulile platformei.</p>
+    <p><strong>Ce măsori:</strong> avansurile plătite și apelurile programate. Prag orientativ (estimare): cel puțin 5 avansuri sau 15 apeluri din ~100 de contacte.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 2 avansuri; răspunsuri de tipul „rămân pe Etsy, acolo e traficul”; artizanii vor doar un export CSV pe care îl fac singuri; majoritatea n-au PFA sau SRL, deci nu pot vinde legal pe eMAG.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 13 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 23 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare. Agentul de telefon pentru clinici și service-uri și robotul de descărcare e-Factura au fost lăsate deoparte, pentru că se suprapun cu analizele din 25 noiembrie, 28 noiembrie și 10 decembrie. Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative.</p>
+  <p>Limitări (după a doua încercare): comunicatele Yano Research despre piața japoneză a serviciilor de supraveghere a vârstnicilor n-au putut fi deschise (eroare de client și de server), deci mărimea pieței în Japonia lipsește. Articolul Startbase despre runda Obsero (12 mil. $, căutare cu AI) a dat eroare de două ori și nu e folosit. Un articol jinrai.co.jp despre uneltele GEO japoneze și unul craful.jp despre regulile AI pe Creema și minne au fost blocate prin robots.txt. Gomag nu are prețuri publice. Articolul Indie Hackers despre FirstIndex nu a fost găsit; am folosit ARR Club. Cifra INS de 1,3 mil. de persoane care locuiesc singure vine dintr-o preluare de presă din 2023 și nu precizează vârsta. Numărul magazinelor Etsy din România e din 2016. Pentru AI Act aplicat senzorilor de cădere n-am găsit o sursă verificată.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 1 prelucrează date de sănătate și cere consimțământul explicit al vârstnicului, plus o verificare MDR și GDPR înainte de lansare. Ideea 2 cere un acord de confidențialitate și de prelucrare a datelor pentru accesul la codul clienților. Ideea 3 cere verificarea formei fiscale a fiecărui artizan înainte de listarea pe eMAG.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
