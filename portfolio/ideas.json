@@ -1,5 +1,90 @@
 [
   {
+    "slug": "gigappeal-evidence-pack",
+    "title": "GigAppeal Evidence Pack RO/CEE",
+    "score": 73,
+    "status": "Validate service-first",
+    "aliases": [
+      "platform deactivation appeal",
+      "curier suspendat",
+      "driver appeal"
+    ],
+    "buyer": "Șofer, curier, flotă sau sindicat.",
+    "problem": "Dezactivarea oprește venitul, iar notificările și probele sunt fragmentate.",
+    "wedge": "Cronologie, evidence gap, traducere RO/EN și receipt; nu consultanță juridică.",
+    "test": "SLPD/BNS și 20 lucrători, ofertă 149 lei.",
+    "gate": "Un caz real și un avans înainte de MVP.",
+    "risk": "WTP mic, date sensibile, limită juridică și rezultat necontrolabil.",
+    "next": "Un caz real + avans 149 lei.",
+    "related": [
+      "radar/oportunitati-2026-12-13.html"
+    ],
+    "tags": [
+      "gig work",
+      "appeal",
+      "evidence",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-13"
+  },
+  {
+    "slug": "coldchain-credential-audit",
+    "title": "ColdChain Credential Audit RO/CEE",
+    "score": 72,
+    "status": "Expert-gated",
+    "aliases": [
+      "refrigeration credential audit",
+      "cold chain cyber"
+    ],
+    "buyer": "Retailer, depozit sau firmă de mentenanță frigorifică.",
+    "problem": "Controlerele și routerele frigorifice expuse sau cu parole implicite pot produce pierderi materiale.",
+    "wedge": "Audit pasiv autorizat + gap log și dovadă de remediere; nu pen-test.",
+    "test": "8 firme de mentenanță și 4 retaileri/depozite.",
+    "gate": "Un frigotehnist partener și avans 500 lei.",
+    "risk": "Liability OT, acces enterprise și expert obligatoriu.",
+    "next": "Expert + un avans pe un site.",
+    "related": [
+      "radar/oportunitati-2026-12-13.html"
+    ],
+    "tags": [
+      "cybersecurity",
+      "cold chain",
+      "food retail",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-13"
+  },
+  {
+    "slug": "subscription-exit-receipt-ro",
+    "title": "Subscription Exit Receipt RO",
+    "score": 59,
+    "status": "Watch",
+    "aliases": [
+      "telecom exit",
+      "abonament modificat",
+      "proof of cancellation"
+    ],
+    "buyer": "Consumator cu abonament telecom/TV/internet modificat unilateral.",
+    "problem": "Contractul, notificarea, termenul și dovada trimiterii sunt fragmentate.",
+    "wedge": "Deadline și receipt factual; nu reclamație juridică.",
+    "test": "Zece cazuri și cinci plăți 29–49 lei.",
+    "gate": "Cinci plăți înainte de build.",
+    "risk": "Canale gratuite, eveniment rar și WTP mic.",
+    "next": "Cinci plăți din zece cazuri.",
+    "related": [
+      "radar/oportunitati-2026-12-13.html"
+    ],
+    "tags": [
+      "consumer",
+      "telecom",
+      "subscription",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-13"
+  },
+  {
     "slug": "condo-handover-evidence-pack",
     "title": "Condo Handover Evidence Pack RO/CEE",
     "score": 62,
