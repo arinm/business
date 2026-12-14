@@ -2,8 +2,8 @@
   {
     "slug": "gigappeal-evidence-pack",
     "title": "GigAppeal Evidence Pack RO/CEE",
-    "score": 73,
-    "status": "Validate service-first",
+    "score": 58,
+    "status": "Watch — canale native gratuite; test manual",
     "aliases": [
       "platform deactivation appeal",
       "curier suspendat",
@@ -14,10 +14,11 @@
     "wedge": "Cronologie, evidence gap, traducere RO/EN și receipt; nu consultanță juridică.",
     "test": "SLPD/BNS și 20 lucrători, ofertă 149 lei.",
     "gate": "Un caz real și un avans înainte de MVP.",
-    "risk": "WTP mic, date sensibile, limită juridică și rezultat necontrolabil.",
-    "next": "Un caz real + avans 149 lei.",
+    "risk": "Bolt și Uber au apel nativ gratuit; date sensibile, WTP mic și episodic; transpunerea locală trebuie verificată.",
+    "next": "Caz real și avans 149 lei până la 15 decembrie; altfel Pause.",
     "related": [
-      "radar/oportunitati-2026-12-13.html"
+      "radar/oportunitati-2026-12-13.html",
+      "radar/investment-committee-2026-12-14.html"
     ],
     "tags": [
       "gig work",
@@ -26,13 +27,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-13"
+    "scoreDate": "2026-12-14",
+    "lastCommitteeReview": "2026-12-14"
   },
   {
     "slug": "coldchain-credential-audit",
     "title": "ColdChain Credential Audit RO/CEE",
-    "score": 72,
-    "status": "Expert-gated",
+    "score": 60,
+    "status": "Watch — competitor audit exact; expert obligatoriu",
     "aliases": [
       "refrigeration credential audit",
       "cold chain cyber"
@@ -42,10 +44,11 @@
     "wedge": "Audit pasiv autorizat + gap log și dovadă de remediere; nu pen-test.",
     "test": "8 firme de mentenanță și 4 retaileri/depozite.",
     "gate": "Un frigotehnist partener și avans 500 lei.",
-    "risk": "Liability OT, acces enterprise și expert obligatoriu.",
-    "next": "Expert + un avans pe un site.",
+    "risk": "BASKODE vinde audit frigorific conectat de la 390 EUR/site; liability OT, acces autorizat și expert frigorific lipsă.",
+    "next": "Expert frigorific/OT + site autorizat + avans 500 lei înainte de build.",
     "related": [
-      "radar/oportunitati-2026-12-13.html"
+      "radar/oportunitati-2026-12-13.html",
+      "radar/investment-committee-2026-12-14.html"
     ],
     "tags": [
       "cybersecurity",
@@ -54,7 +57,8 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-13"
+    "scoreDate": "2026-12-14",
+    "lastCommitteeReview": "2026-12-14"
   },
   {
     "slug": "subscription-exit-receipt-ro",
@@ -88,7 +92,7 @@
     "slug": "condo-handover-evidence-pack",
     "title": "Condo Handover Evidence Pack RO/CEE",
     "score": 62,
-    "status": "Watch — concurent direct; service-first",
+    "status": "Pause — gate 13 decembrie expirat",
     "aliases": [
       "predare administrator",
       "administrator handover",
@@ -100,10 +104,11 @@
     "test": "12 contacte București/Cluj cu o predare în 30 zile și ofertă audit 500 lei.",
     "gate": "O predare reală și avans de minimum 500 lei înainte de MVP.",
     "risk": "BlocPay acoperă deja procesul-verbal de preluare, soldurile și restanțele la abonament 0 lei; eveniment rar, acces dificil, WTP nedovedit.",
-    "next": "O predare reală și avans 500 lei din 12 contacte până la 13 decembrie; altfel Pause.",
+    "next": "Reia doar cu predare reală și avans 500 lei; fără MVP.",
     "related": [
       "radar/oportunitati-2026-12-11.html",
-      "radar/investment-committee-2026-12-12.html"
+      "radar/investment-committee-2026-12-12.html",
+      "radar/investment-committee-2026-12-14.html"
     ],
     "tags": [
       "proptech",
@@ -112,7 +117,8 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-12"
+    "scoreDate": "2026-12-12",
+    "lastCommitteeReview": "2026-12-14"
   },
   {
     "slug": "interview-english-drill-ro",
@@ -701,7 +707,7 @@
     "slug": "pid-bridge-eu",
     "title": "PID Bridge EU",
     "score": 63,
-    "status": "Watch — feed și pilot lipsă; gate 13 decembrie",
+    "status": "Pause — gate 13 decembrie expirat",
     "aliases": [
       "M-PID",
       "NS-PID",
@@ -718,7 +724,7 @@
     "test": "Audit manual pe 100 de linii trimis către 20 de integratori/3PL și 10 brokeri, urmat de un pilot fix la 490 EUR.",
     "gate": "Două feed-uri anonimizate, o definiție comună a erorii și un pilot plătit în 14 zile.",
     "risk": "Platformele de shipping au deja câmpurile PID, toleranța de tranziție se termină la începutul lui 2027, iar identificatorii nu pot fi inventați.",
-    "next": "Un feed real și un pilot plătit de 490 EUR",
+    "next": "Reia doar cu două feed-uri anonimizate și pilot 490 EUR; fără build.",
     "related": [
       "radar/oportunitati-2026-11-29.html",
       "radar/oportunitati-2026-11-27.html",
@@ -726,7 +732,8 @@
       "radar/oportunitati-2026-11-23.html",
       "radar/oportunitati-2026-11-21.html",
       "radar/investment-committee-2026-12-08.html",
-      "radar/investment-committee-2026-12-10.html"
+      "radar/investment-committee-2026-12-10.html",
+      "radar/investment-committee-2026-12-14.html"
     ],
     "tags": [
       "customs",
@@ -737,7 +744,7 @@
       "EU"
     ],
     "scoreDate": "2026-12-10",
-    "lastCommitteeReview": "2026-12-10"
+    "lastCommitteeReview": "2026-12-14"
   },
   {
     "slug": "bilet-clar",
