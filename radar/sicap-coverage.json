@@ -3388,13 +3388,47 @@
     "note": "0 rezultate noi confirmate: acces live indisponibil. Un WATCH existent este semnalat exclusiv pentru termenul istoric urgent de astăzi, fără reconfirmarea stării sau a scorului."
   },
   "publication": {
-    "state": "prepared_pending_commit_deploy_and_live_verification",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-14.html",
     "expected_base": "07b14e57b54258556f0d41da0fe9c1df02bdc4af",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-14.html",
     "coverage_complete": false,
-    "source_verification_state": "unavailable"
+    "source_verification_state": "unavailable",
+    "report_commit": "bf8e87a1f012f7da8ba6bc28f0cd14c9cc3ce34b",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-14 07:47:59 UTC",
+    "workflows": [
+      {
+        "id": 49238105629,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/49238105629"
+      },
+      {
+        "id": 49238103270,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/49238103270"
+      }
+    ],
+    "verification": "All four committed files matched exactly. Both Pages workflows succeeded. Report HTTP200 exact; radar/home HTTP200 content matches with local artifact trailing newline normalization. SICAP remains unavailable; complete cursors unchanged.",
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "report_bytes": 17977,
+      "radar_index_bytes": 36245,
+      "homepage_bytes": 110104,
+      "content_match": true,
+      "trailing_whitespace_normalized_for_local_artifacts": true,
+      "checked_paths": [
+        "radar/sicap-2026-12-14.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    }
   },
   "run_history": [
     {
