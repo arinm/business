@@ -1,9 +1,95 @@
 [
   {
+    "slug": "release-evidence-passport-eu",
+    "title": "Release Evidence Passport EU",
+    "score": 76,
+    "status": "Test-only — lider Radar 15 decembrie",
+    "aliases": [
+      "software release evidence",
+      "PLD evidence passport",
+      "release traceability"
+    ],
+    "buyer": "Producător sau importator software/IoT care introduce un produs în UE.",
+    "problem": "Riscurile, testele, componentele, update-urile, incidentele și deciziile sunt dispersate și greu de legat de versiunea exactă.",
+    "wedge": "Index citabil risc–test–update–incident–decizie pentru o singură versiune; fără opinie juridică.",
+    "test": "30 producători/importatori; pilot €750 și depozit €250.",
+    "gate": "Un release real și depozit €250 înainte de MVP.",
+    "risk": "WTP speculativ, secrete comerciale, transpunere RO nefinalizată și concurență juridică/CRA.",
+    "next": "Un release real și depozit €250 în 48h.",
+    "related": [
+      "radar/oportunitati-2026-12-15.html"
+    ],
+    "tags": [
+      "product liability",
+      "software",
+      "evidence",
+      "EU",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-15"
+  },
+  {
+    "slug": "claimkit-eu261-ro",
+    "title": "ClaimKit EU261 RO",
+    "score": 68,
+    "status": "Test-only",
+    "aliases": [
+      "flight claim DIY",
+      "despagubire zbor",
+      "EU261 evidence pack"
+    ],
+    "buyer": "Pasager român/CEE cu zbor întârziat, anulat sau refuz la îmbarcare.",
+    "problem": "Documentele, cronologia, bonurile și răspunsurile companiei sunt fragmentate.",
+    "wedge": "Dosar factual RO/EN la preț fix; utilizatorul depune singur și păstrează compensația.",
+    "test": "30 conversații, trei cazuri calificate și un avans.",
+    "gate": "Minimum un avans înainte de build.",
+    "risk": "AirHelp/Flightright, formulare gratuite, eveniment episodic și limită juridică.",
+    "next": "Trei cazuri calificate și un avans.",
+    "related": [
+      "radar/oportunitati-2026-12-15.html"
+    ],
+    "tags": [
+      "travel",
+      "consumer",
+      "EU261",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-15"
+  },
+  {
+    "slug": "chargeback-evidence-sprint-ro-cee",
+    "title": "Chargeback Evidence Sprint RO/CEE",
+    "score": 66,
+    "status": "Test-only",
+    "aliases": [
+      "merchant dispute evidence",
+      "chargeback PDF",
+      "reason code pack"
+    ],
+    "buyer": "Merchant RO/CEE cu un chargeback activ.",
+    "problem": "Termen scurt, o singură fereastră de probă și documente locale care trebuie prezentate coerent în engleză.",
+    "wedge": "PDF ENG mapat pe reason code și multi-gateway; fără promisiune de câștig.",
+    "test": "15 merchants cu tranzacții >1.000 lei; ofertă 499 lei/caz.",
+    "gate": "Un caz activ și avans 499 lei.",
+    "risk": "Workflow nativ, Chargeflow/ChargePay/Riskified/Signifyd și date sensibile.",
+    "next": "Un caz activ și avans 499 lei.",
+    "related": [
+      "radar/oportunitati-2026-12-15.html"
+    ],
+    "tags": [
+      "payments",
+      "ecommerce",
+      "chargeback",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-15"
+  },
+  {
     "slug": "gigappeal-evidence-pack",
     "title": "GigAppeal Evidence Pack RO/CEE",
     "score": 58,
-    "status": "Watch — canale native gratuite; test manual",
+    "status": "Pause — gate 15 decembrie expirat",
     "aliases": [
       "platform deactivation appeal",
       "curier suspendat",
@@ -15,10 +101,11 @@
     "test": "SLPD/BNS și 20 lucrători, ofertă 149 lei.",
     "gate": "Un caz real și un avans înainte de MVP.",
     "risk": "Bolt și Uber au apel nativ gratuit; date sensibile, WTP mic și episodic; transpunerea locală trebuie verificată.",
-    "next": "Caz real și avans 149 lei până la 15 decembrie; altfel Pause.",
+    "next": "Reia numai cu un caz real și avans 149 lei; fără MVP.",
     "related": [
       "radar/oportunitati-2026-12-13.html",
-      "radar/investment-committee-2026-12-14.html"
+      "radar/investment-committee-2026-12-14.html",
+      "radar/oportunitati-2026-12-15.html"
     ],
     "tags": [
       "gig work",
