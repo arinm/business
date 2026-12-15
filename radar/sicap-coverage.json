@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Bucharest",
-  "last_run_at": "2026-12-14T09:43:52+02:00",
-  "report": "radar/sicap-2026-12-14.html",
+  "last_run_at": "2026-12-15T09:27:27+02:00",
+  "report": "radar/sicap-2026-12-15.html",
   "baseline": {
     "last_complete_before_initialization": null,
     "history": "unknown",
@@ -27,8 +27,8 @@
       "section": "Participare CN",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -72,12 +72,17 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "185 CN; lista comună 490/490 distincte, 5/5 pagini",
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
@@ -104,7 +109,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -117,8 +122,8 @@
       "section": "Simplificate SCN",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -162,12 +167,17 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "230 SCN în aceleași 490 rezultate comune",
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
@@ -194,7 +204,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "v2_filters": [
         "number=SCN1182814; alltypes/no dates/noCPV"
       ],
@@ -210,8 +220,8 @@
       "section": "Invitații RFQ",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -255,10 +265,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "0 RFQ în lista comună de 490",
       "previous_outstanding_unclosed": [
@@ -287,7 +302,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -300,8 +315,8 @@
       "section": "Invitații SAD / RFD",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -345,10 +360,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "69 RFD în lista comună; suplimentar 6 PC, 0 DC",
       "previous_outstanding_unclosed": [
@@ -377,7 +397,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -390,8 +410,8 @@
       "section": "SAD — sisteme",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -435,10 +455,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "91/91; 1/1 pagină de 100",
       "previous_outstanding_unclosed": [
@@ -467,7 +492,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/sad/sadList/1",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -480,8 +505,8 @@
       "section": "Publicitate ADV",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -525,10 +550,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "1.021 anunțuri distincte extrase / 1.121 afișate; controale 1–12, cu reluări",
       "previous_outstanding_unclosed": [
@@ -557,7 +587,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/adv-notices/list/1",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "v2_filters": [
         "number=ADV1558513;publication>=29Nov2026",
         "number=ADV1560239;publication>=29Nov2026"
@@ -574,8 +604,8 @@
       "section": "Schimbări CN eForms",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -619,10 +649,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "516/516 distincte; 6/6 pagini",
       "previous_outstanding_unclosed": [
@@ -651,7 +686,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/change-notices/list/2/1",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -664,8 +699,8 @@
       "section": "Erate clasice",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -709,10 +744,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "0 rezultate afișate",
       "previous_outstanding_unclosed": [
@@ -741,7 +781,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/e-notices",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -754,8 +794,8 @@
       "section": "Clarificări și documente",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -799,12 +839,17 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "Domnești: anunț + detaliu obiect; 2 descărcări expirate la 15s. Filipeștii: SCH + anunț. UB/RAR: termene.",
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
@@ -831,7 +876,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/c-notice/v2/view/100215003",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "v2_filters": [
         "SCN1182637/00009",
         "ADV1558513 updateddocument",
@@ -850,8 +895,8 @@
       "section": "Consultări de piață",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -895,12 +940,17 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "352/352 distincte; 4/4 pagini; 1 detaliu nou citit",
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_outstanding_unclosed": [
         {
           "from": "2026-11-10T00:00:00+02:00",
@@ -927,7 +977,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/mc-notices/list/1",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -940,8 +990,8 @@
       "section": "Intenții",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -985,10 +1035,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "6/6 metadate, un bloc",
       "previous_outstanding_unclosed": [
@@ -1017,7 +1072,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/pi-notices",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -1030,8 +1085,8 @@
       "section": "Planuri publice",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -1075,10 +1130,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "199 rânduri încărcate; total inițial 198, listă modificată în timpul lecturii",
       "previous_outstanding_unclosed": [
@@ -1107,7 +1167,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/acquisition-plans",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -1120,8 +1180,8 @@
       "section": "Catalog / achiziții directe",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -1165,10 +1225,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "2 rânduri afișate și citite, total global neconfirmat",
       "previous_outstanding_unclosed": [
@@ -1197,7 +1262,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/direct-acquisitions/list/1",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -1210,8 +1275,8 @@
       "section": "Atribuiri",
       "attempted_interval": {
         "requested_recovery_from": "2026-11-10T00:00:00+02:00",
-        "requested_recovery_through": "2026-12-14T09:43:52+02:00",
-        "minimum_seven_day_fallback_from": "2026-12-07T00:00:00+02:00",
+        "requested_recovery_through": "2026-12-15T09:27:27+02:00",
+        "minimum_seven_day_fallback_from": "2026-12-08T00:00:00+02:00",
         "filters_actually_applied": false,
         "completed_interval": null
       },
@@ -1255,10 +1320,15 @@
           "from": "2026-12-11T09:28:19+02:00",
           "to": "2026-12-14T09:43:52+02:00",
           "work": "Interval nou, inclusiv weekendul 12–13 decembrie, neverificat. Se păstrează toate golurile anterioare; reluare cu minimum 36 h suprapunere, nu după pagina salvată."
+        },
+        {
+          "from": "2026-12-14T09:43:52+02:00",
+          "to": "2026-12-15T09:27:27+02:00",
+          "work": "Interval nou neverificat în timpul mentenanței oficiale. Păstrați toate golurile și reluați cu >=36h suprapunere, fără cursor de pagină stabil presupus."
         }
       ],
       "current_run_checked": false,
-      "observed_at": "2026-12-14T09:43:52+02:00",
+      "observed_at": "2026-12-15T09:27:27+02:00",
       "previous_observed_at": "2026-12-10T09:56:45+02:00",
       "previous_observed": "44/44 metadate, 1/1 pagină; 1 detaliu citit",
       "previous_outstanding_unclosed": [
@@ -1287,7 +1357,7 @@
       },
       "observed_date": "2026-12-08",
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-award-notices/list/3/1",
-      "current_run_note": "Listele secțiunii nu au fost accesate individual; navigarea la portal a eșuat HTTP2, iar inspectarea paginii de eroare a fost refuzată de politica URL. 0 pagini/rezultate live; total curent necunoscut.",
+      "current_run_note": "Portalul oficial afișează mentenanță și indisponibilitate temporară; HTTP503 observat. Listele individuale nu au fost accesate, 0 anunțuri/0 dosare azi; total necunoscut.",
       "capture_window": {
         "from": "2026-12-11T09:26:12+02:00",
         "to": "2026-12-11T09:28:19+02:00",
@@ -3384,51 +3454,17 @@
     "new_intelligence_awards_verified": 0,
     "live_notices_reviewed": 0,
     "live_dossiers_reviewed": 0,
-    "prior_report": "radar/sicap-2026-12-11.html",
-    "note": "0 rezultate noi confirmate: acces live indisponibil. Un WATCH existent este semnalat exclusiv pentru termenul istoric urgent de astăzi, fără reconfirmarea stării sau a scorului."
+    "prior_report": "radar/sicap-2026-12-14.html",
+    "note": "0 HOT/WATCH/SKIP noi confirmate. Nou semnal operațional verificat: mentenanță oficială și comunicat ADR privind amânarea termenelor online afectate. RATEN este WATCH existent urgent, termen email nereconfirmat; scoruri neschimbate."
   },
   "publication": {
-    "state": "published_commit_deploy_and_live_verified",
+    "state": "prepared_pending_commit_deploy_and_live_verification",
     "branch": "main",
-    "report": "radar/sicap-2026-12-14.html",
-    "expected_base": "07b14e57b54258556f0d41da0fe9c1df02bdc4af",
-    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-14.html",
+    "report": "radar/sicap-2026-12-15.html",
+    "expected_base": "56429c2fc7a7c8b8ebfda55977175d7dd8f69826",
+    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-15.html",
     "coverage_complete": false,
-    "source_verification_state": "unavailable",
-    "report_commit": "bf8e87a1f012f7da8ba6bc28f0cd14c9cc3ce34b",
-    "commit_files_verified_exact": true,
-    "verified_at_utc": "2026-12-14 07:47:59 UTC",
-    "workflows": [
-      {
-        "id": 49238105629,
-        "name": "Deploy site to GitHub Pages",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/arinm/business/actions/runs/49238105629"
-      },
-      {
-        "id": 49238103270,
-        "name": "pages build and deployment",
-        "status": "completed",
-        "conclusion": "success",
-        "html_url": "https://github.com/arinm/business/actions/runs/49238103270"
-      }
-    ],
-    "verification": "All four committed files matched exactly. Both Pages workflows succeeded. Report HTTP200 exact; radar/home HTTP200 content matches with local artifact trailing newline normalization. SICAP remains unavailable; complete cursors unchanged.",
-    "live_verification": {
-      "status": "verified",
-      "http_status": 200,
-      "report_bytes": 17977,
-      "radar_index_bytes": 36245,
-      "homepage_bytes": 110104,
-      "content_match": true,
-      "trailing_whitespace_normalized_for_local_artifacts": true,
-      "checked_paths": [
-        "radar/sicap-2026-12-14.html",
-        "radar/index.html",
-        "index.html"
-      ]
-    }
+    "source_verification_state": "maintenance_confirmed_lists_unavailable"
   },
   "run_history": [
     {
@@ -14576,6 +14612,238 @@
           }
         }
       ]
+    },
+    {
+      "run_at": "2026-12-14T09:43:52+02:00",
+      "report": "radar/sicap-2026-12-14.html",
+      "counts": {
+        "hot_new_announcements": 0,
+        "watch_new_announcements": 0,
+        "skip_new_announcements": 0,
+        "watch_changed_old_announcements": 0,
+        "watch_estimated_by_currency_ex_VAT": {
+          "RON": 0
+        },
+        "new_pipeline_verified": 0,
+        "new_intelligence_awards_verified": 0,
+        "live_notices_reviewed": 0,
+        "live_dossiers_reviewed": 0,
+        "prior_report": "radar/sicap-2026-12-11.html",
+        "note": "0 rezultate noi confirmate: acces live indisponibil. Un WATCH existent este semnalat exclusiv pentru termenul istoric urgent de astăzi, fără reconfirmarea stării sau a scorului."
+      },
+      "publication": {
+        "state": "published_commit_deploy_and_live_verified",
+        "branch": "main",
+        "report": "radar/sicap-2026-12-14.html",
+        "expected_base": "07b14e57b54258556f0d41da0fe9c1df02bdc4af",
+        "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-14.html",
+        "coverage_complete": false,
+        "source_verification_state": "unavailable",
+        "report_commit": "bf8e87a1f012f7da8ba6bc28f0cd14c9cc3ce34b",
+        "commit_files_verified_exact": true,
+        "verified_at_utc": "2026-12-14 07:47:59 UTC",
+        "workflows": [
+          {
+            "id": 49238105629,
+            "name": "Deploy site to GitHub Pages",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/arinm/business/actions/runs/49238105629"
+          },
+          {
+            "id": 49238103270,
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "html_url": "https://github.com/arinm/business/actions/runs/49238103270"
+          }
+        ],
+        "verification": "All four committed files matched exactly. Both Pages workflows succeeded. Report HTTP200 exact; radar/home HTTP200 content matches with local artifact trailing newline normalization. SICAP remains unavailable; complete cursors unchanged.",
+        "live_verification": {
+          "status": "verified",
+          "http_status": 200,
+          "report_bytes": 17977,
+          "radar_index_bytes": 36245,
+          "homepage_bytes": 110104,
+          "content_match": true,
+          "trailing_whitespace_normalized_for_local_artifacts": true,
+          "checked_paths": [
+            "radar/sicap-2026-12-14.html",
+            "radar/index.html",
+            "index.html"
+          ]
+        }
+      },
+      "sections_summary": [
+        {
+          "section": "Participare CN",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Simplificate SCN",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Invitații RFQ",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Invitații SAD / RFD",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "SAD — sisteme",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Publicitate ADV",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Schimbări CN eForms",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Erate clasice",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Clarificări și documente",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Consultări de piață",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Intenții",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Planuri publice",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Catalog / achiziții directe",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        },
+        {
+          "section": "Atribuiri",
+          "status": "unavailable",
+          "last_complete_through": null,
+          "observed": {
+            "results": 0,
+            "pages": 0,
+            "current_total": null,
+            "complete": false,
+            "prior_observation_is_historical_only": true
+          }
+        }
+      ]
     }
   ],
   "intelligence_records": [
@@ -15164,28 +15432,28 @@
     "history_before_recovery": "unknown lowerbound; all documented previous gaps retained"
   },
   "urgent_rechecks": {
-    "observed_at": "2026-12-14T09:43:52+02:00",
-    "verification_state": "historical_deadline_not_reconfirmed",
+    "observed_at": "2026-12-15T09:27:27+02:00",
     "existing_not_new": [
       {
-        "notice": "SCN1182825",
-        "url": "https://www.e-licitatie.ro/pub/notices/simplified-notice/v2/view/100248153",
-        "deadline": "2026-12-14T15:00:00+02:00",
-        "score_unchanged": 54,
-        "value_without_vat": 640500,
+        "notice": "ADV1560958",
+        "url": "https://www.e-licitatie.ro/pub/notices/adv-notices/view/100750881",
+        "deadline": "2026-12-15T23:59:00+02:00",
+        "score_unchanged": 46,
+        "value_without_vat": 46200,
         "currency": "RON",
-        "note": "WATCH existent; termen urgent istoric și indexat cu 4 zile vechime, fără confirmare live azi."
+        "verification_state": "historical_deadline_not_reconfirmed",
+        "next_step": "Confirmare cu RATEN a termenului și canalului email; nu presupuneți că amânarea online acoperă ADV."
       }
     ],
-    "other_historical_deadlines_pending": [
-      "SCN1182814 14.12 15:00",
-      "SCN1182726 14.12 15:00",
-      "ADV1561235 14.12 14:00",
-      "ADV1561251 14.12 23:00",
-      "MC1040379 14.12 23:59",
-      "MC1040377 14.12 15:00",
-      "MC1040305 14.12 23:59"
-    ]
+    "online_deadlines": {
+      "status": "affected_by_general_ADR_notice_new_date_pending_individual_verification",
+      "announcements": [
+        "SCN1182825",
+        "SCN1182814",
+        "SCN1182726",
+        "SCN1182839"
+      ]
+    }
   },
   "metadata_observed_2026_11_27": {
     "common_20_27": [
@@ -20623,5 +20891,31 @@
       "result": "SCN1182825 indexat acum 4 zile; niciun rezultat nu confirmă starea live sau modificările curente."
     },
     "no_cursor_advanced": true
-  }
+  },
+  "access_attempt_2026_12_15": {
+    "at": "2026-12-15T09:27:27+02:00",
+    "url": "https://www.e-licitatie.ro/pub",
+    "status": "official_maintenance_page",
+    "http_status": 503,
+    "visible_heading": "Platformă în mentenanță!",
+    "message": "SEAP temporar indisponibil ca urmare a măsurilor preventive de securitate cibernetică",
+    "adr_url": "https://www.adr.gov.ro/articole/informare-actualizata-privind-indisponibilitatea-temporara-a-platformei-seap",
+    "adr_published": "2026-12-11",
+    "adr_reviewed": true,
+    "live_notices_reviewed": 0,
+    "live_dossiers_reviewed": 0,
+    "lists_individually_attempted": [],
+    "web_open_raten": "inaccessible",
+    "no_complete_cursor_advanced": true
+  },
+  "operational_notices": [
+    {
+      "id": "ADR-SEAP-2026-12-11",
+      "first_verified_at": "2026-12-15T09:27:27+02:00",
+      "source_url": "https://www.adr.gov.ro/articole/informare-actualizata-privind-indisponibilitatea-temporara-a-platformei-seap",
+      "scope": "Online SEAP award procedures and final electronic-auction phases whose deadlines are affected since interruption10Dec13:30; new deadlines later. Do not automatically extend to ADV email or market consultations.",
+      "new_deadline": null,
+      "correction_to_prior_report": "RAR14Dec15:00 historical deadline must not be interpreted as definitively expired; await official rescheduling."
+    }
+  ]
 }
