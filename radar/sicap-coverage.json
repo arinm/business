@@ -121,9 +121,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
       "current_run_note": "Dosare tech, publicări anterioare 09.12 și schimbări după captură; 4 PC și 0 DC parcurse semantic în lista comună.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -243,9 +243,9 @@
         "number=SCN1182814; alltypes/no dates/noCPV"
       ],
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -362,9 +362,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
       "current_run_note": "0 RFQ în acest interval/filtru; istoric anterior și alte modificări rămân de verificat.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -481,9 +481,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-notices/list/0/0",
       "current_run_note": "Detaliul RFD003032, admiterea și condițiile de acces; istoricul anterior.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -600,9 +600,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/sad/sadList/1",
       "current_run_note": "Metadate 91/91; admiterea și categoriile nu sunt auditate; server/storage găsit este încetat.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -725,9 +725,9 @@
         "number=ADV1560239;publication>=29Nov2026"
       ],
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -852,9 +852,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/change-notices/list/2/1",
       "current_run_note": "Impactul majorității celor539 SCH necitit: prioritare SCH019191/SCH019210/SCH019188/SCH019143; detaliile anunțurilor originale și documentele rămân restante.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -971,9 +971,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/e-notices",
       "current_run_note": "Istoricul anterior09.12; eForms separat; 0 rezultate nu acoperă clarificările din proceduri.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -1096,9 +1096,9 @@
         "ADV1560239 CS"
       ],
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -1215,9 +1215,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/mc-notices/list/1",
       "current_run_note": "Detaliu nou MC1040405 citit; cele3anexe necitite. Celelalte dosare, MC03–09.11 și istoricul anterior rămân restante.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -1334,9 +1334,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/pi-notices",
       "current_run_note": "2metadate neschimbate: teleradiologie și pază fizică, fără componentă software distinctă confirmată; documente/istoric restante.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -1453,9 +1453,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/acquisition-plans",
       "current_run_note": "100planuri metadate, 0poziții interne auditate; listă98→100 în timpul capturii; istoric anterior și poziții tech de recuperat.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -1572,9 +1572,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/direct-acquisitions/list/1",
       "current_run_note": "Unrezultat tabeltă culoare CloudGray către ALTEX, fără relevanță cloud;0detalii. AlteCPV/text/stări,interval09.12 00:00–07:04și istoricul restante. Nu e oportunitate deschisă.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -1691,9 +1691,9 @@
       "source_url": "https://www.e-licitatie.ro/pub/notices/contract-award-notices/list/3/1",
       "current_run_note": "47metadate,0detalii/câștigători verificate; CAN1178781 nu s-a deschis după2selectări; alte familii/text și istoricul restante.",
       "capture_window": {
-        "from": "2026-12-16T09:00:00+02:00",
+        "from": null,
         "to": "2026-12-16T10:10:05+02:00",
-        "note": "Envelope of this run; individual list capture times differ; metadata does not establish full dossier coverage."
+        "note": "Individual capture start times not persisted; observed_at is run verification endpoint, not proof of an instantaneous complete snapshot."
       },
       "last_successful_metadata_observation_at": "2026-12-16T10:10:05+02:00",
       "last_attempted_at": "2026-12-16T10:10:05+02:00",
@@ -3925,13 +3925,47 @@
     "note": "Three first-time decisions;Jimboliaonlylot2andfirstreviewfrombacklog. RAR500knotcountedinnewvalue. Metadatarecovered,butdocumentandhistorygapsremain."
   },
   "publication": {
-    "state": "prepared_pending_commit_deploy_and_live_verification",
+    "state": "published_commit_deploy_and_live_verified",
     "branch": "main",
     "report": "radar/sicap-2026-12-16.html",
     "expected_base": "dc7c2b1a3f809b3ca353fdd5ee759ec8ef13ca12",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-16.html",
     "coverage_complete": false,
-    "source_verification_state": "live_restored_partial_dossier_review"
+    "source_verification_state": "live_restored_partial_dossier_review",
+    "report_commit": "5ccf80225075648fa8f78829834e79722f9dc72f",
+    "commit_files_verified_exact": true,
+    "verified_at_utc": "2026-12-16 08:17:41 UTC",
+    "workflows": [
+      {
+        "id": 49751613709,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/49751613709"
+      },
+      {
+        "id": 49751611414,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/arinm/business/actions/runs/49751611414"
+      }
+    ],
+    "live_verification": {
+      "status": "verified",
+      "http_status": 200,
+      "report_bytes": 30546,
+      "radar_index_bytes": 37923,
+      "homepage_bytes": 112572,
+      "content_match": true,
+      "trailing_whitespace_normalized_for_local_artifacts": true,
+      "checked_paths": [
+        "radar/sicap-2026-12-16.html",
+        "radar/index.html",
+        "index.html"
+      ]
+    },
+    "verification": "Allfourcommittedfilesexact;bothPagesworkflowssucceeded;report,radar,homeHTTP200contentmatched.Sourcecoveragepartial;14completecursorsremainnull;ADV100metadatagapresolved."
   },
   "run_history": [
     {
