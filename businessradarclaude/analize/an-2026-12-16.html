@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 16 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 24 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Miercuri, 16 decembrie 2026</span><span>Ediția analizată: nr. 24</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 24, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-16.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă sunt procesele-verbale din înregistrări pentru asociațiile de proprietari: în România n-am găsit niciun produs dedicat, deși există ~24.000 de asociații. „Primul Job” merge ca nișă locală plătită la succes, dar depinde de plățile statului. Scannerul pentru fișierele agenților AI se vinde doar ca audit, pentru că uneltele de bază sunt deja gratuite</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO, UE)</b><span>Procese-verbale generate din înregistrarea adunării, pentru asociațiile de proprietari</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Recrutare plus dosar AJOFM pentru „Primul Job”, plătit de angajator la succes</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Scanner și audit lunar pentru fișierele agenților de cod (AGENTS.md, CLAUDE.md, MCP), pentru agențiile de dezvoltare</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Procese-verbale pentru asociații:</strong> CondoFlow, BlocPay și Aviziero nu declară că fac proces-verbal din înregistrare, iar procesele-verbale se scriu azi după modele gratuite în PDF. Uneltele generice care transcriu în română există deja (Vatis, de la 10 € pe lună), deci valoarea e formatul conform Legii 196/2018, nu transcrierea. În Germania și Japonia nișa are deja produse verticale.</li>
+    <li><strong>„Primul Job”:</strong> subvenția de 2.250 lei pe lună timp de 12 luni e confirmată, iar contabilii fac dosare AJOFM la ~900 de lei preț fix. N-am găsit pe nimeni care să combine recrutarea tânărului eligibil cu dosarul, plătit la succes. Riscurile sunt plățile întârziate ale statului și o hotărâre de guvern deja suspendată o dată. Japonia e închisă: dosarele de subvenții sunt monopolul consultanților 社労士.</li>
+    <li><strong>Scanner pentru fișierele agenților:</strong> marii jucători au cumpărat deja startupurile din nișă (Snyk, Check Point, SentinelOne, Vanta), iar Snyk și Cisco dau scanere open-source gratuite. În România nimeni nu vinde explicit acest audit, dar Bitdefender oferă deja pentest pentru agenți AI. Rămâne de vândut raportul și serviciul, nu softul.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Procese-verbale din înregistrări pentru adunările asociațiilor de proprietari</h2>
+  <p class="dek">Administratorul trimite înregistrarea adunării generale sau a ședinței de comitet și primește în 24 de ore un proces-verbal structurat după Legea 196/2018: prezență, cvorum, puncte pe ordinea de zi, hotărâri și voturi, la preț fix pe ședință. Vine din semnalul „Transcrierea la 0,10 $ pe oră: Microsoft, Cohere și Google coboară prețul” (secțiunea 02) și din mișcarea „Procese-verbale din înregistrări pentru 3 asociații de proprietari sau firme” (secțiunea 05) din <a href="../editii/ed-2026-12-16.html">ediția din 16 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Softurile de administrare CondoFlow, BlocPay și Aviziero nu declară o funcție de proces-verbal din audio. CondoFlow are deja funcții AI (citirea contoarelor) și un „Pachet Adunare Generală”, deci o poate adăuga ușor. Transcrierea și rezumatul în română le fac deja unelte generice: Vatis Tech (românesc), Soniox (are o pagină dedicată minutelor de ședință în română) și Vexascribe.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>BlocPay listează 24.174 de asociații de proprietari în 42 de județe, dintre care 5.741 în București, pe baza datelor ANAF (raportat). Liga Habitat declară peste 15.000 de asociații membre (raportat). N-am găsit o cifră oficială INS. Plafon teoretic (estimare): ~24.000 de adunări generale pe an, plus ședințele comitetelor. Procesele-verbale se fac azi de mână, după modele PDF gratuite, iar pe forumurile juridice apar dispute pe conținutul lor.</dd>
+    <dt>Prețuri</dt><dd>Vatis Basic: 10 € pe lună pentru 10 ore, 5 € pe oră suplimentară (raportat). CondoFlow: 5 lei pe apartament o singură dată, plus 6 luni fără abonament (raportat). Aviziero: gratuit în primul an (raportat). Ca reper de disponibilitate la plată, președinții de asociație declară pe un forum citat de Newsweek România 200–1.000 de lei pe lună, iar administratorii 1.000–2.500 de lei (raportat, anecdotic).</dd>
+    <dt>Bariere</dt><dd>Înregistrarea adunării cere consimțământul participanților: un tribunal italian (Imperia, sentința 486/2026) a respins ca probă înregistrarea unei adunări de condominiu făcută fără consimțământ, iar simplul anunț „înregistrăm” nu a fost suficient. Procesul-verbal e un act contestabil în instanță. Voturile și semnăturile nu pot fi luate din audio, iar sălile zgomotoase cu vorbitori suprapuși scad calitatea transcrierii în română.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu vinde un proces-verbal conform legii, generat din înregistrare. Diferențierea e formatul legal (cvorum, voturi pe cote-părți, hotărâri numerotate) și canalul firmelor de administrare, nu transcrierea.</dd></dl>
+    <p class="src"><a href="https://blocpay.ro/asociatii-de-proprietari">BlocPay · lista asociațiilor</a> · <a href="https://www.habitaturban.ro/?page_id=386">Liga Habitat</a> · <a href="https://condoflow.ro/blog/infiintare-asociatie-proprietari-2026-acte-si-pasi-legali">CondoFlow</a> · <a href="https://agerpres.ro/ots/de-ce-si-cum-aviziero-este-unul-dintre-cele-mai-moderne-soft-uri-pentru-asociatii-de-proprietari--659494">Agerpres · Aviziero</a> · <a href="https://vatis.tech/pricing">Vatis Tech</a> · <a href="https://soniox.com/soniox-app/for/executive-assistants-meeting-minutes-in-romanian">Soniox</a> · <a href="https://vexascribe.com/fr/proces-verbal-ia">Vexascribe</a> · <a href="https://newsweek.ro/social/cate-mii-de-lei-castiga-un-administrator-de-bloc-ce-roluri-au-presedintele-si-cenzorul">Newsweek România</a> · <a href="https://www.zarinacrm.ro/wp-content/uploads/2025/09/Model-proces-verbal-adunare-generala.pdf">model PDF de proces-verbal</a> · <a href="https://www.avocatnet.ro/forum/discutie_549009/Proces-verbal-adunare-generala.html">Avocatnet · forum</a> · <a href="https://www.condominioweb.com/registrazione-assemblea-senza-consenso-per-tribunale-prova-inutilizzabile.25246">Condominioweb · Tribunalul Imperia</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: loc pentru nișă sau diferențiere (Germania începe să fie aglomerată)</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Germania există produse verticale pentru adunarea proprietarilor (Eigentümerversammlung): ETV+ face protocolul din audio, pe punctele ordinii de zi, și calculează voturile pe cote-părți; prop.ID vBeschluss transcrie și rezumă pe puncte, cu AI „inclus fără cost suplimentar”; klang.ai dă un draft de protocol. În Franța și Italia am găsit doar unelte generice (Vexascribe vizează și copropriété). Pentru Marea Britanie n-am căutat specific.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Capitalul intră în software-ul pentru asociații: dotega (Germania, platformă pentru asociațiile care se administrează singure) a luat 1,3 mil. € pre-seed în noiembrie 2025, condusă de HTGF (raportat); casavi a cumpărat MANAGBL.AI, un voicebot pentru apeluri, în septembrie 2025 (sumă nepublicată). Mărimea pieței europene: date insuficiente.</dd>
+    <dt>Prețuri</dt><dd>Unelte generice de minute AI, plan de bază pe utilizator, facturare lunară: Otter Pro 16,99 $, Fireflies Pro 18 $, tl;dv Pro 29 $, MeetGeek Pro 15,99 $ (raportat, sursă terță; vezi graficul). Vexascribe: de la 2 $ pe lună (raportat). ETV+: preț doar la demo.</dd>
+    <dt>Bariere</dt><dd>GDPR și consimțământul pentru înregistrare, ca în România; limba și formatul legal diferă în fiecare țară, deci produsul trebuie refăcut pe fiecare piață.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: Germania are deja 2–3 produse verticale, dar în Italia, Franța și Spania n-am găsit unul. Asta e o lipsă de dovezi, nu o dovadă că nișa e liberă. Pentru un antreprenor român, Europa e o a doua etapă, după ce formatul funcționează acasă.</dd></dl>
+    <p class="src"><a href="https://www.etvplus.de/">ETV+</a> · <a href="https://www.prop.id/blog/eigentuemerversammlungen-und-umlaufbeschluesse-unterstuetzt-durch-kuenstliche-intelligenz-neuer-service-von-prop-id">prop.ID</a> · <a href="https://klang.ai/de/protokoll-eigentuemerversammlung/">klang.ai</a> · <a href="https://www.proptechbuzz.com/news/dotega-raises-eur1-3m-proptech-homeowner-self-management">PropTech Buzz · dotega</a> · <a href="https://www.munich-startup.de/en/news/casavi-acquires-managbl-ai">Munich Startup · casavi</a> · <a href="https://ucstrategies.com/news/fireflies-vs-tldv-vs-meetgeek/">UC Strategies · prețuri</a> · <a href="https://www.claap.io/blog/otter-pricing">Claap · Otter</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Piața de unelte pentru procese-verbale (議事録 AI) are cel puțin 10 produse locale: AI GIJIROKU, Rimo Voice, Notta, YOMEL și altele. Pentru asociațiile de proprietari din blocuri (管理組合) există deja oferte dedicate: マンション軍師DX (Terra Ascendant AI) face procesul-verbal automat al ședinței de comitet, iar AIKATA (GENAI) externalizează pentru firmele de administrare procese-verbale redactate de AI și verificate de oameni.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente: pagina ministerului MLIT despre stocul de condominii trimite doar la date din 2013.</dd>
+    <dt>Prețuri</dt><dd>AI GIJIROKU: 980 ¥ pe lună; Rimo Voice: 1.650 ¥; Notta Business: 4.180 ¥ pe cont; YOMEL Starter: 28.000 ¥, utilizatori nelimitați (toate raportat, fără TVA). マンション軍師DX: 9.900 ¥ pe lună, redus în campanie la 5.600 ¥; AIKATA: 300.000 ¥ pe lună (raportat).</dd>
+    <dt>Bariere</dt><dd>Limba, vânzarea prin firmele de administrare (管理会社) și concurenții locali ieftini.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Un jucător din România sau UE n-are o șansă realistă (estimare). Lecția utilă: AIKATA arată că modelul „AI plus verificare umană, vândut firmei de administrare” se plătește bine.</dd></dl>
+    <p class="src"><a href="https://line-works.com/ainote/column/cheap-ai-minutes/">LINE WORKS · prețuri 議事録 AI</a> · <a href="https://voix.jp/money/real-estate/33376/">voix.jp · マンション軍師DX</a> · <a href="https://genai-ai.co.jp/ai-kanri/teigaku-bpo/mansion-kanri-ai-gyomu-kouritsuka/">GENAI · AIKATA</a> · <a href="https://www.mlit.go.jp/jutakukentiku/house/torikumi/manseidata.htm">MLIT</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Unelte generice de procese-verbale AI</strong><span>dolari pe utilizator pe lună, plan de bază, facturare lunară</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="tl;dv Pro: 29 $/lună (raportat; sursa avertizează că afișarea $/€ e neclară)"><span class="bl">tl;dv Pro</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">29 $</span></div><div class="bar" role="listitem" data-tip="Fireflies Pro: 18 $/lună (raportat)"><span class="bl">Fireflies Pro</span><span class="bt"><i style="--v:62.1%"></i></span><span class="bv">18 $</span></div><div class="bar" role="listitem" data-tip="Otter Pro: 16,99 $/lună (raportat)"><span class="bl">Otter Pro</span><span class="bt"><i style="--v:58.6%"></i></span><span class="bv">16,99 $</span></div><div class="bar" role="listitem" data-tip="MeetGeek Pro: 15,99 $/lună (raportat)"><span class="bl">MeetGeek Pro</span><span class="bt"><i style="--v:55.1%"></i></span><span class="bv">15,99 $</span></div></div><p class="src">Surse: <a href="https://ucstrategies.com/news/fireflies-vs-tldv-vs-meetgeek/">UC Strategies, 7 dec. 2026</a> · <a href="https://www.claap.io/blog/otter-pricing">Claap</a>. Sunt unelte generice pe utilizator, nu pe ședință: un preț fix pe proces-verbal trebuie justificat prin formatul legal și corectura umană (estimare).</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română, „Trimiți înregistrarea adunării, primești în 24 de ore procesul-verbal conform Legii 196/2018”, cu un preț de test de 99–149 de lei pe ședință (ipoteză, nu cifră de piață) și un model gratuit de formular de consimțământ pentru înregistrare. Contactezi ~50 de administratori și președinți din grupurile de Facebook, 10 firme de administrare din București și Liga Habitat; primele 3 procese-verbale sunt gratuite, în schimbul unei înregistrări reale. Le faci semi-manual: transcriere ieftină, model AI, corectură umană.</p>
+    <p><strong>Ce măsori:</strong> înregistrările reale primite, comenzile plătite, timpul tău de lucru pe ședință și calitatea transcrierii pe audio din sală. Prag orientativ (estimare): cel puțin 5 înregistrări și 2 comenzi plătite, sau o firmă de administrare care cere preț pentru mai multe asociații.</p>
+    <p><strong>Ce ar invalida ideea:</strong> nimeni nu vrea să înregistreze adunarea (teamă de GDPR sau de conflicte); administratorii spun că procesul-verbal le ia 15–30 de minute și nu merită plătit; se așteaptă să primească funcția gratuit în softul de administrare; transcrierea din sală iese atât de slab încât corectura mănâncă marja.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Recrutare și dosar AJOFM pentru „Primul Job”, plătite de angajator la succes</h2>
+  <p class="dek">Pentru firmele din HoReCa, retail și logistică: găsești tânărul eligibil (16–29 de ani, fără loc de muncă și fără studii în curs, înscris la AJOFM), faci dosarul și încasezi un comision de ~o lună de subvenție (2.250 de lei) doar după angajare. Vine din semnalul „«Primul Job» s-a deblocat: 2.250 lei pe lună pentru angajator, timp de un an”, cu doar 43 de locuri ocupate din 3.000 la 31 octombrie (secțiunea 04), și din prima mișcare din secțiunea 05 a <a href="../editii/ed-2026-12-16.html">ediției din 16 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Contabilii și firmele de consultanță fac dosare de convenție AJOFM la preț fix (Smart-Tax: 900 de lei, raportat). AJOFM face medierea gratuit. ADV Romania publică materiale despre subvenții și tinerii NEET. N-am găsit pe nimeni care să vândă recrutare plus dosar complet, plătit la succes, pentru HoReCa și retail.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>România are cea mai mare rată NEET din UE: 19,2% dintre tinerii de 15–29 de ani în 2025, față de o medie UE de ~11% (Eurostat). Programul vizează ~21.000 de tineri NEET, după ministrul Muncii (raportat, 15 dec.). ANOFM a încadrat 104.309 persoane în ianuarie–august 2025, dintre care 18.681 de tineri NEET (raportat). Doar la Iași, între 1 iunie și 30 septembrie 2026, s-au semnat 702 convenții pentru 827 de persoane, cu 22,33 mil. de lei angajați pe 12 luni (raportat). Subvenția totală e 27.000 de lei pe angajare; un comision de 2.250 de lei înseamnă ~8,3% din ea (estimare).</dd>
+    <dt>Prețuri</dt><dd>Dosar de convenție AJOFM: 900 de lei fix (Smart-Tax). Medierea AJOFM: gratuită. Comision propus: 2.250 de lei per angajare (estimare din ediție).</dd>
+    <dt>Bariere</dt><dd>Medierea poate cere acreditare ANOFM ca furnizor de servicii de ocupare (HG 277/2002, procedură de 30 de zile; taxa nu e publică) — de verificat cu un jurist. Statul plătește cu întârziere: la Bistrița, angajatorilor li s-a spus că „nu sunt fonduri”, iar convențiile au fost plătite cu un an întârziere; la Iași, din 22,33 mil. de lei angajați se plătiseră 1,914 mil. până la 30 septembrie. Hotărârea de guvern a fost deja suspendată o dată în instanță, iar ANOFM a avertizat în iulie că ar putea să nu plătească ~58 mil. €. Angajatorul trebuie să păstreze tânărul pe durata obligatorie, greu în HoReCa. Date despre tineri vulnerabili (GDPR); anchete de fraudă cu subvenții în trecut.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: cererea există, oferta e fragmentată, iar golul e chiar recrutarea tânărului eligibil, nu dosarul. Riscul major nu e concurența, ci încasarea: dacă plata ta depinde de banii statului, poate întârzia luni întregi.</dd></dl>
+    <p class="src"><a href="https://www.gds.ro/Actualitate/2026-12-15/programul-primul-job-tinerii-care-se-angajeaza-pentru-prima-data-pot-primi-pana-la-27-000-de-lei-in-doi-ani/">GDS · Primul Job</a> · <a href="https://www.rubinian.com/articole/prima-de-stabilitate-tineri-neet-hg-570-2026">Rubinian · HG 570/2026</a> · <a href="https://www.romania-insider.com/romania-eu-young-people-out-work-education-aug-2026">Romania Insider · Eurostat NEET</a> · <a href="https://www.anofm.ro/wp-content/uploads/2025/10/BI-septembrie-2025.pdf">ANOFM · buletin sept. 2025</a> · <a href="https://www.bzi.ro/angajatorii-din-iasi-au-primit-subventii-de-la-ajofm-in-valoare-de-40-de-milioane-de-lei-continua-platile-de-la-bugetul-de-stat-5624498">BZI · Iași</a> · <a href="https://smart-tax.ro/intocmire-dosare-conventii/">Smart-Tax</a> · <a href="https://www.advromania.ro/noutati/subventii-ajofm-angajatori-legea-76-2002">ADV Romania</a> · <a href="https://edirect.e-guvernare.ro/Admin/Proceduri/ProceduraVizualizare_old.aspx?IdInregistrare=25044">e-guvernare · acreditare</a> · <a href="https://www.bistriteanul.ro/au-angajat-someri-dar-sunt-lasati-cu-ochii-n-soare-cand-vine-vorba-de-subventii/">Bistrițeanul</a> · <a href="https://www.anofm.ro/wp-content/uploads/2026/07/Comunicat-de-presa-31.07.2026-Posibila-blocare-a-aplicarii-HG-nr-570_2026.pdf">ANOFM · comunicat 31.07.2026</a> · <a href="https://www.edupedu.ro/guvernul-bolojan-psd-a-blocat-aplicarea-masurilor-de-sprijin-pentru-tinerii-neet-si-persoanele-cu-dizabilitati-hotararile-au-fost-suspendate-de-curtea-de-apel-bucuresti-la-solicitarea-psd/">Edupedu · suspendare</a> · <a href="https://www.botosaneanul.ro/ancheta-saptamanii/afaceri-cu-someri-anchetate-de-politie-si-agentia-de-integritate-angajati-de-la-ajofm-prinsi-in-morisca-subventiilor">Botoșăneanul</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat la vârf, nișă la bază</h3><dl>
+    <dt>Cine o face deja</dt><dd>Firmele mari de recuperare a stimulentelor (Leyton, Ayming) lucrează pe cercetare-dezvoltare și credite fiscale, nu pe subvenții mici de angajare. În Franța, France Travail oferă gratuit „Mes aides à l'embauche”: verifică eligibilitatea și un consilier sună în 48 de ore. În Germania, agențiile private de plasare sunt plătite de stat prin voucherul AVGS, după angajare, cu autorizare de la un organism acreditat.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Germania: Eingliederungszuschuss acoperă până la 50% din salariu, maximum 12 luni. Marea Britanie, programul Kickstart (încheiat): peste 500 de organizații intermediare primeau 300 £ per tânăr plasat (raportat). Spania: Leyton declară peste 1 mld. € obținut pentru clienți și peste 4.000 de clienți locali (raportat). Țări cu nișa liberă: date insuficiente.</dd>
+    <dt>Prețuri</dt><dd>Italia: în finanțarea pentru firme modelul mixt (fix plus comision de succes) e cel mai răspândit; exemplu publicat: 6% dintr-o finanțare de 150.000 € (raportat). Kickstart: 300 £ per plasare, plătite de stat. Procentul Leyton/Ayming pe subvenții de angajare: nepublic.</dd>
+    <dt>Bariere</dt><dd>Statul oferă gratuit identificarea ajutoarelor sau plătește direct intermediarii acreditați, deci angajatorul are puține motive să plătească.</dd>
+    <dt>Verdict</dt><dd>Aglomerat la vârf și subminat de serviciile publice gratuite; nișă doar la bază. Modelul european cel mai apropiat e plătit de stat, nu de angajator. Pentru un antreprenor român, Europa nu e o piață de atacat.</dd></dl>
+    <p class="src"><a href="https://www.francetravail.org/accueil/communiques/lancement-de--mes-aides-a-lembauche--pour-faciliter-lacces-aux-aides-et-accelerer-les-recrutements.html?type=article">France Travail</a> · <a href="https://de.indeed.com/recruiting/c/info/eingliederungszuschuss">Indeed DE · Eingliederungszuschuss</a> · <a href="https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/aktivierungs-vermittlungsgutschein-avgs-private-arbeitsvermittlung">Arbeitsagentur · AVGS</a> · <a href="https://www.gov.uk/government/news/hundreds-step-up-to-help-smaller-employers-kickstart-britain-s-recovery">GOV.UK · Kickstart</a> · <a href="https://www.incentivimpresa.it/finanza-agevolata/">Incentivimpresa</a> · <a href="https://leyton.com/es/insights/articles/los-clientes-de-leyton-han-recibido-mas-de-1-000-millones-de-euros-en-ayudas-de-idi/">Leyton</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Dosarele pentru subvențiile legate de angajare (雇用関係助成金) sunt, prin lege, monopolul consultanților în muncă și asigurări sociale (社労士); cine le întocmește fără calificare riscă sancțiuni. Ministerul Muncii avertizează explicit împotriva consultanților care fac oferte nesolicitate pe comision. Pe zona de subvenții pentru firme, platforma Stayway („補助金クラウド”) a strâns 250 mil. ¥ în Seria B și lucrează cu 35 de bănci regionale (raportat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru volumul pieței.</dd>
+    <dt>Prețuri</dt><dd>Consultanții 社労士 cer 10–25% din subvenție la succes, sau un avans de 30.000–100.000 ¥ plus 10–20%; alt cabinet: 20.000–50.000 ¥ avans plus 15–20% (raportat). Comparativ, comisionul propus în România, ~8%, e ieftin (estimare).</dd>
+    <dt>Bariere</dt><dd>Monopol profesional, limbă, sancțiuni dure la fraudă: angajatorul restituie subvenția, i se publică numele și e exclus 5 ani.</dd>
+    <dt>Verdict</dt><dd>Aglomerat și închis pentru un jucător din România sau UE. Singura lecție transferabilă: un comision de 15–20% din subvenție e acceptat acolo, deci în România e loc de preț peste 8%.</dd></dl>
+    <p class="src"><a href="https://sogyotecho.jp/labor-consultant-subsidy-application/">Sogyo Techo</a> · <a href="https://www.crear-ac.co.jp/sharoushi/202101-07">Crear</a> · <a href="https://www.mhlw.go.jp/content/11600000/001316327.pdf">MHLW · avertisment</a> · <a href="https://thebridge.jp/2024/07/stayway-series-b-round-funding">The Bridge · Stayway</a></p>
+  </div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> întâi suni la AJOFM-ul local și confirmi trei lucruri: dacă programul primește dosare acum, durata obligatorie de menținere și dacă îți trebuie acreditare pentru mediere. Apoi o pagină și o foaie de o pagină: „Vă găsim un tânăr eligibil și facem dosarul AJOFM; plătiți 2.250 de lei după prima tranșă încasată”. Faci ~60 de apeluri sau vizite la IMM-uri din HoReCa, retail și logistică din orașul tău și vorbești cu 10 contabili. În paralel postezi în 2–3 grupuri locale de joburi pentru tineri.</p>
+    <p><strong>Ce măsori:</strong> firmele care semnează o scrisoare de intenție (prag orientativ, estimare: cel puțin 6 din 60), posturile deschise declarate, tinerii eligibili găsiți sau dispuși să se înscrie la AJOFM (cel puțin 10) și contabilii care acceptă un comision de recomandare.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 semnături la 60 de contacte; angajatorii spun că AJOFM le face gratuit tot ce trebuie; AJOFM confirmă lipsă de fonduri sau întârzieri de plată de peste 6 luni; acreditarea e obligatorie și durează sau costă prea mult; tinerii NEET nu acceptă un contract cu normă întreagă pe salariul minim.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Scanner și audit de „igienă a agenților” pentru fișierele AGENTS.md, CLAUDE.md și MCP, vândut agențiilor de dezvoltare</h2>
+  <p class="dek">Un GitHub Action sau hook pre-commit care semnalează comenzi suspecte în fișierele citite de agenții de cod (AGENTS.md, CLAUDE.md, reguli Cursor, configurări MCP, skills), plus un audit lunar și un raport pentru clienții agenției. Vine din semnalele „AI-Hulud: un vierme care infectează Agents.md și Claude.md” și „PostHog spart: 329 de chei de AI furate din trace-urile LLM” (secțiunea 02) și din a doua mișcare din secțiunea 05 a <a href="../editii/ed-2026-12-16.html">ediției din 16 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Bitdefender vinde „AI Penetration Testing”, care acoperă prompt injection, agenți, uneltele și plugin-urile lor, cu preț în zile de expert, la cerere. Firmele românești de pentest (Safetech Innovations, Bit Sentinel, Pentest-Tools.com și altele) nu publică prețuri și n-am găsit una care să vândă explicit audit pentru fișierele de agent din repo-uri.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Sectorul IT&amp;C a avut 23,6 mld. € cifră de afaceri în 2024, din care IT 17,7 mld., cu 195.929 de angajați; 97% dintre firme sunt IMM-uri (ANIS, raportat). Date preliminare ANIS pentru 2025: 204.846 de salariați IT (raportat). La DNSC erau înregistrate ~4.000 de entități NIS2 în mai 2026, din ~10.000 estimate (raportat). Agențiile de outsourcing intră în lanțul de aprovizionare al clienților NIS2. Viermele AI-Hulud a atins peste 385 de repo-uri din ~50 de conturi GitHub, 345 dintre ele în 44 de minute, pe 7 decembrie (raportat).</dd>
+    <dt>Prețuri</dt><dd>Pentest în România: tarife nepublice. Reper european: ~5.000 € pentru teste de bază, 15.000–30.000 € pentru un pentest manual (raportat); Aikido cere 3.500 € pentru un pentest tipic de aplicație (raportat).</dd>
+    <dt>Bariere</dt><dd>Agențiile dau greu acces la cod unui necunoscut, iar contractele cu clienții străini au clauze NDA. Bugetele IT sunt sub presiune: ANIS raportează o creștere reală de doar 7%. Bitdefender poate intra oricând pe nișă.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu vinde azi în România un audit dedicat fișierelor de agent. Se vinde doar ca serviciu, raport pentru clientul agenției și argument de conformare NIS2, nu ca soft.</dd></dl>
+    <p class="src"><a href="https://www.bitdefender.com/ro-ro/business/products/offensive-services/ai-penetration-testing">Bitdefender · AI Penetration Testing</a> · <a href="https://deepstrike.io/blog/top-penetration-testing-companies-romania-2025">DeepStrike · firme de pentest RO</a> · <a href="https://startupcafe.ro/piata-it-romania-23-miliarde-euro-un-sfert-exporturi-servicii-itc-studiu-anis-91343">StartupCafe · studiu ANIS</a> · <a href="https://financiarul.ro/economie/datele-preliminare-indica-204-846-de-salariati-it-in-2025-in-pofida/">Financiarul · ANIS 2025</a> · <a href="https://www.zf.ro/business-hi-tech/zf-cybersecurity-trends-2026-dan-cimpean-director-directoratul-23146671">ZF · DNSC</a> · <a href="https://www.zf.ro/business-hi-tech/studiu-anis-industria-it-creste-cu-doar-7-in-termeni-reali-cel-mai-22974162">ZF · ANIS 7%</a> · <a href="https://www.winzheng.com/en/article/ai-hulud-malicious-campaign-targeting-ai-agents-385-repos">Winzheng · AI-Hulud</a> · <a href="https://7asecurity.com/blog/2026/04/the-2026-guide-to-penetration-testing-pricing-and-scoping/">7ASecurity · prețuri pentest</a> · <a href="https://www.aikido.dev/pricing">Aikido</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Marii jucători au cumpărat capabilitatea în 2025–2026: Snyk a preluat Invariant Labs, Check Point a preluat Lakera, SentinelOne a preluat Prompt Security, Vanta a preluat Pillar Security (care descrisese încă din 2025 atacul „Rules File Backdoor”), Palo Alto a preluat Koi, Cisco a preluat Astrix. Scanere gratuite, open-source: Snyk agent-scan (fostul mcp-scan), Cisco MCP Scanner și skill-scanner. Aikido (Belgia) include deja protecție pentru unelte AI și servere MCP.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Prompt Security a fost cumpărată de SentinelOne cu ~300 mil. $; Koi și Astrix cu ~400 mil. $ fiecare (raportat, presă). Cyber Resilience Act: obligațiile de raportare a vulnerabilităților se aplică din 11 septembrie 2026, iar aplicarea completă din 11 decembrie 2027 (raportat).</dd>
+    <dt>Prețuri</dt><dd>Socket: 25 $ (Team) și 50 $ (Business) pe dezvoltator pe lună. Snyk Team: de la 25 $ pe lună pentru până la 10 dezvoltatori; securitatea agenților de cod doar în Enterprise. Aikido: 300 / 600 pe lună pentru 10 utilizatori (moneda neclară pe pagină). Aembit Teams: 20 $ pe agent pe lună. Pomerium Zero Business: 9 $ pe utilizator pe lună (toate raportat). Reperul e 20–50 $ pe dezvoltator pe lună, iar scanarea de bază e gratuită (estimare).</dd>
+    <dt>Bariere</dt><dd>Concurenți foarte bine finanțați, unelte gratuite și integrare în platformele pe care echipele le folosesc deja.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Un scanner simplu nu se poate vinde. Rămâne doar serviciul în limba clientului, pentru firme mici fără echipă de securitate.</dd></dl>
+    <p class="src"><a href="https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/">Analytics Vidhya · achiziții</a> · <a href="https://en.globes.co.il/en/article-1001518079">Globes · Prompt Security</a> · <a href="https://securityaffairs.com/175593/hacking/rules-file-backdoor-ai-code-editors-silent-supply-chain-attacks.html">Security Affairs · Rules File Backdoor</a> · <a href="https://github.com/snyk/agent-scan">Snyk agent-scan</a> · <a href="https://github.com/cisco-ai-defense/skill-scanner">Cisco skill-scanner</a> · <a href="https://socket.dev/pricing">Socket</a> · <a href="https://snyk.io/pricing/">Snyk</a> · <a href="https://www.aikido.dev/pricing">Aikido</a> · <a href="https://resources.rework.com/tools/ai-data-infra/best-mcp-security-tools-2026">Rework · unelte MCP</a> · <a href="https://www.traverssmith.com/knowledge/knowledge-container/the-eu-cyber-resilience-acts-vulnerability-and-incident-reporting-requirements-are-now-live/">Travers Smith · CRA</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente (înclină spre aglomerat)</h3><dl>
+    <dt>Cine o face deja</dt><dd>GMO Flatt Security vinde Takumi byGMO, un agent AI de securitate (SAST, DAST, pentest), cu opțiune de inferență în Japonia din 2 noiembrie 2026. GMO Ierae vinde pentest pentru agenți AI din 27 aprilie 2026. Cyber Security Cloud diagnostichează aplicații AI, agenți și sisteme cu MCP din 28 iulie 2026 și dă gratuit „AI Security Check 2026” primelor 10 firme.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente.</dd>
+    <dt>Prețuri</dt><dd>Nepublice (preț la cerere la Takumi și Ierae).</dd>
+    <dt>Bariere</dt><dd>Ofertele se vând în japoneză și pe ghidul local de red teaming (AISI); diferențiatorul e suveranitatea datelor. Distribuția prin integratori de sisteme: date insuficiente.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente pentru mărime și prețuri, dar jucătorii locali puternici au lansat deja. Un jucător mic din România n-are acces realist fără un partener japonez (estimare).</dd></dl>
+    <p class="src"><a href="https://cloud.watch.impress.co.jp/docs/news/2145748.html">Cloud Watch · Takumi</a> · <a href="https://atmarkit.itmedia.co.jp/ait/articles/2605/01/news039.html">@IT · GMO Ierae</a> · <a href="https://voix.jp/biz/?p=175652">voix.jp · Cyber Security Cloud</a> · <a href="https://www.hokkaido-np.co.jp/article/1385484/">Hokkaido Shimbun</a></p>
+  </div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> în primele două zile, un GitHub Action open-source care rulează agent-scan de la Snyk și skill-scanner de la Cisco, plus reguli proprii pentru căile atinse de AI-Hulud (.claude/, .cursor/, .gemini/, .vscode/tasks.json), și o pagină cu oferta „Audit de igienă a agenților”, plată unică sau abonament lunar. Apoi scrii la 30–40 de CTO sau șefi de livrare din agențiile românești (membri ANIS, LinkedIn), cu un raport-mostră de o pagină despre AI-Hulud, și oferi 5 audituri gratuite în schimbul unui apel de 20 de minute.</p>
+    <p><strong>Ce măsori:</strong> apelurile obținute, angajamentele scrise de plată și ce găsesc auditurile gratuite. Prag orientativ (estimare): cel puțin 8 apeluri și 3 angajamente sau un audit plătit.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 apeluri la 30 de contacte; răspunsuri de tipul „folosim deja Snyk sau Aikido” sau „ne ajunge pluginul gratuit de securitate al asistentului AI”; clienții nu lasă agenția să dea acces la cod; auditurile gratuite nu găsesc nimic relevant.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 16 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 24 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare. Transparența salarială, pachetul de irigații AFIR și raportul „trafic din AI” au fost lăsate deoparte, pentru că cer echipe de specialiști, un proiectant sau se suprapun cu analiza din 13 decembrie despre SEO. Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator, presă sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative.</p>
+  <p>Limitări: cifra de 43 de locuri ocupate din 3.000 și deblocarea „Primul Job” din 7 decembrie vin din ediție (Financiarul, 8 dec.); cercetarea de azi n-a găsit o a doua sursă, iar durata exactă de menținere pentru „Primul Job” rămâne neconfirmată — verificați la AJOFM. Articolul TechCrunch din 15 decembrie despre AI-Hulud nu a apărut în căutări; am folosit o preluare (Winzheng) și postarea PostHog. Studiul Camerei Deputaților despre asociațiile de proprietari (cdep.ro, PDF) n-a putut fi citit (robots.txt indisponibil); numărul asociațiilor vine din lista BlocPay și din Liga Habitat, nu din INS. Prețurile Fireflies, tl;dv și MeetGeek vin dintr-o comparație terță. Nu am găsit prețuri publice de pentest în România, prețuri Takumi în yeni, taxa de acreditare ANOFM, nici comisioanele Leyton/Ayming pentru subvenții de angajare. Lista achizițiilor din securitatea agenților vine dintr-o sursă secundară.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 1 implică înregistrarea unor persoane și cere consimțământul participanților (GDPR). Ideea 2 cere verificarea cu AJOFM a regulilor programului și a nevoii de acreditare înainte de a promite rezultate. Ideea 3 cere acordul clientului și un contract de confidențialitate pentru accesul la cod.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
