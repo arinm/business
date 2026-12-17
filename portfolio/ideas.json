@@ -1,9 +1,93 @@
 [
   {
+    "slug": "fabready-assembly-pack",
+    "title": "FabReady Assembly Pack",
+    "score": 67,
+    "status": "Test-only — lider Radar 17 decembrie",
+    "aliases": [
+      "PCB assembly preflight",
+      "PCBA RFQ pack"
+    ],
+    "buyer": "Startup hardware, integrator sau design house cu o revizie care intră în prototipare.",
+    "problem": "Gerber, BOM, CPL, polarități și revizii sunt incomplete sau incoerente înainte de RFQ.",
+    "wedge": "Audit supplier-neutral și pachet RFQ comparabil; fără certificare DFM sau validare electrică.",
+    "test": "25 firme; două depozite €49 și trei arhive reale.",
+    "gate": "Două depozite și trei arhive în 48h, sau un audit integral plătit.",
+    "risk": "DFM gratuit la fabrici, IP sensibil și răspundere pentru erori.",
+    "next": "Vinde auditul manual €199 înainte de MVP.",
+    "related": [
+      "radar/oportunitati-2026-12-17.html"
+    ],
+    "tags": [
+      "hardware",
+      "PCB",
+      "supply chain",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-17"
+  },
+  {
+    "slug": "roadtrip-toll-copilot",
+    "title": "Roadtrip Toll Copilot",
+    "score": 66,
+    "status": "Test-only",
+    "aliases": [
+      "vignette planner Romania",
+      "diaspora road tolls"
+    ],
+    "buyer": "Șofer diaspora RO/CEE pe coridoare vestul Europei–România.",
+    "problem": "Taxele, expirările și magazinele oficiale diferă pe fiecare țară.",
+    "wedge": "Calculator în română și linkuri exclusiv oficiale; fără revânzare cu adaos.",
+    "test": "Trei trasee și precomandă 39 lei/an.",
+    "gate": "Trei plăți și zece emailuri calificate în 48h.",
+    "risk": "Sezonier, ușor de copiat, alternative gratuite.",
+    "next": "Landing + calculator manual pentru 100 șoferi.",
+    "related": [
+      "radar/oportunitati-2026-12-17.html"
+    ],
+    "tags": [
+      "travel",
+      "consumer",
+      "diaspora",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-17"
+  },
+  {
+    "slug": "crossbordercare-pack",
+    "title": "CrossBorderCare Pack",
+    "score": 62,
+    "status": "Interviuri / pre-sell",
+    "aliases": [
+      "EU medical reimbursement pack",
+      "dosar rambursare medicală UE"
+    ],
+    "buyer": "Român care a plătit tratament într-un alt stat UE.",
+    "problem": "Factura, dosarul și formalitățile diferă în funcție de stat și rută.",
+    "wedge": "Checklist factual pentru o singură rută; fără recomandare medicală sau juridică.",
+    "test": "Ruta România–Germania; trei cazuri și o plată €39.",
+    "gate": "O plată înainte de upload/automatizare.",
+    "risk": "Date medicale speciale GDPR, reguli fragmentate, cerere episodică.",
+    "next": "Ofertă manuală €39 către 20 administratori diaspora/clinici.",
+    "related": [
+      "radar/oportunitati-2026-12-17.html"
+    ],
+    "tags": [
+      "health",
+      "cross-border",
+      "reimbursement",
+      "Romania",
+      "EU"
+    ],
+    "scoreDate": "2026-12-17"
+  },
+  {
     "slug": "release-evidence-passport-eu",
     "title": "Release Evidence Passport EU",
-    "score": 76,
-    "status": "Test-only — lider Radar 15 decembrie",
+    "score": 63,
+    "status": "Test-only — penalizat fără release/depozit",
     "aliases": [
       "software release evidence",
       "PLD evidence passport",
@@ -13,10 +97,11 @@
     "problem": "Riscurile, testele, componentele, update-urile, incidentele și deciziile sunt dispersate și greu de legat de versiunea exactă.",
     "wedge": "Index citabil risc–test–update–incident–decizie pentru o singură versiune; fără opinie juridică.",
     "test": "30 producători/importatori; pilot €750 și depozit €250.",
-    "gate": "Un release real și depozit €250 înainte de MVP.",
+    "gate": "Un release real și depozit €250; altfel Stop.",
     "risk": "WTP speculativ, secrete comerciale, transpunere RO nefinalizată și concurență juridică/CRA.",
-    "next": "Un release real și depozit €250 în 48h.",
+    "next": "Un release real și depozit €250 înainte de orice build.",
     "related": [
+      "radar/oportunitati-2026-12-17.html",
       "radar/oportunitati-2026-12-15.html"
     ],
     "tags": [
@@ -26,13 +111,13 @@
       "EU",
       "Romania"
     ],
-    "scoreDate": "2026-12-15"
+    "scoreDate": "2026-12-17"
   },
   {
     "slug": "claimkit-eu261-ro",
     "title": "ClaimKit EU261 RO",
-    "score": 68,
-    "status": "Test-only",
+    "score": 58,
+    "status": "Watch — fără avans nou",
     "aliases": [
       "flight claim DIY",
       "despagubire zbor",
@@ -54,13 +139,13 @@
       "EU261",
       "Romania"
     ],
-    "scoreDate": "2026-12-15"
+    "scoreDate": "2026-12-17"
   },
   {
     "slug": "chargeback-evidence-sprint-ro-cee",
     "title": "Chargeback Evidence Sprint RO/CEE",
-    "score": 66,
-    "status": "Test-only",
+    "score": 56,
+    "status": "Pause — merchant pilot și volum lipsă",
     "aliases": [
       "merchant dispute evidence",
       "chargeback PDF",
@@ -83,13 +168,13 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-15"
+    "scoreDate": "2026-12-17"
   },
   {
     "slug": "gigappeal-evidence-pack",
     "title": "GigAppeal Evidence Pack RO/CEE",
-    "score": 58,
-    "status": "Pause — gate 15 decembrie expirat",
+    "score": 38,
+    "status": "Stop — gate expirat, valoare per caz mică",
     "aliases": [
       "platform deactivation appeal",
       "curier suspendat",
@@ -114,14 +199,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-14",
+    "scoreDate": "2026-12-17",
     "lastCommitteeReview": "2026-12-14"
   },
   {
     "slug": "coldchain-credential-audit",
     "title": "ColdChain Credential Audit RO/CEE",
-    "score": 60,
-    "status": "Watch — competitor audit exact; expert obligatoriu",
+    "score": 52,
+    "status": "Hold — buyer access și expert lipsă",
     "aliases": [
       "refrigeration credential audit",
       "cold chain cyber"
@@ -144,7 +229,7 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-14",
+    "scoreDate": "2026-12-17",
     "lastCommitteeReview": "2026-12-14"
   },
   {
@@ -1246,8 +1331,8 @@
   {
     "slug": "made-in-eu-preflight",
     "title": "Made-in-EU Local-Content Preflight",
-    "score": 68,
-    "status": "Watch — lider condiționat; BOM și buyer lipsă",
+    "score": 48,
+    "status": "Pause — gate BOM + avans expirat",
     "aliases": [
       "Made in EU",
       "local content",
@@ -1276,7 +1361,7 @@
       "Made in EU",
       "CEE"
     ],
-    "scoreDate": "2026-12-10",
+    "scoreDate": "2026-12-17",
     "lastCommitteeReview": "2026-12-10"
   },
   {
@@ -1314,7 +1399,7 @@
   {
     "slug": "energy-grid-intelligence",
     "title": "Energy / Grid Intelligence CEE",
-    "score": 69,
+    "score": 18,
     "status": "Closed benchmark",
     "aliases": [
       "GridQueue",
@@ -1344,7 +1429,7 @@
       "capacitate",
       "ATR"
     ],
-    "scoreDate": "2026-11-25",
+    "scoreDate": "2026-12-17",
     "lastCommitteeReview": "2026-12-06"
   },
   {
