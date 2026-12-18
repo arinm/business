@@ -2,7 +2,7 @@
   "schema_version": 2,
   "timezone": "Europe/Bucharest",
   "last_run_at": "2026-12-18T09:56:25+02:00",
-  "report": "radar/sicap-2026-12-18.html",
+  "report": "radar/sicap-2026-12-18-v2.html",
   "baseline": {
     "last_complete_before_initialization": null,
     "history": "unknown",
@@ -1876,7 +1876,10 @@
       ],
       "guarantee_performance_percent": 10,
       "contract_duration": "Initialto31Jan2027,monthlybudgetconditionalextensionsto31Dec2027",
-      "source_code_handover": "Explicit authorityownershipanddelivery;modifiedversionsreturned"
+      "source_code_handover": "Explicit authorityownershipanddelivery;modifiedversionsreturned",
+      "current_access_status": "known_deadline_elapsed_extension_unconfirmed",
+      "deadline_elapsed_noted_at": "2026-12-18T15:11:00+02:00",
+      "score_is_historical_snapshot": true
     },
     {
       "notice": "CN1099090",
@@ -3926,6 +3929,12 @@
       "observed_at": "2026-12-18T09:56:25+02:00",
       "reason": "Expireddeadlinepersistson18Declist;extensionnotconfirmed;excludedfromactivenewdecisions",
       "source_report": "radar/sicap-2026-12-18.html"
+    },
+    {
+      "notice": "ADV1561451",
+      "deadline": "2026-12-18T14:00:00+02:00",
+      "noted_at": "2026-12-18T15:11:00+02:00",
+      "reason": "Known deadline elapsed during publication interruption; extension not confirmed. No claim of authority cancellation/award."
     }
   ],
   "run_history": [
@@ -4072,16 +4081,42 @@
     "new_intelligence_awards_verified": 1,
     "new_directed_acquisitions_for_intelligence": 1,
     "prior_report": "radar/sicap-2026-12-16.html",
-    "note": "Framework600kcapnotguaranteed.Netograf216k,SIMUR5m,nominalDA144k,awardEUR178040excludedfromnewtotal."
+    "note": "Framework600kcapnotguaranteed.Netograf216k,SIMUR5m,nominalDA144k,awardEUR178040excludedfromnewtotal. V2editorialcorrection:notadditionalnewdecisions.KnownNetograf14:00deadlineelapsed;extensionunconfirmed;notactive.",
+    "watch_active_changed_old_announcements": 1
   },
   "publication": {
-    "state": "prepared_pending_commit_deploy_and_live_verification",
+    "state": "published_v1_commit_and_deploy_verified_v2_correction_prepared",
     "branch": "main",
-    "report": "radar/sicap-2026-12-18.html",
-    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-18.html",
+    "report": "radar/sicap-2026-12-18-v2.html",
+    "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-18-v2.html",
     "coverage_complete": false,
     "source_check_closed_at": "2026-12-18T09:56:25+02:00",
     "source_verification_state": "partial_public_official_metadata_and_selected_dossiers",
-    "execution_issue": "Large inline tree preparation interrupted twice; no branch update occurred. Switched to small individual blobs; full prior ledger archived unchanged."
-  }
+    "execution_issue": "Large inline tree preparation interrupted twice; no branch update occurred. Switched to small individual blobs; full prior ledger archived unchanged.",
+    "first_report_commit": "754faedf4b0b3e2d84f4bd2545faacabb40c7cf9",
+    "first_report_files_verified_exact": true,
+    "first_report_workflows": [
+      {
+        "id": 50300078824,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/arinm/business/actions/runs/50300078824"
+      },
+      {
+        "id": 50300076675,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/arinm/business/actions/runs/50300076675"
+      }
+    ],
+    "live_verification": {
+      "status": "unconfirmed",
+      "attempted_url": "https://arinm.github.io/business/radar/sicap-2026-12-18.html",
+      "error": "Search-service open returned InternalError/notaccessible; executor offline; browser unavailable at verification time"
+    },
+    "expected_base": "754faedf4b0b3e2d84f4bd2545faacabb40c7cf9"
+  },
+  "editorial_updated_at": "2026-12-18T15:11:00+02:00"
 }
