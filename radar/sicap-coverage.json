@@ -4085,7 +4085,7 @@
     "watch_active_changed_old_announcements": 1
   },
   "publication": {
-    "state": "published_v1_commit_and_deploy_verified_v2_correction_prepared",
+    "state": "published_commit_and_deploy_verified_live_unconfirmed",
     "branch": "main",
     "report": "radar/sicap-2026-12-18-v2.html",
     "live_url": "https://arinm.github.io/business/radar/sicap-2026-12-18-v2.html",
@@ -4113,10 +4113,29 @@
     ],
     "live_verification": {
       "status": "unconfirmed",
-      "attempted_url": "https://arinm.github.io/business/radar/sicap-2026-12-18.html",
-      "error": "Search-service open returned InternalError/notaccessible; executor offline; browser unavailable at verification time"
+      "attempted_url": "https://arinm.github.io/business/radar/sicap-2026-12-18-v2.html",
+      "error": "Search-service open returned InternalError/notaccessible for both v1 and v2; executor offline and browser unavailable. No claim of live HTTP200/content verification."
     },
-    "expected_base": "754faedf4b0b3e2d84f4bd2545faacabb40c7cf9"
+    "expected_base": "754faedf4b0b3e2d84f4bd2545faacabb40c7cf9",
+    "report_commit": "14f9250baa3823371872a651deb839bdaee3a317",
+    "commit_files_verified_exact": true,
+    "workflows": [
+      {
+        "id": 50311682007,
+        "name": "Deploy site to GitHub Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/arinm/business/actions/runs/50311682007"
+      },
+      {
+        "id": 50311680044,
+        "name": "pages build and deployment",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/arinm/business/actions/runs/50311680044"
+      }
+    ],
+    "verification": "Report commit and all four blob SHAs verified; both Pages workflows success; live content unconfirmed. Source coverage partial,14completecursors remainnull; known Netograf14:00deadlineelapsed."
   },
   "editorial_updated_at": "2026-12-18T15:11:00+02:00"
 }
