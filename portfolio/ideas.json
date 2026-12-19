@@ -1,9 +1,95 @@
 [
   {
+    "slug": "app-renewal-cohort-pack",
+    "title": "App Renewal Cohort Pack",
+    "score": 68,
+    "status": "Test plătit #1 — export și depozit",
+    "aliases": [
+      "subscription app renewal audit",
+      "renewal cliff report"
+    ],
+    "buyer": "Micro-acquirer sau broker european care evaluează o aplicație cu abonament sub 250.000 EUR.",
+    "problem": "ARR-ul dominat de abonamente anuale poate preceda primul renewal și poate ascunde un cliff de retenție.",
+    "wedge": "Raport metric în 48h din exporturi: cohorte, mix anual/lunar, renewals ajunse la termen, refunds și downside; nu este due diligence.",
+    "test": "Oferta early-adopter 199 EUR către 20 cumpărători și brokeri.",
+    "gate": "Un depozit de 199 EUR și două exporturi reale în 48h; altfel Stop.",
+    "risk": "Cerere episodică, date declarate de seller, cumpărătorii sofisticați își calculează singuri cohortele.",
+    "next": "Vinde raportul manual înainte de parser.",
+    "related": [
+      "radar/oportunitati-2026-12-19.html"
+    ],
+    "tags": [
+      "micro-M&A",
+      "mobile apps",
+      "subscriptions",
+      "analytics",
+      "Europe"
+    ],
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
+  },
+  {
+    "slug": "pettrip-ready-ro-cee",
+    "title": "PetTrip Ready RO/CEE",
+    "score": 66,
+    "status": "Semnal consumer — numai pre-plată",
+    "aliases": [
+      "pet travel calendar",
+      "EU pet document pack"
+    ],
+    "buyer": "Proprietar de câine sau pisică din România/CEE care călătorește în UE.",
+    "problem": "Ordinea microcip-vaccin și ferestrele de tratament diferă, iar o greșeală poate rata călătoria.",
+    "wedge": "Calendar și dosar cu surse oficiale; fără diagnostic sau garanție de acceptare la frontieră.",
+    "test": "Oferta 99 lei/călătorie către 30 proprietari.",
+    "gate": "Trei plăți la 99 lei în 48h înainte de stocarea documentelor.",
+    "risk": "Regulile sunt gratuite, PetMove include România, eroarea are impact ridicat.",
+    "next": "Pre-vinde trei călătorii înainte de MVP.",
+    "related": [
+      "radar/oportunitati-2026-12-19.html"
+    ],
+    "tags": [
+      "pets",
+      "travel",
+      "consumer",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
+  },
+  {
+    "slug": "first-phone-setup-pack-ro",
+    "title": "First Phone Setup Pack RO",
+    "score": 57,
+    "status": "Watch — concurent exact, numai pre-sell",
+    "aliases": [
+      "child first phone setup",
+      "parental control setup Romania"
+    ],
+    "buyer": "Părinte care oferă copilului primul smartphone.",
+    "problem": "Setările native, recuperarea contului și regulile familiei sunt fragmentate.",
+    "wedge": "Configurare asistată și handoff, nu încă o aplicație parentală.",
+    "test": "Oferta de serviciu către 30 părinți.",
+    "gate": "Trei depozite de 49 lei în 48h; altfel Stop.",
+    "risk": "MIRO Soft oferă deja configurare, iar operatorii și Family Link acoperă software-ul.",
+    "next": "Vinde serviciul manual înainte de cod.",
+    "related": [
+      "radar/oportunitati-2026-12-19.html"
+    ],
+    "tags": [
+      "parenting",
+      "consumer service",
+      "mobile",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
+  },
+  {
     "slug": "fabready-assembly-pack",
     "title": "FabReady Assembly Pack",
-    "score": 61,
-    "status": "Semnal — lider de test",
+    "score": 52,
+    "status": "Pause — gate expirat, DFM gratuit",
     "aliases": [
       "PCB assembly preflight",
       "PCBA RFQ pack"
@@ -14,8 +100,9 @@
     "test": "25 firme; două depozite €49 și trei arhive reale.",
     "gate": "Până la finalul zilei de 18 decembrie, conform termenului de vineri din Radar, două depozite de 49 EUR și trei arhive autorizate, sau un audit integral plătit. Un audit plătit fără arhivă nu deblochează produsul.",
     "risk": "DFM gratuit la fabrici, IP sensibil și răspundere pentru erori.",
-    "next": "Vinde auditul manual €199 înainte de MVP.",
+    "next": "Reia numai cu depozit și arhivă reală.",
     "related": [
+      "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-12-17.html"
     ],
@@ -26,14 +113,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-18",
-    "lastCommitteeReview": "2026-12-18"
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
   },
   {
     "slug": "roadtrip-toll-copilot",
     "title": "Roadtrip Toll Copilot",
-    "score": 60,
-    "status": "Semnal — precomandă în verificare",
+    "score": 54,
+    "status": "Pause — gate expirat fără precomenzi",
     "aliases": [
       "vignette planner Romania",
       "diaspora road tolls"
@@ -44,8 +131,9 @@
     "test": "Trei trasee și precomandă 39 lei/an.",
     "gate": "Trei precomenzi la 39 lei/an și zece emailuri calificate în fereastra inițială de 48h, până la 19 decembrie, 09:22, dacă fereastra este măsurată de la publicarea Radar.",
     "risk": "Sezonier, ușor de copiat, alternative gratuite.",
-    "next": "Landing + calculator manual pentru 100 șoferi.",
+    "next": "Reia numai cu trei precomenzi documentate.",
     "related": [
+      "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-12-17.html"
     ],
@@ -56,8 +144,8 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-18",
-    "lastCommitteeReview": "2026-12-18"
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
   },
   {
     "slug": "crossbordercare-pack",
@@ -92,7 +180,7 @@
   {
     "slug": "release-evidence-passport-eu",
     "title": "Release Evidence Passport EU",
-    "score": 57,
+    "score": 51,
     "status": "Pause — release și avans nedovedite",
     "aliases": [
       "software release evidence",
@@ -105,8 +193,9 @@
     "test": "30 producători/importatori; pilot €750 și depozit €250.",
     "gate": "Redeschidere numai cu un release autorizat și depozit de 250 EUR pentru pilotul manual de 750 EUR.",
     "risk": "WTP speculativ, secrete comerciale, transpunere RO nefinalizată și concurență juridică/CRA.",
-    "next": "Un release real și depozit €250 înainte de orice build.",
+    "next": "Un release real și depozit 250 EUR înainte de orice build.",
     "related": [
+      "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-12-17.html",
       "radar/oportunitati-2026-12-15.html"
@@ -118,8 +207,8 @@
       "EU",
       "Romania"
     ],
-    "scoreDate": "2026-12-18",
-    "lastCommitteeReview": "2026-12-18"
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
   },
   {
     "slug": "claimkit-eu261-ro",
@@ -1364,8 +1453,8 @@
   {
     "slug": "made-in-eu-preflight",
     "title": "Made-in-EU Local-Content Preflight",
-    "score": 48,
-    "status": "Pause — gate expirat la 17 decembrie",
+    "score": 42,
+    "status": "Pause — fără BOM și avans",
     "aliases": [
       "Made in EU",
       "local content",
@@ -1381,6 +1470,7 @@
     "risk": "Legea nu este finală; pragurile se pot schimba, iar ERP/PLM, customs suites și consultanții pot absorbi funcția.",
     "next": "Audit pe un BOM real",
     "related": [
+      "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/investment-committee-2026-09-30.html",
       "radar/investment-committee-2026-09-27.html",
@@ -1396,8 +1486,8 @@
       "Made in EU",
       "CEE"
     ],
-    "scoreDate": "2026-12-17",
-    "lastCommitteeReview": "2026-12-18"
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
   },
   {
     "slug": "kidspass",
@@ -1451,6 +1541,7 @@
     "risk": "Hărți de capacitate și produse de grid intelligence există deja; date incomplete și premise contradictorii între rapoarte.",
     "next": "Cinci interviuri cu cumpărători",
     "related": [
+      "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-11-25.html",
       "radar/oportunitati-2026-11-23.html",
@@ -1466,8 +1557,8 @@
       "capacitate",
       "ATR"
     ],
-    "scoreDate": "2026-12-17",
-    "lastCommitteeReview": "2026-12-18"
+    "scoreDate": "2026-12-19",
+    "lastCommitteeReview": "2026-12-19"
   },
   {
     "slug": "saft-deadline-monitor",
