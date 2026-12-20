@@ -2,8 +2,8 @@
   {
     "slug": "app-renewal-cohort-pack",
     "title": "App Renewal Cohort Pack",
-    "score": 68,
-    "status": "Test plătit #1 — export și depozit",
+    "score": 62,
+    "status": "Semnal — lider de test, fără plată confirmată",
     "aliases": [
       "subscription app renewal audit",
       "renewal cliff report"
@@ -12,10 +12,11 @@
     "problem": "ARR-ul dominat de abonamente anuale poate preceda primul renewal și poate ascunde un cliff de retenție.",
     "wedge": "Raport metric în 48h din exporturi: cohorte, mix anual/lunar, renewals ajunse la termen, refunds și downside; nu este due diligence.",
     "test": "Oferta early-adopter 199 EUR către 20 cumpărători și brokeri.",
-    "gate": "Un depozit de 199 EUR și două exporturi reale în 48h; altfel Stop.",
+    "gate": "Un depozit de 199 EUR și două exporturi autorizate pentru aceeași tranzacție, până la 21 decembrie, ora 09:20, dacă cele 48h curg de la publicarea Radar. În lipsa dovezii, testul se oprește.",
     "risk": "Cerere episodică, date declarate de seller, cumpărătorii sofisticați își calculează singuri cohortele.",
-    "next": "Vinde raportul manual înainte de parser.",
+    "next": "Vinde manual reconcilierea pe două surse pentru o achiziție activă, la 199 EUR.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html"
     ],
     "tags": [
@@ -25,14 +26,14 @@
       "analytics",
       "Europe"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "scoreDate": "2026-12-20",
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "pettrip-ready-ro-cee",
     "title": "PetTrip Ready RO/CEE",
-    "score": 66,
-    "status": "Semnal consumer — numai pre-plată",
+    "score": 60,
+    "status": "Semnal — pre-vânzare pe o singură rută",
     "aliases": [
       "pet travel calendar",
       "EU pet document pack"
@@ -41,10 +42,11 @@
     "problem": "Ordinea microcip-vaccin și ferestrele de tratament diferă, iar o greșeală poate rata călătoria.",
     "wedge": "Calendar și dosar cu surse oficiale; fără diagnostic sau garanție de acceptare la frontieră.",
     "test": "Oferta 99 lei/călătorie către 30 proprietari.",
-    "gate": "Trei plăți la 99 lei în 48h înainte de stocarea documentelor.",
+    "gate": "Trei plăți la 99 lei/călătorie înainte de stocarea documentelor. Fereastra inițială de 48h se încheie pe 21 decembrie, ora 09:20, dacă este calculată de la publicarea Radar.",
     "risk": "Regulile sunt gratuite, PetMove include România, eroarea are impact ridicat.",
     "next": "Pre-vinde trei călătorii înainte de MVP.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html"
     ],
     "tags": [
@@ -54,14 +56,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "scoreDate": "2026-12-20",
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "first-phone-setup-pack-ro",
     "title": "First Phone Setup Pack RO",
     "score": 57,
-    "status": "Watch — concurent exact, numai pre-sell",
+    "status": "Semnal — configurare asistată, numai pre-vânzare",
     "aliases": [
       "child first phone setup",
       "parental control setup Romania"
@@ -70,10 +72,11 @@
     "problem": "Setările native, recuperarea contului și regulile familiei sunt fragmentate.",
     "wedge": "Configurare asistată și handoff, nu încă o aplicație parentală.",
     "test": "Oferta de serviciu către 30 părinți.",
-    "gate": "Trei depozite de 49 lei în 48h; altfel Stop.",
+    "gate": "Trei depozite de 49 lei în fereastra inițială de 48h, estimată până la 21 decembrie, ora 09:20 de la publicare. Configurează împreună cu părintele, care controlează conturile și dispozitivul.",
     "risk": "MIRO Soft oferă deja configurare, iar operatorii și Family Link acoperă software-ul.",
     "next": "Vinde serviciul manual înainte de cod.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html"
     ],
     "tags": [
@@ -83,13 +86,13 @@
       "Romania"
     ],
     "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "fabready-assembly-pack",
     "title": "FabReady Assembly Pack",
     "score": 52,
-    "status": "Pause — gate expirat, DFM gratuit",
+    "status": "Pause — gate expirat la 18 decembrie",
     "aliases": [
       "PCB assembly preflight",
       "PCBA RFQ pack"
@@ -98,10 +101,11 @@
     "problem": "Gerber, BOM, CPL, polarități și revizii sunt incomplete sau incoerente înainte de RFQ.",
     "wedge": "Audit supplier-neutral și pachet RFQ comparabil; fără certificare DFM sau validare electrică.",
     "test": "25 firme; două depozite €49 și trei arhive reale.",
-    "gate": "Până la finalul zilei de 18 decembrie, conform termenului de vineri din Radar, două depozite de 49 EUR și trei arhive autorizate, sau un audit integral plătit. Un audit plătit fără arhivă nu deblochează produsul.",
+    "gate": "Gate-ul de 18 decembrie a expirat. Redeschidere cu arhivă autorizată și audit plătit sau cele două depozite de 49 EUR și trei arhive autorizate.",
     "risk": "DFM gratuit la fabrici, IP sensibil și răspundere pentru erori.",
     "next": "Reia numai cu depozit și arhivă reală.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-12-17.html"
@@ -114,13 +118,13 @@
       "CEE"
     ],
     "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "roadtrip-toll-copilot",
     "title": "Roadtrip Toll Copilot",
     "score": 54,
-    "status": "Pause — gate expirat fără precomenzi",
+    "status": "Pause — gate expirat la 19 decembrie",
     "aliases": [
       "vignette planner Romania",
       "diaspora road tolls"
@@ -129,10 +133,11 @@
     "problem": "Taxele, expirările și magazinele oficiale diferă pe fiecare țară.",
     "wedge": "Calculator în română și linkuri exclusiv oficiale; fără revânzare cu adaos.",
     "test": "Trei trasee și precomandă 39 lei/an.",
-    "gate": "Trei precomenzi la 39 lei/an și zece emailuri calificate în fereastra inițială de 48h, până la 19 decembrie, 09:22, dacă fereastra este măsurată de la publicarea Radar.",
+    "gate": "Gate-ul de 19 decembrie a expirat. Redeschidere cu trei precomenzi la 39 lei/an și zece contacte calificate.",
     "risk": "Sezonier, ușor de copiat, alternative gratuite.",
     "next": "Reia numai cu trei precomenzi documentate.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-12-17.html"
@@ -145,7 +150,7 @@
       "CEE"
     ],
     "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "crossbordercare-pack",
@@ -195,6 +200,7 @@
     "risk": "WTP speculativ, secrete comerciale, transpunere RO nefinalizată și concurență juridică/CRA.",
     "next": "Un release real și depozit 250 EUR înainte de orice build.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-12-17.html",
@@ -208,7 +214,7 @@
       "Romania"
     ],
     "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "claimkit-eu261-ro",
@@ -653,8 +659,8 @@
   {
     "slug": "accounting-practice-risk-queue",
     "title": "Accounting Practice Risk Queue + e-TVA Explainability",
-    "score": 48,
-    "status": "Pause — SmartBill acoperă reconcilierea SPV",
+    "score": 42,
+    "status": "Pause — alertarea multi-firmă are preț public mic",
     "aliases": [
       "e-TVA explainability",
       "P300ETVA D300",
@@ -666,17 +672,19 @@
     "problem": "Cabinetul trebuie să trieze manual diferențe, excepții și controale versionate pe perioadă, fără să confunde reconcilierea cu un scor oficial ANAF.",
     "wedge": "Coadă multi-client cu reguli versionate, sursă/citat, excepții, reviewer și audit trail; fără predictor oficial de risc ANAF.",
     "test": "5 cabinete, 2 seturi anonimizate de câte 20 dosare și un audit pilot la 750–1.500 lei.",
-    "gate": "Pilot plătit, două seturi autorizate/anonimizate și minimum 30% economie de timp la tratarea unei excepții multi-ERP pe care suitele existente o ratează.",
+    "gate": "Două seturi autorizate și anonimizate, cu o excepție verificabilă la nivel de factură între sisteme, un pilot plătit și cel puțin 30% economie de timp.",
     "risk": "Suitele contabile pot absorbi reconcilierea; o parte din criteriile ANAF folosesc date inaccesibile cabinetului; textul legal se schimbă.",
     "next": "Două seturi P300ETVA/D300 anonimizate și un pilot plătit",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/investment-committee-2026-12-18.html",
       "briefings/chatgptANALIZA-2026-11-18.html",
       "briefings/chatgptANALIZA-2026-11-20.html",
       "briefings/2026-11-24.html",
       "radar/investment-committee-2026-12-08.html",
       "radar/investment-committee-2026-12-10.html",
-      "briefings/2026-12-18.html"
+      "briefings/2026-12-18.html",
+      "briefings/2026-12-20.html"
     ],
     "tags": [
       "accounting",
@@ -686,8 +694,8 @@
       "ANAF",
       "Romania"
     ],
-    "scoreDate": "2026-12-18",
-    "lastCommitteeReview": "2026-12-18"
+    "scoreDate": "2026-12-20",
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "returguard-ro-cee",
@@ -1317,8 +1325,8 @@
   {
     "slug": "payment-fraud-bec-guard",
     "title": "Payment Fraud / BEC Guard",
-    "score": 64,
-    "status": "Watchlist after Acorda; sell audit only",
+    "score": 56,
+    "status": "Pause — Nemvio acoperă istoricul IBAN",
     "aliases": [
       "payment fraud",
       "bec guard",
@@ -1333,10 +1341,11 @@
     "problem": "O factură de la un furnizor cunoscut poate avea instrucțiuni de plată schimbate; fără verificare independentă, plata poate ajunge în alt cont.",
     "wedge": "Audit al procesului de schimbare IBAN pentru un portofoliu de firme, urmat de istoric furnizor–IBAN, semnalarea schimbărilor, verificare independentă, aprobare și dovadă.",
     "test": "Oferă Payment Fraud Exposure Audit la 490 €; discută cu 10 cumpărători relevanți despre un caz concret de IBAN schimbat și încearcă să închizi un audit.",
-    "gate": "Cel puțin cinci confirmă problema, trei arată procesul real și unul plătește auditul. Validează întâi dacă firma contabilă participă efectiv înainte de plată.",
+    "gate": "Trei procese autorizate și un audit plătit de către un cumpărător cu control asupra aprobării. Semnale despre tipul de fraudă sau prețul competitorilor nu înlocuiesc gate-ul.",
     "risk": "Cabinetul poate primi documentele doar după plată. Produsele consacrate verifică deja furnizorii; diferențierea trebuie să fie distribuția și fluxul local multi-client.",
     "next": "Un audit de proces la €490; CFO/AP trebuie să vadă schimbarea înainte de plată.",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-11-29.html",
       "radar/oportunitati-2026-11-27.html",
       "radar/oportunitati-2026-11-25.html",
@@ -1345,7 +1354,9 @@
       "radar/investment-committee-2026-09-30.html",
       "radar/investment-committee-2026-09-27.html",
       "briefings/chatgptANALIZA-2026-09-13.html",
-      "briefings/chatgptANALIZA-2026-09-03.html"
+      "briefings/chatgptANALIZA-2026-09-03.html",
+      "radar/oportunitati-2026-12-19.html",
+      "businessradarclaude/analize/an-2026-12-19.html"
     ],
     "tags": [
       "fraudă",
@@ -1353,7 +1364,8 @@
       "contabilitate",
       "securitate"
     ],
-    "scoreDate": "2026-11-29"
+    "scoreDate": "2026-12-20",
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "hospital-back-office-agents",
@@ -1454,7 +1466,7 @@
     "slug": "made-in-eu-preflight",
     "title": "Made-in-EU Local-Content Preflight",
     "score": 42,
-    "status": "Pause — fără BOM și avans",
+    "status": "Pause — gate expirat la 17 decembrie",
     "aliases": [
       "Made in EU",
       "local content",
@@ -1470,6 +1482,7 @@
     "risk": "Legea nu este finală; pragurile se pot schimba, iar ERP/PLM, customs suites și consultanții pot absorbi funcția.",
     "next": "Audit pe un BOM real",
     "related": [
+      "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/investment-committee-2026-09-30.html",
@@ -1487,7 +1500,7 @@
       "CEE"
     ],
     "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "lastCommitteeReview": "2026-12-20"
   },
   {
     "slug": "kidspass",
@@ -2092,5 +2105,36 @@
     ],
     "scoreDate": "2026-12-18",
     "lastCommitteeReview": "2026-12-18"
+  },
+  {
+    "slug": "cra-incident-readiness-sprint",
+    "title": "CRA Incident Readiness Sprint",
+    "score": 45,
+    "scoreDate": "2026-12-20",
+    "status": "Semnal — exercițiu de raportare asistat",
+    "aliases": [
+      "CRA software editors",
+      "pregătire raportare CRA",
+      "Cyber Resilience Act incident tabletop"
+    ],
+    "buyer": "Responsabil de securitate sau produs la un producător de software comercial aflat în domeniul de aplicare al CRA.",
+    "problem": "Sub presiunea termenelor, echipa trebuie să identifice responsabilul, să adune informațiile și să aprobe notificarea.",
+    "wedge": "Exercițiu defensiv pe scenariu sintetic pentru un singur produs, cu responsabilități, cronometrare și model de dosar de notificare.",
+    "test": "Validează un flux cu doi producători și oferă o simulare facilitată cu preț stabilit în discuție.",
+    "gate": "Un producător nominalizează responsabilul, oferă acces la un flux autorizat și plătește exercițiul pe un scenariu sintetic.",
+    "risk": "ENISA are portal public, iar Alloy oferă gratuit inventar, cronometrare și export. Valoarea unui exercițiu separat și bugetul nu sunt validate.",
+    "next": "Cere un exercițiu plătit înainte de orice integrare.",
+    "related": [
+      "radar/investment-committee-2026-12-20.html",
+      "briefings/2026-12-20.html"
+    ],
+    "tags": [
+      "CRA",
+      "incident response",
+      "software",
+      "Romania",
+      "EU"
+    ],
+    "lastCommitteeReview": "2026-12-20"
   }
 ]
