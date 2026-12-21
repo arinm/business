@@ -1,9 +1,94 @@
 [
   {
+    "slug": "family-scam-drill-ro",
+    "title": "Family Scam Drill RO",
+    "score": 59,
+    "status": "Test-only #1 — trei depozite",
+    "aliases": [
+      "family voice-clone drill",
+      "parolă de familie"
+    ],
+    "buyer": "Adultul care coordonează siguranța digitală a părinților și copiilor.",
+    "problem": "O voce familiară nu mai dovedește identitatea, iar familia nu are un protocol practicat pentru cereri urgente de bani.",
+    "wedge": "Sesiune live de 60–75 minute cu parolă de familie, callback, contacte și simulare benignă; fără stocarea secretelor.",
+    "test": "Oferta 199 lei către 30 contacte personale, HR și brokeri.",
+    "gate": "Trei depozite de 49 lei în 48h; altfel Stop.",
+    "risk": "Conținut gratuit, încredere ridicată, LTV mic și cumpărare rară.",
+    "next": "Livrează manual trei sesiuni înainte de dashboard.",
+    "related": [
+      "radar/oportunitati-2026-12-21.html"
+    ],
+    "tags": [
+      "family safety",
+      "cyber awareness",
+      "consumer service",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
+  },
+  {
+    "slug": "ai-feature-margin-pack",
+    "title": "AI Feature Margin Pack",
+    "score": 55,
+    "status": "Watch — competitorii comprimă wedge-ul",
+    "aliases": [
+      "AI cost margin audit",
+      "LLM feature economics"
+    ],
+    "buyer": "Founder de subscription app cu AI și venit sub 1 milion USD ARR.",
+    "problem": "Costul per utilizator activ AI nu este pus lângă ARPU, retenție și LTV.",
+    "wedge": "Export RevenueCat + facturi API + events: cost/AI-active user, AI cost % ARPU și break-even.",
+    "test": "Oferta €699 către 20 founders.",
+    "gate": "Un depozit €149 și un set complet cost + cohortă în 48h; altfel Stop.",
+    "risk": "Floomi, Deloitte și PostHog acoperă deja auditul sau instrumentarea.",
+    "next": "Vinde raportul manual înainte de integrare.",
+    "related": [
+      "radar/oportunitati-2026-12-21.html"
+    ],
+    "tags": [
+      "app economics",
+      "AI costs",
+      "subscriptions",
+      "analytics"
+    ],
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
+  },
+  {
+    "slug": "astrocreator-launch-kit-ro-cee",
+    "title": "AstroCreator Launch Kit RO/CEE",
+    "score": 54,
+    "status": "Watch — white-label exact existent",
+    "aliases": [
+      "astrology creator app",
+      "white-label spiritual app"
+    ],
+    "buyer": "Astrolog sau creator cu peste 20.000 followers și produse deja vândute.",
+    "problem": "Creatorul vrea produs și paywall sub brand propriu fără echipă tehnică.",
+    "wedge": "Launch kit creator-owned; nu aplicație generică de horoscop.",
+    "test": "Ofertă către 20 creatori și agenții.",
+    "gate": "Două depozite de 300 EUR și un calendar editorial real; altfel Stop.",
+    "risk": "Soul System, 12Astral, Appymaker și competitori RO ocupă piața; TAM local mic.",
+    "next": "Pre-vinde două setup-uri înainte de build.",
+    "related": [
+      "radar/oportunitati-2026-12-21.html"
+    ],
+    "tags": [
+      "creator economy",
+      "consumer",
+      "astrology",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
+  },
+  {
     "slug": "app-renewal-cohort-pack",
     "title": "App Renewal Cohort Pack",
-    "score": 62,
-    "status": "Semnal — lider de test, fără plată confirmată",
+    "score": 50,
+    "status": "Pause — gate expirat, exporturi lipsă",
     "aliases": [
       "subscription app renewal audit",
       "renewal cliff report"
@@ -16,6 +101,7 @@
     "risk": "Cerere episodică, date declarate de seller, cumpărătorii sofisticați își calculează singuri cohortele.",
     "next": "Vinde manual reconcilierea pe două surse pentru o achiziție activă, la 199 EUR.",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html"
     ],
@@ -26,14 +112,14 @@
       "analytics",
       "Europe"
     ],
-    "scoreDate": "2026-12-20",
-    "lastCommitteeReview": "2026-12-20"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "pettrip-ready-ro-cee",
     "title": "PetTrip Ready RO/CEE",
-    "score": 60,
-    "status": "Semnal — pre-vânzare pe o singură rută",
+    "score": 49,
+    "status": "Pause — gate expirat, competitor exact",
     "aliases": [
       "pet travel calendar",
       "EU pet document pack"
@@ -46,6 +132,7 @@
     "risk": "Regulile sunt gratuite, PetMove include România, eroarea are impact ridicat.",
     "next": "Pre-vinde trei călătorii înainte de MVP.",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html"
     ],
@@ -56,14 +143,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-20",
-    "lastCommitteeReview": "2026-12-20"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "first-phone-setup-pack-ro",
     "title": "First Phone Setup Pack RO",
-    "score": 57,
-    "status": "Semnal — configurare asistată, numai pre-vânzare",
+    "score": 43,
+    "status": "Pause — concurență locală densă",
     "aliases": [
       "child first phone setup",
       "parental control setup Romania"
@@ -76,6 +163,7 @@
     "risk": "MIRO Soft oferă deja configurare, iar operatorii și Family Link acoperă software-ul.",
     "next": "Vinde serviciul manual înainte de cod.",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html"
     ],
@@ -85,14 +173,14 @@
       "mobile",
       "Romania"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-20"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "fabready-assembly-pack",
     "title": "FabReady Assembly Pack",
-    "score": 52,
-    "status": "Pause — gate expirat la 18 decembrie",
+    "score": 45,
+    "status": "Pause — fără depozit sau arhivă",
     "aliases": [
       "PCB assembly preflight",
       "PCBA RFQ pack"
@@ -105,6 +193,7 @@
     "risk": "DFM gratuit la fabrici, IP sensibil și răspundere pentru erori.",
     "next": "Reia numai cu depozit și arhivă reală.",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
@@ -117,14 +206,14 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-20"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "roadtrip-toll-copilot",
     "title": "Roadtrip Toll Copilot",
-    "score": 54,
-    "status": "Pause — gate expirat la 19 decembrie",
+    "score": 47,
+    "status": "Pause — gate expirat",
     "aliases": [
       "vignette planner Romania",
       "diaspora road tolls"
@@ -137,6 +226,7 @@
     "risk": "Sezonier, ușor de copiat, alternative gratuite.",
     "next": "Reia numai cu trei precomenzi documentate.",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
@@ -149,8 +239,8 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-20"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "crossbordercare-pack",
@@ -185,8 +275,8 @@
   {
     "slug": "release-evidence-passport-eu",
     "title": "Release Evidence Passport EU",
-    "score": 51,
-    "status": "Pause — release și avans nedovedite",
+    "score": 45,
+    "status": "Pause — fără release și avans",
     "aliases": [
       "software release evidence",
       "PLD evidence passport",
@@ -200,6 +290,7 @@
     "risk": "WTP speculativ, secrete comerciale, transpunere RO nefinalizată și concurență juridică/CRA.",
     "next": "Un release real și depozit 250 EUR înainte de orice build.",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/investment-committee-2026-12-20.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
@@ -213,8 +304,8 @@
       "EU",
       "Romania"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-20"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "claimkit-eu261-ro",
@@ -1554,6 +1645,7 @@
     "risk": "Hărți de capacitate și produse de grid intelligence există deja; date incomplete și premise contradictorii între rapoarte.",
     "next": "Cinci interviuri cu cumpărători",
     "related": [
+      "radar/oportunitati-2026-12-21.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
       "radar/oportunitati-2026-11-25.html",
@@ -1570,8 +1662,8 @@
       "capacitate",
       "ATR"
     ],
-    "scoreDate": "2026-12-19",
-    "lastCommitteeReview": "2026-12-19"
+    "scoreDate": "2026-12-21",
+    "lastCommitteeReview": "2026-12-21"
   },
   {
     "slug": "saft-deadline-monitor",
