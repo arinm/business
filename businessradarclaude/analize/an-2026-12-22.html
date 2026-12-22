@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 22 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 26 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Marți, 22 decembrie 2026</span><span>Ediția analizată: nr. 26</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 26, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-22.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e registrul de termene ANPC pentru magazinele online: retururile sunt acoperite gratuit, dar în România n-am găsit niciun produs care să urmărească rambursarea, livrarea și garanțiile cu alerte și să verifice fișele de produs, iar în Europa de Est nu există un echivalent al Händlerbund. Calculatorul de meserie concurează cu o aplicație gratuită în română, iar muzica AI pentru localuri depinde de o lege încă neadoptată</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO, Europa de Est)</b><span>Registru de termene ANPC și verificarea fișelor de produs, pentru magazinele online mici</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Calculator de meserie în română, pe normativul I7, pentru electricieni și instalatori</span></div>
+    <div class="stat" role="listitem"><b>Nișă condiționată (RO)</b><span>Muzică de fundal generată cu AI pentru localuri, plus jingle-uri în română</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Registru ANPC:</strong> butonul de retragere și formularele de retur sunt gratuite sau costă sub 10 $ pe lună (Returino, Gomag nativ, BaseLinker). Lipsesc alertele pe termene și scanarea fișelor. Germania are pachete juridice de 9,90–57,90 € pe lună; în CEE n-am găsit echivalent. Japonia n-are perioadă legală de retragere, deci nevoia e alta. Riscul: ANPC a dat doar 179 de amenzi pe zona online în 2025 (raportat).</li>
+    <li><strong>Calculator de meserie:</strong> Prysmian Cable App face gratuit, în română, secțiunea de cablu și căderea de tensiune. Golul e pachetul I7 plus instalații sanitare plus pregătirea examenului ANRE. ~15.300 de firme cu CAEN 4321/4322 (estimare) fac din el o piață mică. În Japonia aplicațiile sunt slabe, dar locale.</li>
+    <li><strong>Muzică AI pentru localuri:</strong> în România metodologiile OGC se aplică tuturor utilizatorilor; scutirea pentru muzica „royalty-free” e doar în propunerea B312/2026. Economia pentru un local mic e de ~129 lei (tarife OGC din 2021). Europa (Tonada, Soundtrack, Epidemic) și Japonia (USEN, BGM Pro, Soundraw) sunt aglomerate. Jingle-urile sunt partea care se poate testa imediat.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Registru de termene ANPC și verificarea fișelor de produs, pentru magazinele online mici</h2>
+  <p class="dek">Un modul pentru WooCommerce, Shopify, Gomag, MerchantPro și eMAG Marketplace care ține evidența fiecărui retur, a fiecărei reclamații și a fiecărei precomenzi, cu alertă înainte de termenul legal (rambursare în 14 zile, termen maxim de livrare, garanție), și care verifică fișele de produs: țara de origine, termenul la precomandă, informațiile de garanție, prețul anterior la reduceri. Plătesc magazinele online mici și vânzătorii de pe marketplace. Vine din semnalul „ANPC: 379 de sancțiuni pentru grupul eMAG în 9 luni” (secțiunea 04) și din mișcarea „Modul reclamații ANPC pentru 3 magazine online” (secțiunea 05) din <a href="../editii/ed-2026-12-22.html">ediția din 22 decembrie</a>. Diferă de bannerul de cookie analizat pe 28 noiembrie: aici e vorba de dreptul consumatorului, nu de GDPR.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Butonul de retragere cerut de OUG 18/2026 e deja acoperit: Returino pentru WooCommerce e gratuit (peste 100 de instalări active), iar „Buton Retragere” pentru Shopify, de la o firmă din București, costă 0, 4,99 sau 9,99 $ pe lună. Gomag are nativ un formular de retur cu termen configurabil și notificări prin e-mail, dar fără statusuri. BaseLinker are un modul de retururi și reclamații, în beta, fără termene și garanții. Retururi Simple oferă formular și banner. Trusted.ro face un audit anual pe 34 de criterii, iar SiteSOS implementarea tehnică a OUG 18; niciunul nu publică prețuri. N-am găsit un produs care să urmărească termenele de rambursare, livrare și garanție cu alerte, nici un scanner de fișe de produs (neconfirmat că nu există).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Grupul eMAG: 379 de sancțiuni (273 de amenzi, 106 avertismente), 2.175.500 lei amenzi, după 2.786 de reclamații, în ianuarie–septembrie 2026 (raportat); amenda medie e ~7.970 lei (estimare). Motivele se suprapun exact cu ideea: retur refuzat, rambursare întârziată, precomenzi fără termen, garanții, țara de origine lipsă. La nivel național, în 2025: 40.093 din 93.506 de petiții către ANPC au privit cumpărături online (43%), dar pe zona online au fost doar 325 de sancțiuni, din care 179 de amenzi, de 1.409.000 lei (raportat, raportul ANPC). OUG 18/2026 prevede amenzi de până la 100.000 lei (raportat). Clienți posibili: peste 64.000 de vânzători pe eMAG Marketplace (raportat, octombrie 2025) și peste 5.000 de magazine pe Gomag (raportat).</dd>
+    <dt>Prețuri</dt><dd>De la gratuit la ~10 $ pe lună pentru butonul și formularul de retur. Prețul propus în ediție, 49–149 lei pe lună, înseamnă ~10–30 € (estimare), adică nivelul pachetelor juridice germane de bază (vezi graficul).</dd>
+    <dt>Bariere</dt><dd>Butonul de retragere s-a banalizat. Gomag și Shopify pot adăuga alertele nativ. „Auditul” sună a aviz juridic, deci produsul trebuie poziționat ca unealtă, nu ca avocat. Pentru vânzătorii eMAG e nevoie de integrare cu API-ul eMAG. Frica de amendă e un argument slab: ANPC lucrează pe reclamații, iar la magazinele mici amenzile sunt rare.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: retururile sunt aglomerate și ieftine, dar registrul de termene cu alerte și scanarea fișelor, integrate cu platformele românești, n-au un concurent vizibil. Argumentul de vânzare mai bun decât amenda e scorul de vânzător și reclamațiile evitate pe marketplace (estimare).</dd></dl>
+    <p class="src"><a href="https://startupcafe.ro/amenzi-de-peste-400-000-eur-pentru-emag-in-urma-reclamatiilor-cumparatorilor-111988">StartupCafe · eMAG și ANPC</a> · <a href="https://anpc.ro/wp-content/uploads/2026/04/Raport-2025-ANPC.pdf">Raport ANPC 2025</a> · <a href="https://financiarul.ro/tehnologie/costul-ascuns-al-oug-18-2026-in-ecommerce-de-ce-un-site-neactualizat-tehnic-atrage-amenzi-de-100-000-ron/">Financiarul · OUG 18/2026</a> · <a href="https://www.capital.ro/noi-reguli-pentru-magazinele-online-si-marketplace-uri-ce-obligatii-introduce-oug-18-2026.html">Capital · obligații noi</a> · <a href="https://wordpress.org/plugins/returino-for-woocommerce/">Returino</a> · <a href="https://apps.shopify.com/buton-retragere">Buton Retragere</a> · <a href="https://help.gomag.ro/hc/af/articles/115005090173-Product-Return">Gomag · Product Return</a> · <a href="https://base.com/ro-RO/blog/sistem-rma-gestionarea-retururilor-in-baselinker">BaseLinker · RMA</a> · <a href="https://www.bzi.ro/descopera-retururi-simple-revolutia-in-experienta-de-retur-5403304">BZI · Retururi Simple</a> · <a href="https://trusted.ro/get-trusted-ro/">Trusted.ro</a> · <a href="https://www.wall-street.ro/articol/ecommerce/mihai-lupascu-emag-marketplace-avem-peste-64000-de-selleri-in-marketplace.html">Wall-Street · eMAG Marketplace</a> · <a href="https://www.revistabiz.ro/gomag-piata-de-ecommerce-din-romania-in-2025/">Revista Biz · Gomag</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat în vest, loc pentru nișă în Europa de Est</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Germania, IT-Recht Kanzlei vinde texte juridice actualizate și protecție, de la 5,90 la 54,90 € pe lună (planul Unlimited include auditul magazinului). Händlerbund are Starter la 9,90 € (cu buton de retragere și „scanner de magazin”) și Business la 57,90 €, cu peste 100.000 de prezențe online deservite (raportat). Trusted Shops pornește de la 119 € pe lună, plus 99 € configurare și minim 12 luni. Pentru retururi: ReturnGO la 147 și 297 $ pe lună; pe Shopify sunt peste 15 aplicații pentru regula Omnibus (de exemplu 16,99 $ pe lună) și zeci pentru butonul de retragere (de exemplu 24,99 $ pe an). Shopify are reguli native de retur, fără alerte pentru comerciant.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Butonul de retragere e obligatoriu în toată UE din 19 iunie 2026, iar Polonia are reguli noi în 2026. Finanțări recente în retururi (raportat): Return Helper 4 mil. $ (iunie 2026), Reveni 7,5 mil. €, Two Boxes 3,2 mil. $. N-am găsit runde pentru unelte de conformare juridică.</dd>
+    <dt>Prețuri</dt><dd>9,90–57,90 € pe lună la pachetele juridice germane, 119–199 € la Trusted Shops (vezi graficul).</dd>
+    <dt>Bariere</dt><dd>Modelul german trăiește din somațiile juridice plătite (Abmahnung), care există doar acolo. Fiecare țară are limba și practica autorității ei.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Germania și pe Shopify; loc pentru nișă în România, Bulgaria și Ungaria, unde n-am găsit un echivalent al Händlerbund — un gol aparent, nu o certitudine.</dd></dl>
+    <p class="src"><a href="https://www.it-recht-kanzlei.de/schutzpakete.html">IT-Recht Kanzlei</a> · <a href="https://www.haendlerbund.de/de/leistungen/mitgliedschaften-abmahnung">Händlerbund</a> · <a href="https://www.yagemi.de/blog/recht-compliance/trusted-shops-kosten/">Yagemi · prețuri Trusted Shops</a> · <a href="https://costbench.com/software/returns-management/returngo/">Costbench · ReturnGO</a> · <a href="https://apps.shopify.com/omnibus-price-compliance?locale=pl">Shopify · Omnibus</a> · <a href="https://apps.shopify.com/easy-eu-withdrawal">Shopify · buton de retragere</a> · <a href="https://help.shopify.com/en/manual/compliance/legal/eu-right-of-withdrawal">Shopify · dreptul de retragere</a> · <a href="https://cms.law/en/gbr/legal-updates/consumer-sales-in-2026-new-obligations-for-e-commerce-and-brick-and-mortar-shops-in-poland">CMS · Polonia</a> · <a href="https://tech.eu/2026/06/01/return-helper-raises-4m-series-a-to-turn-cross-border-ecommerce-returns-into-profit-with-ai/">Tech.eu · Return Helper</a> · <a href="https://cross-border-magazine.com/reveni-secures-e7-5m-funding/">Cross-Border Magazine · Reveni</a> · <a href="https://www.freightwaves.com/news/two-boxes-raises-3-2m-to-scale-ai-returns-platform">FreightWaves · Two Boxes</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente (șanse foarte mici pentru un jucător din RO)</h3><dl>
+    <dt>Cine o face deja</dt><dd>Recustomer face retururi, schimburi și urmărirea comenzilor; a strâns ~500 mil. ¥ în Seria A (septembrie 2024), 860 mil. ¥ în total, cu peste 200 de branduri (raportat). JP AdCheck, pe Shopify, verifică textele de produs după legea medicamentelor și cosmeticelor și legea afișării corecte, gratuit până la 50 de produse. STORES are nativ opțiunea de a ascunde adresa în pagina de informații legale, iar BASE are peste 2,5 milioane de magazine deschise, cumulat (raportat).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Japonia nu are o perioadă legală de retragere la vânzarea la distanță: comerciantul își afișează politica de retur, iar dacă n-o afișează, clientul are 8 zile. Din 2022 e obligatorie o pagină finală de confirmare. Autoritatea pentru consumatori a sancționat doar 4 magazine online în 8 luni (mai–decembrie 2024), 3 pentru pagina de confirmare (raportat). Riscul de conformare e în publicitate (sănătate, cosmetice), nu în termene.</dd>
+    <dt>Prețuri</dt><dd>Recustomer nu publică prețuri; date insuficiente.</dd>
+    <dt>Bariere</dt><dd>Limba, altă lege, platforme care rezolvă nativ pagina de informații legale și lipsa termenelor de urmărit.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente pentru prețuri; nevoia de bază (termenele) aproape nu există, deci un jucător din România n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://thebridge.jp/2024/09/recustomer-series-a-round-funding">The Bridge · Recustomer</a> · <a href="https://apps.shopify.com/jp-adcheck">Shopify · JP AdCheck</a> · <a href="https://netshop.impress.co.jp/node/9760">Netshop Impress · STORES</a> · <a href="https://paymentnavi.com/?p=168072">Paymentnavi · BASE</a> · <a href="https://www.post.japanpost.jp/bizpost/column/sales_promotion12/commerce-law/index.html">Japan Post · legea vânzărilor la distanță</a> · <a href="https://netshop.impress.co.jp/node/13403">Netshop Impress · sancțiuni</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Pachete de conformare pentru magazine online, Germania</strong><span>euro pe lună, fără TVA, preț de listă</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Trusted Shops Pro: 199 €/lună, plus configurare, minim 12 luni (raportat)"><span class="bl">Trusted Shops Pro</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">199 €</span></div><div class="bar" role="listitem" data-tip="Trusted Shops Start: 119 €/lună, plus 99 € configurare (raportat)"><span class="bl">Trusted Shops Start</span><span class="bt"><i style="--v:59.8%"></i></span><span class="bv">119 €</span></div><div class="bar" role="listitem" data-tip="Händlerbund Business: 57,90 €/lună la plata anuală (raportat)"><span class="bl">Händlerbund Business</span><span class="bt"><i style="--v:29.1%"></i></span><span class="bv">57,90 €</span></div><div class="bar" role="listitem" data-tip="IT-Recht Kanzlei Unlimited: 54,90 €/lună, include auditul magazinului (raportat)"><span class="bl">IT-Recht Unlimited</span><span class="bt"><i style="--v:27.6%"></i></span><span class="bv">54,90 €</span></div><div class="bar" role="listitem" data-tip="IT-Recht Kanzlei Premium: 24,90 €/lună (raportat)"><span class="bl">IT-Recht Premium</span><span class="bt"><i style="--v:12.5%"></i></span><span class="bv">24,90 €</span></div><div class="bar" role="listitem" data-tip="Händlerbund Starter: 9,90 €/lună la plata anuală (raportat)"><span class="bl">Händlerbund Starter</span><span class="bt"><i style="--v:5.0%"></i></span><span class="bv">9,90 €</span></div><div class="bar" role="listitem" data-tip="IT-Recht Kanzlei Starter: 9,90 €/lună (raportat)"><span class="bl">IT-Recht Starter</span><span class="bt"><i style="--v:5.0%"></i></span><span class="bv">9,90 €</span></div></div><p class="src">Surse: <a href="https://www.it-recht-kanzlei.de/schutzpakete.html">IT-Recht Kanzlei</a> · <a href="https://www.haendlerbund.de/de/leistungen/mitgliedschaften-abmahnung">Händlerbund</a> · <a href="https://www.yagemi.de/blog/recht-compliance/trusted-shops-kosten/">Yagemi</a>. Prețul propus în ediție, 49–149 lei, înseamnă ~10–30 € pe lună (estimare).</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Registru ANPC: alerte pentru retur, rambursare, livrare și garanție, plus verificarea gratuită a fișelor tale de produs”, cu prețul afișat (de exemplu 79 lei pe lună, ipoteză). Oferi o verificare manuală gratuită pe 20 de fișe de produs și scrii personal la 150 de vânzători: grupuri de vânzători eMAG și Gomag, magazine găsite pe Gomag și MerchantPro.</p>
+    <p><strong>Ce măsori:</strong> câți răspund, câți cer verificarea (prag: cel puțin 15%, adică peste 22 din 150), câte probleme reale găsești pe fișă și câți acceptă o precomandă plătită pe 3 luni, cu rambursare garantată (prag: cel puțin 5).</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 2 precomenzi; răspunsul dominant „am deja Gomag sau pluginul gratuit”; fișele verificate nu au probleme reale; vânzătorii spun că n-au avut niciodată control ANPC — plauzibil, cu 179 de amenzi online în tot anul 2025.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Calculator de meserie în română, pe normativul I7, pentru electricieni și instalatori</h2>
+  <p class="dek">O aplicație care calculează secțiunea de cablu, căderea de tensiune, îndoirea tubului, pantele de canalizare și debitele pe normele românești, cu plată anuală și licență pe viață. Plătesc electricienii autorizați ANRE, instalatorii și firmele mici de instalații. Vine din semnalul „Field Bend: un calculator de îndoit țevi pentru electricieni, ~162.000 $ în primul an” (secțiunea 01) și din mișcarea „Calculator de meserie în română” (secțiunea 05) din <a href="../editii/ed-2026-12-22.html">ediția din 22 decembrie</a>. Prețurile Field Bend (9,99 $ pe lună, 19,99 $ pe an, 29,99 $ pe viață) sunt confirmate în App Store; cifra de 162.000 $ rămâne „raportat”, iar AppGoblin estimează sub 10.000 $ pe lună.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Prysmian Cable App e complet gratuită, are cont în română și calculează secțiunea cablului și căderea de tensiune pe standardul IEC 60364-5-52. Electrical Calculations (Egal Net, Italia) are interfață în română, pe norme IEC; PRO costă 3,99 $ pe 3 luni sau 7,49 $ pe an. Electrodoc (fostul ElectroDroid) are peste 10 milioane de descărcări, dar e orientat spre electronică. N-am găsit o aplicație românească pe I7 care să acopere și instalațiile sanitare (constatare din căutare, nu dovadă că nu există).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>7.709 firme au ca activitate principală CAEN 4321 (instalații electrice) și 7.638 CAEN 4322 (instalații sanitare, de încălzire și climatizare). Registrul ANRE pentru instalații electrice are 10.541 de înregistrări (nu e clar dacă sunt firme sau atestate). Numărul electricienilor autorizați ca persoane fizice n-are un total public în paginile găsite. Interesul pentru examenul ANRE e mare: ANRE a trebuit să se delimiteze public de un site neoficial cu chestionare. Estimare: ~15.300 de firme-țintă; dacă 2% plătesc 100 de lei pe an, rezultă ~30.000 lei pe an — o piață mică.</dd>
+    <dt>Prețuri</dt><dd>Gratuit (Prysmian), 7,49 $ pe an (Egal), 5,99 $ o singură dată (Electrodoc Pro pe Android).</dd>
+    <dt>Bariere</dt><dd>Răspunderea pentru un calcul greșit pe I7; concurența gratuită a producătorilor de cabluri; meseriașii plătesc greu prin App Store sau Google Play, iar firmele vor factură.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: calculul electric de bază e acoperit gratuit, chiar în română. Rămâne pachetul I7 plus instalații sanitare și termice plus pregătirea pentru examenul ANRE, pe care nu l-am găsit la nimeni.</dd></dl>
+    <p class="src"><a href="https://ro.prysmian.com/en/cable-app">Prysmian Cable App</a> · <a href="https://apps.apple.com/us/app/id993232048">App Store · Electrical Calculations</a> · <a href="https://www.appbrain.com/app/it.android.demi.elettronica">AppBrain · Electrodoc</a> · <a href="https://termene.ro/cod_caen/4321">Termene · CAEN 4321</a> · <a href="https://termene.ro/cod_caen/4322">Termene · CAEN 4322</a> · <a href="https://identitate.ro/autorizari/anre_el">Identitate · registrul ANRE</a> · <a href="https://verificatori.ro/electricieni">Verificatori · electricieni</a> · <a href="https://agerpres.ro/economic/2025/05/06/anre-site-ul-chestionare-anre-ro-nu-are-nicio-legatura-cu-institutia-noastra--1446361">Agerpres · ANRE</a> · <a href="https://apps.apple.com/app/id6755055291">App Store · Field Bend</a> · <a href="https://appgoblin.info/apps/6755055291">AppGoblin · Field Bend</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat (nișă doar pe norme naționale)</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Marea Britanie, Pro Certs Software vinde Electrical Tools and Reference cu 24,99 £, pe BS 7671, și Cable Calc cu 14,99 £ (nota medie 2,2). În Germania, ELECTROtools, de la distribuitorul FEGIME, e gratuită, iar un utilizator cere explicit tabelele VDE originale. ElectriCalc Pro (Calculated Industries) costă 5,99 € pe lună sau 44,99 € pe an, doar în engleză. Egal și Electrodoc acoperă zeci de limbi pe norme IEC.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente despre numărul de electricieni din UE. Semnal din segmentul vecin, al aplicațiilor de gestiune pentru meseriași: Tradify a fost cumpărată de The Access Group în octombrie 2024, „pentru peste 100 de milioane” în titlul presei, fără preț oficial (raportat).</dd>
+    <dt>Prețuri</dt><dd>De la gratuit la 44,99 € pe an; licențe unice de 14,99–24,99 £ în Marea Britanie.</dd>
+    <dt>Bariere</dt><dd>Fiecare țară are norma ei (BS 7671, VDE/DIN, NF C 15-100, CEI), peste armonizarea IEC 60364. Producătorii oferă calculatoare gratuite.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pentru calculatoarele generice; nișă pe norme naționale. Un antreprenor din România n-are avantaj în Germania sau Marea Britanie; mai realiste ar fi Republica Moldova, Bulgaria sau Ungaria (ipoteză neverificată).</dd></dl>
+    <p class="src"><a href="https://apps.apple.com/gb/app/id564264558">App Store UK · Electrical Tools and Reference</a> · <a href="https://apps.apple.com/gb/app/cable-calc/id1044306956">App Store UK · Cable Calc</a> · <a href="https://apps.apple.com/de/app/elektrotools/id520168334">App Store DE · ELECTROtools</a> · <a href="https://apps.apple.com/at/app/electricalc-pro/id569677304">App Store AT · ElectriCalc Pro</a> · <a href="https://www.nbr.co.nz/deals/tradify-seals-100m-plus-sale-to-uk-software-powerhouse">NBR · Tradify</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: loc pentru nișă, dar nu pentru un jucător din RO</h3><dl>
+    <dt>Cine o face deja</dt><dd>Doar dezvoltatori individuali: V'drop (cădere de tensiune, gratuită, cu 500 ¥ pentru sistemele monofazat cu 3 conductoare și trifazat; 8 evaluări), E-PRO (întrerupătoare, trasee de cabluri, tuburi; gratuită, 32 de evaluări), VOLT-FLOW (pe regulamentul japonez al instalațiilor interioare, JEAC 8001, cu Pro pentru export PDF și Excel) și un calculator de cădere de tensiune și curent admisibil la 1,99 $. N-am găsit aplicații ale producătorilor japonezi.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>La examenul scris pentru electrician de gradul 2 din 2026 s-au prezentat 154.559 de candidați și au trecut 94.003 (raportat). Numărul total de electricieni cu licență nu l-am găsit.</dd>
+    <dt>Prețuri</dt><dd>De la gratuit la 500 ¥ sau 1,99 $, plată unică.</dd>
+    <dt>Bariere</dt><dd>Limba, standardele JIS și regulamentul local, rețele de 50 și 60 Hz, sistem monofazat cu 3 conductoare, încredere și distribuție locale.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: aplicațiile existente sunt slabe și au puține evaluări. Dar e o nișă pentru un dezvoltator japonez; fără partener local, un jucător din România n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://apps.apple.com/jp/app/vdrop-%E9%9B%BB%E5%9C%A7%E9%99%8D%E4%B8%8B%E3%82%92%E3%82%A2%E3%83%97%E3%83%AA%E3%81%A7%E8%A8%88%E7%AE%97/id1549777151?l=en-US">App Store JP · V'drop</a> · <a href="https://apps.apple.com/jp/app/e-pro-%E3%83%96%E3%83%AC%E3%83%BC%E3%82%AB%E3%83%BC-%E3%82%B1%E3%83%BC%E3%83%96%E3%83%AB%E3%83%A9%E3%83%83%E3%82%AF-%E9%85%8D%E7%AE%A1%E3%82%B5%E3%82%A4%E3%82%BA-%E5%B9%B9%E7%B7%9A%E8%A8%88%E7%AE%97/id6739349506">App Store JP · E-PRO</a> · <a href="https://play.google.com/store/apps/details?id=com.volt.flow">Google Play · VOLT-FLOW</a> · <a href="https://apps.apple.com/us/app/-/id6761039224">App Store · calculator de cădere de tensiune</a> · <a href="https://www.tac-school.co.jp/kouza_denkikoujisi/denkikoujisi_goukaku.html">TAC · rezultatele examenului</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Calculatoare pentru electricieni, acces complet</strong><span>dolari, App Store SUA; modele de plată diferite, comparație orientativă</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Field Bend: 29,99 $ licență pe viață (App Store)"><span class="bl">Field Bend, pe viață</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">29,99 $</span></div><div class="bar" role="listitem" data-tip="Field Bend: 19,99 $ pe an (App Store)"><span class="bl">Field Bend, pe an</span><span class="bt"><i style="--v:66.7%"></i></span><span class="bv">19,99 $</span></div><div class="bar" role="listitem" data-tip="Electrical Calculations (Egal) PRO: 7,49 $ pe an, are și limba română (App Store)"><span class="bl">Egal PRO, pe an</span><span class="bt"><i style="--v:25.0%"></i></span><span class="bv">7,49 $</span></div><div class="bar" role="listitem" data-tip="Electrodoc Pro: 4,99 $ plată unică (App Store)"><span class="bl">Electrodoc Pro</span><span class="bt"><i style="--v:16.6%"></i></span><span class="bv">4,99 $</span></div><div class="bar" role="listitem" data-tip="Calculator japonez de cădere de tensiune: 1,99 $ plată unică (App Store)"><span class="bl">Calculator japonez</span><span class="bt"><i style="--v:6.6%"></i></span><span class="bv">1,99 $</span></div></div><p class="src">Surse: <a href="https://apps.apple.com/app/id6755055291">Field Bend</a> · <a href="https://apps.apple.com/us/app/id993232048">Egal</a> · <a href="https://apps.apple.com/app/id1146647134">Electrodoc</a> · <a href="https://apps.apple.com/us/app/-/id6761039224">calculator japonez</a>. Prysmian Cable App, în română, e gratuită.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Calculator I7 și instalații sanitare, în română”, cu două prețuri (de exemplu 99 de lei pe an sau 199 de lei pe viață, ipoteze), buton de precomandă și număr de WhatsApp. O postezi în 5–10 grupuri de Facebook de electricieni, instalatori și pregătire pentru examenul ANRE și scrii la 50 de firme cu CAEN 4321/4322. Opțional: trei vizite la magazine de materiale electrice.</p>
+    <p><strong>Ce măsori:</strong> vizitatori unici (prag: 300), rata de înscriere (prag: 10%), precomenzi plătite (prag: 10) sau angajamente scrise „plătesc la lansare” (prag: 25), și ce calcule cer oamenii explicit.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 precomenzi; răspunsul „folosesc Prysmian sau Excel-ul meu, e gratis”; cereri doar pentru chestionare ANRE (altă afacere, deci pivot); firmele refuză plata prin magazinul de aplicații.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Muzică de fundal generată cu AI pentru localuri, săli de fitness și magazine, plus jingle-uri în română</h2>
+  <p class="dek">O bibliotecă de muzică originală, generată cu AI, vândută ca abonament pe locație, ca alternativă la muzica din repertoriul organismelor de gestiune colectivă (UCMR-ADA, UPFR, CREDIDAM), plus jingle-uri în română pentru firme mici. Plătesc cafenelele, restaurantele, sălile de fitness, saloanele și magazinele. Vine din semnalul „Google Lyria 4: o melodie de până la 5 minute costă 0,10 $” (secțiunea 02) din <a href="../editii/ed-2026-12-22.html">ediția din 22 decembrie</a>. Prețul Lyria 4 vine din ediție și n-a fost reverificat aici.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă, condiționat juridic</h3><dl>
+    <dt>Cine o face deja</dt><dd>Q InStore Radio (Cluj) pornește de la 22 € pe locație pe lună plus TVA, obține el autorizările de la organismele de gestiune colectivă și promite economii de peste 50% prin muzica artiștilor independenți; declară peste 500 de locații în România și Bulgaria (raportat). Mood Media are licență „completă”, cu preț la cerere. Jamendo vinde muzică pentru magazine cu 89 € pe an, „fără plăți” către organismele de gestiune colectivă (raportat). N-am găsit un serviciu românesc de muzică AI pentru localuri.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>~33.000 de unități HoReCa la final de 2024, cu o scădere de cel puțin 10% de atunci (raportat); cifra de afaceri HoReCa a fost 58,4 mld. lei în 2025 (raportat). În 2025 s-au înființat 2.706 firme noi de restaurante și ~6.000 în comerțul cu amănuntul (raportat). Pentru săli de fitness și saloane n-am găsit cifre.</dd>
+    <dt>Prețuri</dt><dd>Tarifele pentru spații de până la 100 m², fără TVA, publicate în 2021: UCMR-ADA 73 lei, CREDIDAM 28 lei, UPFR 28 lei, adică 129 lei în total (sursa nu precizează perioada; pot fi actualizate). Q InStore: 22 € pe lună; Jamendo: ~7,4 € pe lună (estimare, 89 € / 12).</dd>
+    <dt>Bariere</dt><dd>Esențială e cea juridică: metodologiile ORDA sunt „opozabile tuturor utilizatorilor din domeniu”, iar lipsa licenței poate costa triplul remunerației (ÎCCJ, Decizia 16/2008), regulă contestată de IMM România în ianuarie 2026. Propunerea B312/2026, cu aviz favorabil CES din 10 iunie 2026, ar scuti utilizatorii care folosesc exclusiv opere „royalty-free” sau licențiate direct, „cu dovada dreptului de utilizare”, dar ar putea da și tarife zero sau reduse microîntreprinderilor, ceea ce ar micșora economia promisă. Stadiul adoptării n-a putut fi confirmat; o altă inițiativă, L258/2026, e la comisiile Senatului. În Germania, instanțele au cerut localurilor să indice compozitorul fiecărei piese, iar contractele cu Epidemic Sound n-au ajuns ca dovadă. Muzica generată integral de AI nu e, după opinia dominantă în UE, protejată prin drept de autor, deci biblioteca poate fi copiată. Termenii Google pentru revânzarea pieselor Lyria într-un serviciu SaaS sunt neclari, iar tribunalul din München a decis pe 31 iulie împotriva Suno (decizie nedefinitivă).</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă, condiționat juridic: merită doar dacă B312 trece sau dacă organismele de gestiune colectivă confirmă în scris că o licență AI e dovadă suficientă. Până atunci, partea vandabilă sunt jingle-urile și identitatea audio, nu înlocuirea licenței.</dd></dl>
+    <p class="src"><a href="https://www.revistabiz.ro/aplicatie-mobila-inovatoare-muzica-ambientala/">Revista Biz · Q InStore</a> · <a href="https://moodmedia.com/ro/resurse/music-for-retail-stores/">Mood Media România</a> · <a href="https://licensing.jamendo.com/en/in-store">Jamendo in-store</a> · <a href="https://startupcafe.ro/afacerile-horeca-in-romania-un-pranz-mediu-in-marile-orase-a-trecut-de-70-de-lei-profit-3-5-in-domeniu-98767">StartupCafe · HoReCa</a> · <a href="https://www.zf.ro/companii/retail-agrobusiness/radiografia-industriei-horeca-bucurestiul-tine-in-spate-singur-aproape-40-din-incasarile-ospitalitatii-constanta-cluj-ilfov-si-brasov-mai-aduna-20-23251205">Ziarul Financiar · HoReCa</a> · <a href="https://startupcafe.ro/radiografia-firmelor-din-romania-peste-1-milion-activeaza-in-prezent-104239">StartupCafe · firme noi</a> · <a href="https://www.startupcafe.ro/taxe/taxa-muzica-ambientala-restaurant.htm">StartupCafe · tarife muzică ambientală</a> · <a href="https://legeaz.net/spete-civil-2/obligatia-utilizatorului-de-opere-muzicale-16-23-2008">ÎCCJ, Decizia 16/2008</a> · <a href="https://www.bzi.ro/imm-romania-cere-schimbari-majore-in-legea-drepturilor-de-autor-cofederatia-vrea-colector-unic-taxe-mai-mici-si-reguli-clare-pentru-antreprenori-5447570">BZI · IMM România</a> · <a href="https://www.ces.ro/newlib/PDF/avize/2026/2.4-b312-Aviz-CES-10.06.2026.pdf">Aviz CES · B312/2026</a> · <a href="https://www.senat.ro/Legis/Lista.aspx?cod=27568">Senat · L258/2026</a> · <a href="https://reposit.haw-hamburg.de/bitstream/20.500.12738/18420/1/Bachelorarbeit_KI-Musik_GEMA-Vermutung.pdf">HAW Hamburg · muzica AI și GEMA</a> · <a href="https://discuss.ai.google.dev/t/clarification-required-commercial-saas-application-using-lyria-api-generated-music-distribution-rights/197753">Forum Google · Lyria în SaaS</a> · <a href="https://thenextweb.com/news/google-lyria-3-5-gemini-app-api-music-generation-gema-suno-munich-ruling-deezer-uploads">The Next Web · Lyria și Suno</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Tonada (Suedia), fondată de foști angajați Spotify, a luat 3 mil. $ pre-seed în iunie 2026, condus de Antler, pentru muzică AI pe brand, fără licențe, cu clienți plătitori în Scandinavia, DACH și Singapore (raportat). Soundtrack (Your Brand) are peste 100.000 de abonați în 75 de țări și a cumpărat Ambie (Marea Britanie) și Tunify (Benelux) în februarie 2026 (raportat). Epidemic Sound vinde muzică pentru magazine „fără plăți către organismele locale”, cu preț nepublicat. Mubert are API pentru muzică de fundal de la 199 $ pe lună; Soundsuit costă 29 € pe lună, iar taxa GEMA o plătește separat clientul.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>N-am găsit cifre pentru piața europeană. SUISA (Elveția) spune că muzica e „royalty-free” doar dacă titularul a scos-o explicit din gestiunea colectivă. AI Act, art. 50, se aplică din 2 august 2026: generatorul marchează rezultatul (SynthID la Google), iar jingle-urile cu voce clonată pot cere informarea publicului (estimare).</dd>
+    <dt>Prețuri</dt><dd>Soundtrack ~29 $, CloudCover ~16,95 $, Soundraw 15 $ pe locație pe lună (plată anuală, raportat); Soundsuit 29 €; Jamendo ~7,4 € (estimare).</dd>
+    <dt>Bariere</dt><dd>Prezumția GEMA, cu sarcina probei pe local; concurenți finanțați cu exact această poziționare.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: Tonada, Soundtrack, Epidemic și Jamendo acoperă deja „fără organisme de gestiune colectivă” și „muzică AI”.</dd></dl>
+    <p class="src"><a href="https://techfundingnews.com/tonada-3m-pre-seed-ex-spotify-ai-generated-background-music-retail/">Tech Funding News · Tonada</a> · <a href="https://www.musicbusinessworldwide.com/b2b-music-streamer-soundtrack-acquires-ambie-and-tunify-expanding-presence-in-uk-and-benelux">Music Business Worldwide · Soundtrack</a> · <a href="https://www.epidemicsound.com/in-store-music/">Epidemic Sound in-store</a> · <a href="https://mubert.com/api/use-cases/in-store-background-music-generator">Mubert</a> · <a href="https://soundsuit.fm/de/preise/">Soundsuit</a> · <a href="https://blog.suisa.ch/en/purportedly-free-music/">SUISA</a> · <a href="https://www.dlapiper.com/en-gb/insights/publications/2026/08/the-eus-new-guidelines-on-ai-transparency">DLA Piper · AI Act art. 50</a> · <a href="https://cloudcovermusic.com/lp/soundtrack-vs-pandora-cloudcover">CloudCover</a> · <a href="https://soundraw.io/press/soundraw-launches-space-music-ai-generated-background-music-for-commercial-spaces">Soundraw</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>USEN MUSIC, liderul declarat al pieței, are playlisturi generate de AI: taxă inițială 33.000 ¥ și abonament de la 6.000 ¥ pe lună (raportat). BGM Pro (Easy Inc.) vinde muzică originală AI, „fără cerere la JASRAC”, de la 980 ¥ pe lună, cu peste 100 de magazine plătitoare în iunie 2026 (raportat). STORES BGM costă 1.980 ¥ pe lună pentru ~6.000 de piese originale, inclus gratuit în planul Standard STORES. Soundraw, firmă din Tokyo, a lansat în iunie 2026 Space Music, de la 15 $ pe locație pe lună.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>JASRAC cere doar 6.000 ¥ pe an pentru spații de până la 500 m² (raportat), adică ~500 ¥ pe lună (estimare): economia pentru local e mică. Presiunea există totuși: în 2016, JASRAC a cerut mediere cu 212 magazine, din care 132 de saloane de coafură (raportat).</dd>
+    <dt>Prețuri</dt><dd>980–6.000 ¥ pe lună (vezi graficul).</dd>
+    <dt>Bariere</dt><dd>Limba, distribuția prin casele de marcat și platformele de comerț, concurența locală la preț foarte mic.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: un jucător din România n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://digitalpr.jp/r/76034">Digital PR · USEN MUSIC</a> · <a href="https://www.excite.co.jp/news/article/Prtimes_2026-07-07-66004-11/">Excite · BGM Pro</a> · <a href="https://www.watch.impress.co.jp/docs/news/2149402.html">Impress · STORES BGM</a> · <a href="https://soundraw.io/press/soundraw-launches-space-music-ai-generated-background-music-for-commercial-spaces">Soundraw · Space Music</a> · <a href="https://www.inshokuten.com/foodist/article/4411/">Inshokuten · tariful JASRAC</a> · <a href="https://www.bengo4.com/c_23/n_4829/">Bengo4 · JASRAC și saloanele</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Muzică pentru magazine în Japonia, o locație</strong><span>yeni pe lună, preț de listă</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="USEN MUSIC: de la 6.000 ¥/lună, plus 33.000 ¥ taxă inițială (raportat)"><span class="bl">USEN MUSIC</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">6.000 ¥</span></div><div class="bar" role="listitem" data-tip="BGM Pro, plan lunar: 1.980 ¥; de la 980 ¥ în alte planuri (raportat)"><span class="bl">BGM Pro (AI)</span><span class="bt"><i style="--v:33.0%"></i></span><span class="bv">1.980 ¥</span></div><div class="bar" role="listitem" data-tip="STORES BGM: 1.980 ¥/lună, inclus în planul Standard STORES (raportat)"><span class="bl">STORES BGM</span><span class="bt"><i style="--v:33.0%"></i></span><span class="bv">1.980 ¥</span></div><div class="bar" role="listitem" data-tip="JASRAC direct, spațiu sub 500 m²: 6.000 ¥/an, ~500 ¥/lună (estimare)"><span class="bl">JASRAC direct</span><span class="bt"><i style="--v:8.3%"></i></span><span class="bv">~500 ¥</span></div></div><p class="src">Surse: <a href="https://digitalpr.jp/r/76034">USEN</a> · <a href="https://www.excite.co.jp/news/article/Prtimes_2026-07-07-66004-11/">BGM Pro</a> · <a href="https://www.watch.impress.co.jp/docs/news/2149402.html">STORES</a> · <a href="https://www.inshokuten.com/foodist/article/4411/">JASRAC</a>. Licența directă e mai ieftină decât orice serviciu: în Japonia argumentul „scapi de taxe” nu funcționează.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină cu două oferte — „Muzică originală pentru local” (de exemplu 49 de lei pe lună) și „Jingle în română” (de exemplu 299 de lei), ipoteze de preț — și cinci mostre audio. Contactezi direct 50 de cafenele, săli de fitness și saloane dintr-un singur oraș și îi întrebi pe fiecare cât plătesc acum organismelor de gestiune colectivă. În paralel trimiți o întrebare scrisă la UCMR-ADA, UPFR și ORDA: datorează remunerație un local care difuzează exclusiv muzică generată cu AI, cu dovadă de licență?</p>
+    <p><strong>Ce măsori:</strong> câte localuri plătesc un avans sau semnează o scrisoare de intenție, câte jingle-uri vinzi și factura medie raportată de localuri. Prag: cel puțin 5 din 50 plătesc avans pentru muzică sau cel puțin 3 jingle-uri plătite.</p>
+    <p><strong>Ce ar invalida ideea:</strong> organismele răspund că facturează oricum, pe prezumția de repertoriu; B312 e respins; localurile spun că ~129 de lei pe lună nu merită riscul unui control; sub 2 din 50 plătesc avans. Atunci rămân doar jingle-urile și identitatea audio.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 22 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 26 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare. Simulatorul salarial 2027 (o funcție pe care producătorii de payroll o vor adăuga oricum), auditul de sediu permanent și consorțiul TechUp (cer specialiști fiscali sau de ajutor de stat), declarația fiscală cu plată la final după modelul TAXX (apropiată de calculatorul cripto pentru Declarația unică, analizat pe 7 decembrie) și asistentul care vede ecranul pentru SPV au fost lăsate deoparte. Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator, presă sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative.</p>
+  <p>Limitări: cifra de ~162.000 $ pentru Field Bend vine din ediție (OPC Report) și n-a putut fi regăsită de cercetare; prețul Lyria 4 (0,10 $ pe piesă) vine tot din ediție și n-a fost reverificat. Stadiul adoptării propunerii B312/2026 și tarifele actuale ale organismelor de gestiune colectivă (cele citate sunt din 2021) n-au putut fi confirmate. Procesul dintre Soundtrack și Spotify n-a apărut în surse și nu e menționat. Prețurile Trusted.ro, Mood Media, Epidemic Sound și Recustomer nu sunt publice. Numărul total de magazine online active din România (GPeC, ARMO) și numărul de electricieni autorizați ANRE ca persoane fizice n-au fost găsite; codul CAEN 4791 nu mai e un indicator valid pentru comerțul online. Raportul ANPC 2025 a fost citit parțial. Paginile Danfoss Installer App și InstElectric Pro au dat eroare de client, documentul Camerei Deputaților despre drepturile de autor în HoReCa și o pagină japoneză de brevete au fost blocate de robots.txt, iar pagina de prețuri Brandtrack a cerut aprobare de acces, care a expirat în rularea automată; am folosit surse alternative. Profit.ro blochează accesul automat.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. Ideea 1 trebuie poziționată ca unealtă de evidență, nu ca aviz juridic, și cere acordul clienților și respectarea GDPR pentru datele despre comenzi. La ideea 2, calculele pe normativul I7 nu înlocuiesc proiectul și verificarea unui electrician autorizat. Ideea 3 implică riscuri de drept de autor: verificați termenii comerciali ai generatorului folosit și cereți o opinie juridică înainte să promiteți clienților scutirea de la organismele de gestiune colectivă.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
