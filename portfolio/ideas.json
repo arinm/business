@@ -1,5 +1,23 @@
 [
   {
+    "slug": "guidefresh-sprint-ro-cee",
+    "title": "GuideFresh Sprint RO/CEE",
+    "score": 58,
+    "status": "Semnal · primul test manual, fără depozite confirmate",
+    "aliases": ["travel guide freshness audit", "itinerary link audit"],
+    "buyer": "Creator sau publisher care vinde deja ghiduri ori itinerarii și are minimum 50 de recomandări.",
+    "problem": "Orele, prețurile, închiderile și linkurile de rezervare se schimbă, iar ghidul evergreen produce suport și pierde conversie.",
+    "wedge": "Audit manual multi-platformă cu sursă, dată, captură și changelog; nu scrie ghidul și nu certifică siguranța destinației.",
+    "test": "25 de creatori: cinci verificări gratuite, apoi audit complet la 249 EUR.",
+    "gate": "Două depozite de 49 EUR și un ghid real în 48 de ore. Fără toate trei: Stop.",
+    "risk": "Buget mic, editare gratuită, crawl blocat și informații care se învechesc imediat.",
+    "next": "Livrează primul audit manual înainte de dashboard.",
+    "related": ["radar/oportunitati-2026-12-23.html"],
+    "tags": ["travel", "creator economy", "content operations", "Romania", "CEE"],
+    "scoreDate": "2026-12-23",
+    "lastCommitteeReview": null
+  },
+  {
     "slug": "family-scam-drill-ro",
     "title": "Family Scam Drill RO",
     "score": 56,
@@ -2275,3 +2293,4 @@
     "lastCommitteeReview": "2026-12-22"
   }
 ]
+
