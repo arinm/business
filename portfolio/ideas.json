@@ -2,26 +2,38 @@
   {
     "slug": "guidefresh-sprint-ro-cee",
     "title": "GuideFresh Sprint RO/CEE",
-    "score": 58,
+    "score": 55,
     "status": "Semnal · primul test manual, fără depozite confirmate",
-    "aliases": ["travel guide freshness audit", "itinerary link audit"],
+    "aliases": [
+      "travel guide freshness audit",
+      "itinerary link audit"
+    ],
     "buyer": "Creator sau publisher care vinde deja ghiduri ori itinerarii și are minimum 50 de recomandări.",
     "problem": "Orele, prețurile, închiderile și linkurile de rezervare se schimbă, iar ghidul evergreen produce suport și pierde conversie.",
     "wedge": "Audit manual multi-platformă cu sursă, dată, captură și changelog; nu scrie ghidul și nu certifică siguranța destinației.",
     "test": "25 de creatori: cinci verificări gratuite, apoi audit complet la 249 EUR.",
-    "gate": "Două depozite de 49 EUR și un ghid real în 48 de ore. Fără toate trei: Stop.",
+    "gate": "Două depozite de 49 EUR și un ghid real de la 25 de creatori până la 25 decembrie 2026, 09:24 (48h de la prima publicare Radar, rotunjit la minut). Dacă lipsesc, testul se oprește.",
     "risk": "Buget mic, editare gratuită, crawl blocat și informații care se învechesc imediat.",
     "next": "Livrează primul audit manual înainte de dashboard.",
-    "related": ["radar/oportunitati-2026-12-23.html"],
-    "tags": ["travel", "creator economy", "content operations", "Romania", "CEE"],
-    "scoreDate": "2026-12-23",
-    "lastCommitteeReview": null
+    "related": [
+      "radar/investment-committee-2026-12-24.html",
+      "radar/oportunitati-2026-12-23.html"
+    ],
+    "tags": [
+      "travel",
+      "creator economy",
+      "content operations",
+      "Romania",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-24",
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "family-scam-drill-ro",
     "title": "Family Scam Drill RO",
-    "score": 56,
-    "status": "Semnal · primul test comercial, fără depozite confirmate",
+    "score": 48,
+    "status": "Pause · gate expirat la 23 decembrie",
     "aliases": [
       "family voice-clone drill",
       "parolă de familie"
@@ -30,12 +42,14 @@
     "problem": "O voce familiară nu mai dovedește identitatea, iar familia nu are un protocol practicat pentru cereri urgente de bani.",
     "wedge": "Sesiune live de 60–75 minute cu parolă de familie, callback, contacte și simulare benignă; fără stocarea secretelor.",
     "test": "Oferta 199 lei către 30 contacte personale, HR și brokeri.",
-    "gate": "Trei depozite de 49 lei de la 30 de contacte pentru sesiunea de 199 lei până la 23 decembrie 2026, 09:35 (48h de la prima publicare Radar, rotunjit la minut). Dacă lipsesc, închide testul.",
+    "gate": "Redeschidere numai cu trei depozite de 49 lei pentru sesiunea de 199 lei.",
     "risk": "Conținut gratuit, încredere ridicată, LTV mic și cumpărare rară.",
     "next": "Livrează manual trei sesiuni înainte de dashboard.",
     "related": [
+      "radar/investment-committee-2026-12-24.html",
       "radar/investment-committee-2026-12-22.html",
-      "radar/oportunitati-2026-12-21.html"
+      "radar/oportunitati-2026-12-21.html",
+      "radar/oportunitati-2026-12-23.html"
     ],
     "tags": [
       "family safety",
@@ -43,14 +57,14 @@
       "consumer service",
       "Romania"
     ],
-    "scoreDate": "2026-12-22",
-    "lastCommitteeReview": "2026-12-22"
+    "scoreDate": "2026-12-24",
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "ai-feature-margin-pack",
     "title": "AI Feature Margin Pack",
     "score": 55,
-    "status": "Semnal · reconciliere cost–cohortă nedovedită",
+    "status": "Pause · gate expirat la 23 decembrie fără depozit sau date",
     "aliases": [
       "AI cost margin audit",
       "LLM feature economics"
@@ -59,12 +73,14 @@
     "problem": "Costul per utilizator activ AI nu este pus lângă ARPU, retenție și LTV.",
     "wedge": "Export RevenueCat + facturi API + events: cost/AI-active user, AI cost % ARPU și break-even.",
     "test": "Oferta €699 către 20 founders.",
-    "gate": "Un depozit de 149 EUR și un set autorizat complet cost–cohortă până la 23 decembrie 2026, 09:35 (48h de la prima publicare Radar, rotunjit la minut).",
+    "gate": "Redeschidere numai cu depozit de 149 EUR și un set autorizat complet cost–cohortă.",
     "risk": "Floomi, Deloitte și PostHog acoperă deja auditul sau instrumentarea.",
     "next": "Vinde raportul manual înainte de integrare.",
     "related": [
+      "radar/investment-committee-2026-12-24.html",
       "radar/investment-committee-2026-12-22.html",
-      "radar/oportunitati-2026-12-21.html"
+      "radar/oportunitati-2026-12-21.html",
+      "radar/oportunitati-2026-12-23.html"
     ],
     "tags": [
       "app economics",
@@ -73,13 +89,13 @@
       "analytics"
     ],
     "scoreDate": "2026-12-21",
-    "lastCommitteeReview": "2026-12-22"
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "astrocreator-launch-kit-ro-cee",
     "title": "AstroCreator Launch Kit RO/CEE",
     "score": 50,
-    "status": "Semnal · white-label ieftin și distribuție nedovedită",
+    "status": "Pause · fără depozite sau calendar editorial",
     "aliases": [
       "astrology creator app",
       "white-label spiritual app"
@@ -88,12 +104,14 @@
     "problem": "Creatorul vrea produs și paywall sub brand propriu fără echipă tehnică.",
     "wedge": "Launch kit creator-owned; nu aplicație generică de horoscop.",
     "test": "Ofertă către 20 creatori și agenții.",
-    "gate": "Două depozite de 300 EUR și un calendar editorial real. Raportul-sursă nu stabilește un termen calendaristic pentru această idee.",
+    "gate": "Redeschidere cu două depozite de 300 EUR și un calendar editorial real.",
     "risk": "Soul System, 12Astral, Appymaker și competitori RO ocupă piața; TAM local mic.",
     "next": "Pre-vinde două setup-uri înainte de build.",
     "related": [
+      "radar/investment-committee-2026-12-24.html",
       "radar/investment-committee-2026-12-22.html",
-      "radar/oportunitati-2026-12-21.html"
+      "radar/oportunitati-2026-12-21.html",
+      "radar/oportunitati-2026-12-23.html"
     ],
     "tags": [
       "creator economy",
@@ -103,7 +121,7 @@
       "CEE"
     ],
     "scoreDate": "2026-12-22",
-    "lastCommitteeReview": "2026-12-22"
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "app-renewal-cohort-pack",
@@ -272,7 +290,7 @@
     "slug": "crossbordercare-pack",
     "title": "CrossBorderCare Pack",
     "score": 58,
-    "status": "Semnal — interviuri înainte de date",
+    "status": "Watch · fără caz și plată documentate",
     "aliases": [
       "EU medical reimbursement pack",
       "dosar rambursare medicală UE"
@@ -285,8 +303,10 @@
     "risk": "Date medicale speciale GDPR, reguli fragmentate, cerere episodică.",
     "next": "Ofertă manuală €39 către 20 administratori diaspora/clinici.",
     "related": [
+      "radar/investment-committee-2026-12-24.html",
       "radar/investment-committee-2026-12-18.html",
-      "radar/oportunitati-2026-12-17.html"
+      "radar/oportunitati-2026-12-17.html",
+      "radar/investment-committee-2026-12-22.html"
     ],
     "tags": [
       "health",
@@ -296,7 +316,7 @@
       "EU"
     ],
     "scoreDate": "2026-12-18",
-    "lastCommitteeReview": "2026-12-18"
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "release-evidence-passport-eu",
@@ -466,7 +486,7 @@
     "slug": "subscription-exit-receipt-ro",
     "title": "Subscription Exit Receipt RO",
     "score": 59,
-    "status": "Semnal — preț în verificare",
+    "status": "Watch · precomenzi nedovedite",
     "aliases": [
       "telecom exit",
       "abonament modificat",
@@ -480,8 +500,10 @@
     "risk": "Canale gratuite, eveniment rar și WTP mic.",
     "next": "Cinci plăți din zece cazuri.",
     "related": [
+      "radar/investment-committee-2026-12-24.html",
       "radar/investment-committee-2026-12-18.html",
-      "radar/oportunitati-2026-12-13.html"
+      "radar/oportunitati-2026-12-13.html",
+      "radar/investment-committee-2026-12-22.html"
     ],
     "tags": [
       "consumer",
@@ -490,7 +512,7 @@
       "Romania"
     ],
     "scoreDate": "2026-12-13",
-    "lastCommitteeReview": "2026-12-18"
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "condo-handover-evidence-pack",
@@ -2198,7 +2220,7 @@
     "slug": "eudi-wallet-readiness-ro",
     "title": "EUDI Wallet Readiness RO",
     "score": 43,
-    "status": "Semnal · acces de test la cerere, fără sponsor plătitor",
+    "status": "Semnal · test la cerere, fără plătitor documentat",
     "aliases": [
       "EUDI",
       "acceptare portofel european",
@@ -2213,11 +2235,13 @@
     "risk": "Lissi vinde conector; furnizorii KYC existenți pot absorbi integrarea. Vânzarea enterprise și accesul la sandbox limitează viteza.",
     "next": "Validează un flux, furnizorul existent și bugetul la doi potențiali cumpărători.",
     "related": [
+      "radar/investment-committee-2026-12-24.html",
       "radar/investment-committee-2026-12-22.html",
       "radar/investment-committee-2026-12-18.html",
       "briefings/2026-12-17.html",
       "briefings/2026-12-18.html",
-      "briefings/2026-12-22.html"
+      "briefings/2026-12-22.html",
+      "briefings/2026-12-24.html"
     ],
     "tags": [
       "EUDI",
@@ -2227,7 +2251,7 @@
       "EU"
     ],
     "scoreDate": "2026-12-18",
-    "lastCommitteeReview": "2026-12-22"
+    "lastCommitteeReview": "2026-12-24"
   },
   {
     "slug": "cra-incident-readiness-sprint",
@@ -2291,6 +2315,66 @@
     ],
     "scoreDate": "2026-12-22",
     "lastCommitteeReview": "2026-12-22"
+  },
+  {
+    "slug": "robot-task-capture-pack",
+    "title": "Robot Task Capture Pack RO",
+    "score": 52,
+    "status": "Semnal · documentarea unei operațiuni industriale",
+    "aliases": [
+      "robot integration RFQ brief",
+      "robotics task capture",
+      "caiet de sarcini robotizare"
+    ],
+    "buyer": "Șef de producție sau inginer de automatizare care pregătește oferte de la mai mulți integratori.",
+    "problem": "Timpul de ciclu, variațiile de piesă și constrângerile liniei sunt culese diferit de fiecare integrator.",
+    "wedge": "Pachet neutru de cerere de ofertă pentru o operațiune, cu date autorizate, ipoteze și criterii de acceptare revizuite de un inginer.",
+    "test": "Un lot și o operațiune, ofertă manuală la 750 EUR ca ipoteză.",
+    "gate": "Avans de 250 EUR, acces autorizat la operațiune, date sau video aprobate și un inginer disponibil.",
+    "risk": "Trieurodata și Eurofit acoperă deja mare parte din evaluare. Expertiza, accesul filmării și răspunderea sunt costuri reale.",
+    "next": "Validează pachetul cu o fabrică ce va cere efectiv două oferte.",
+    "related": [
+      "radar/investment-committee-2026-12-24.html",
+      "radar/oportunitati-2026-12-23.html"
+    ],
+    "tags": [
+      "robotics",
+      "industrial",
+      "RFQ",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-24",
+    "lastCommitteeReview": "2026-12-24"
+  },
+  {
+    "slug": "fx-refund-margin-pack",
+    "title": "FX Refund Margin Pack RO/CEE",
+    "score": 51,
+    "status": "Semnal · reconciliere manuală în mai multe monede",
+    "aliases": [
+      "multi-currency refund reconciliation",
+      "payout refund FX",
+      "marjă retur curs valutar"
+    ],
+    "buyer": "Comerciant care vinde în mai multe monede și verifică manual deconturile după rambursări.",
+    "problem": "Cursul rambursării și cel al încasării pot diferi, iar marja raportată nu arată ușor diferența per retur.",
+    "wedge": "Reconciliază o lună de comenzi, rambursări și deconturi, arătând ce diferențe provin din curs, taxe sau date lipsă.",
+    "test": "Reconciliere manuală pe trei exporturi autorizate, cu ofertă la tarif fix evaluată după volum.",
+    "gate": "Un depozit plătit și trei exporturi autorizate pentru aceeași lună: comenzi, rambursări și deconturi.",
+    "risk": "Shopify explică deja diferența de curs, SaleHero acoperă marja pe produs/canal și funcția poate fi preluată de raportarea nativă.",
+    "next": "Cere un caz cu diferență de curs verificabilă și un avans pentru raport.",
+    "related": [
+      "radar/investment-committee-2026-12-24.html",
+      "radar/oportunitati-2026-12-23.html"
+    ],
+    "tags": [
+      "commerce",
+      "refunds",
+      "FX",
+      "reconciliation",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-24",
+    "lastCommitteeReview": "2026-12-24"
   }
 ]
-
