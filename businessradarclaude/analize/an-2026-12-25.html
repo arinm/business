@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 25 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 27 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Vineri, 25 decembrie 2026</span><span>Ediția analizată: nr. 27</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 27, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-25.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e trackerul de impozite locale pentru firmele cu multe locații: în România n-am găsit niciun serviciu care să adune cotele din hotărârile celor ~3.181 de primării și să calculeze impozitul pe un portofoliu, iar în Europa de Est nu există un agregator comercial. Valoarea vine însă abia din 2028, pentru că marile orașe îngheață cotele pe 2027. Migrarea Google Custom Search are o fereastră de câteva zile și un segment mic, iar validatorul SAF-T are deja doi concurenți români și aplicații gratuite de la ANAF</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Audit și migrare cu preț fix pentru integrările Google Custom Search care se opresc pe 1 ianuarie 2027</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Validator SAF-T (D406) față de decontul de TVA (D300), în lot, pe tot portofoliul unui cabinet</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO, Europa de Est)</b><span>Tracker al impozitelor locale pe 2027, cu calcul pe portofoliu pentru firmele cu multe locații</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Migrarea Google Custom Search:</strong> Google confirmă oprirea API-ului pe 1 ianuarie 2027. Widgetul de căutare de pe site-uri, cel folosit de majoritatea site-urilor WordPress, rămâne însă gratuit pentru maximum 50 de domenii. Sunt afectate doar integrările din server și motoarele care caută pe tot webul. În România n-am găsit nicio ofertă dedicată, dar o migrare durează câteva ore. În Europa furnizorii, finanțați cu sute de milioane, publică singuri ghiduri de migrare. În Japonia serviciul îl oferă integratori locali.</li>
+    <li><strong>Validator SAF-T vs. D300:</strong> AnalizaFiscala.ro (Medialogic) și Latitude App fac deja verificarea D406 față de D300. ANAF oferă gratuit aplicații de verificare, iar din 2027 va arăta comparația în SPV. Rămân neacoperite verificarea în lot pe sute de CUI, un preț mic și public pe CUI și integrarea în ERP-urile mici. În Europa fiecare țară cu SAF-T are deja validatoare locale. Japonia n-are SAF-T.</li>
+    <li><strong>Tracker de impozite locale:</strong> pentru persoane fizice există doar calculatoare gratuite pe formula națională. Partea pentru firme pare liberă, dar n-am găsit dovezi că firmele ar plăti pentru ea. Germania, Franța și Italia publică gratuit cotele locale. În Japonia, TKC și freee acoperă depunerile la sute de municipalități cu 11.000–59.800 ¥ pe an.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Audit și migrare cu preț fix pentru integrările Google Custom Search, vândute agențiilor web</h2>
+  <p class="dek">Un scanner caută apelurile către <code>customsearch/v1</code> în pluginurile și codul unui site. Urmează o ofertă cu preț fix de migrare spre Brave Search API sau spre alt furnizor. Plătesc agențiile web și firmele de mentenanță WordPress din România, plus clienții lor: magazine cu monitorizări de prețuri, chatboți, unelte interne. Ideea vine din semnalul „Google oprește Custom Search JSON API pe 1 ianuarie 2027” (secțiunea 02) și din mișcarea „Pachet «migrare Google Custom Search» pentru agenții web” (secțiunea 05) din <a href="../editii/ed-2026-12-25.html">ediția din 25 decembrie</a>. N-am găsit nicio sursă despre furnizorul „Ateve” citat în ediție, așa că nu l-am folosit.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>N-am găsit nicio agenție și niciun freelancer care să ofere public migrarea Custom Search. Concurența indirectă vine din firmele de mentenanță WordPress, care o pot face pe tarif orar: brig.ro, X-House, Neolo. Furnizorii de API (Brave, SerpApi, Apify) publică gratuit ghiduri de migrare, deci o parte din muncă e deja documentată.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Segmentul e mai mic decât pare. Google păstrează gratuit widgetul de căutare (Search Element) pentru maximum 50 de domenii. Se strică doar integrările din server care apelează API-ul și motoarele configurate pe tot webul (raportat, blogul Programmable Search). Pluginurile WordPress care declară că folosesc API-ul sunt aproape abandonate. „Search with Google” are 60+ instalări active și ultima actualizare acum 2 ani. „WP Google Search” are ~5.000+ instalări, dar probabil folosește widgetul, care nu e afectat. Alte trei pluginuri au fost închise. În România erau 35.943 de firme pe CAEN 6201 în 2023 (raportat, termene.ro). Numărul de site-uri românești cu apeluri <code>customsearch/v1</code> e probabil de ordinul zecilor sau sutelor, nu al miilor (estimare, fără date directe).</dd>
+    <dt>Prețuri</dt><dd>Mentenanța WordPress costă 150–1.000+ lei pe lună sau ~75 lei pe oră la brig.ro; 20–115 $ pe lună la X-House; 86–295 lei pentru 1–4 ore la Neolo (raportat). O migrare simplă de 2–4 ore ar costa deci 150–300 lei (estimare), ceea ce pune un plafon jos pe prețul fix.</dd>
+    <dt>Bariere</dt><dd>Segmentul real e mic. Agențiile pot face migrarea singure în câteva ore. Până la termen sunt doar câteva zile; după 1 ianuarie oferta trebuie să devină „reparare în 24 de ore”, nu „prevenție”.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni nu vinde serviciul în română, dar e un serviciu punctual, de câteva sute de lei, cu o piață care se golește în câteva săptămâni. Merge ca intrare spre clienți de mentenanță, nu ca afacere în sine (estimare).</dd></dl>
+    <p class="src"><a href="https://developers.google.com/custom-search/v1/overview?hl=en">Google Developers · Custom Search JSON API</a> · <a href="https://programmablesearchengine.googleblog.com/">Blogul Programmable Search</a> · <a href="https://brave.com/learn/google-api-shutdown/">Brave · ghid de migrare</a> · <a href="https://wordpress.org/plugins/search-with-google/">WordPress · Search with Google</a> · <a href="https://plugins.wpmayor.com/plugin/wp-google-search">WP Mayor · WP Google Search</a> · <a href="https://ro.wordpress.org/plugins/google-cse/">WordPress · google-cse (închis)</a> · <a href="https://termene.ro/articole/analiza-sectorul-it-afacerile-firmele-it">Termene · sectorul IT</a> · <a href="https://brig.ro/serviciu/mentenanta-site-wordpress">brig.ro</a> · <a href="https://www.xhouse.ro/en/servicii/mentenanta-wordpress">X-House</a> · <a href="https://www.neolo.com/romania/webmaster/">Neolo</a> · <a href="https://serpapi.com/blog/google-custom-search-json-api-alternatives/">SerpApi · alternative</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat (nișă doar pentru auditul de date GDPR)</h3><dl>
+    <dt>Cine o face deja</dt><dd>Brave Search API are ghiduri de migrare în germană, spaniolă și japoneză. AddSearch (Finlanda) vinde căutare în site de la 119 $ pe lună. În același segment sunt Site Search 360 (de la ~9 $ pe lună), Meilisearch Cloud (30 $ pe lună) și Algolia. Staan, indexul european al Qwant și Ecosia, are API self-service din iunie 2026 și se prezintă ca „conform GDPR” (preț nepublicat). În Marea Britanie, mentenanța WordPress costă 100–600 £ pe lună (Kolonell).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Nu există o cifră pentru UE. Heise numește ca afectați motoarele de nișă, școlile, ONG-urile și pluginurile WordPress și Drupal. Bing Search API s-a închis deja în august 2025, deci o parte din piață a migrat deja. Banii din nișă merg la furnizorii de căutare pentru AI: Exa a luat 500 mil. $ la 7 mld. $ pe 9 decembrie 2026, iar Parallel 100 mil. $ la 2 mld. $ în aprilie 2026 (raportat).</dd>
+    <dt>Prețuri</dt><dd>Între ~1 $ și 15 $ la 1.000 de căutări (vezi graficul). Brave are același preț ca vechiul API Google, 5 $ la 1.000.</dd>
+    <dt>Bariere</dt><dd>Furnizorii finanțați fac singuri marketingul de migrare, iar agențiile mari o fac intern. Interogările trimise la furnizori din SUA înseamnă transfer de date în afara UE, ceea ce justifică un audit „ce date pleacă unde” (estimare, n-am găsit ghidaj specific). N-am găsit ghiduri de migrare în română, poloneză, cehă sau maghiară.</dd>
+    <dt>Verdict</dt><dd>Aglomerat la nivel de furnizori. Serviciul de audit și migrare n-are un jucător dominant, dar se vinde doar local, în limba clientului.</dd></dl>
+    <p class="src"><a href="https://www.addsearch.com/blog/google-programmable-search-engine-alternatives/">AddSearch · alternative</a> · <a href="https://onlinemarketing.de/seo/europaeische-search-api-staan-jetzt-als-self-service">OnlineMarketing.de · Staan</a> · <a href="https://ioplus.nl/en/posts/european-search-api-staan-fills-gap-left-by-google-and-microsoft">ioplus · Staan</a> · <a href="https://heise.de/-11152411">heise</a> · <a href="https://scrapfly.io/blog/posts/google-custom-search-api-alternatives">Scrapfly</a> · <a href="https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/">SiliconANGLE · Exa</a> · <a href="https://dealroom.co/news/128111-ex-twitter-ceo-parag-agrawals-parallel-raises-100m-at-2b-valuation/">Dealroom · Parallel</a> · <a href="https://kolonell.com/en/blog/wordpress-maintenance-retainer-comparison-london-smes-2026">Kolonell</a> · <a href="https://fortune.com/2026/07/16/eu-google-search-data-rivals-2027/">Fortune · DMA</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: loc pentru nișă, dar nu pentru un jucător din RO</h3><dl>
+    <dt>Cine o face deja</dt><dd>Integratorul Issoh (株式会社一創) a publicat un ghid de migrare și oferă integrarea noului API, fără preț public. Google și Brave au documentație de migrare în japoneză. Piața locală de căutare în site e matură: MARS FINDER, SyncSearch, InfoBee, probo, sui-sei, ZETA SEARCH.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente: n-am găsit cifre de utilizare pentru Japonia.</dd>
+    <dt>Prețuri</dt><dd>MARS FINDER de la 15.000 ¥ pe lună; InfoBee 12.600 ¥ pe lună plus 50.000 ¥ inițial; SyncSearch de la 30.000 ¥; probo de la 50.000 ¥ pe lună plus 500.000 ¥ inițial (raportat).</dd>
+    <dt>Bariere</dt><dd>Limba, căutarea în japoneză (care cere o tokenizare specifică), vânzarea prin formular de contact și parteneri locali, plus integratorii care oferă deja serviciul.</dd>
+    <dt>Verdict</dt><dd>Nișă acoperită de jucători locali. Un jucător din România n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://www.issoh.co.jp/tech/details/21262/">Issoh · ghid de migrare</a> · <a href="https://docs.cloud.google.com/generative-ai-app-builder/docs/migrate-from-cse?hl=ja">Google Cloud · migrare (JA)</a> · <a href="https://brave.com/ja/learn/google-api-shutdown/">Brave (JA)</a> · <a href="https://www.itreview.jp/products/mars-finder/price">ITreview · MARS FINDER</a> · <a href="https://kigyolog.com/service.php?id=263">Kigyolog · căutare în site</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Ce costă căutarea după Google Custom Search</strong><span>dolari la 1.000 de căutări, preț de listă</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Acces Google la tot webul, la cerere aprobată: 15 $ la 1.000, minimum 30.000 $ pe lună (raportat, Scrapfly)"><span class="bl">Google, tot webul</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">15 $</span></div><div class="bar" role="listitem" data-tip="Gemini grounding (Gemini 3): 14 $ la 1.000 (raportat, Brave)"><span class="bl">Gemini grounding</span><span class="bt"><i style="--v:93.3%"></i></span><span class="bv">14 $</span></div><div class="bar" role="listitem" data-tip="Tavily: 0,008 $ pe credit, ~8 $ la 1.000 (estimare din preț raportat)"><span class="bl">Tavily</span><span class="bt"><i style="--v:53.3%"></i></span><span class="bv">~8 $</span></div><div class="bar" role="listitem" data-tip="Exa standard: 7 $ la 1.000 (raportat, apicostcalc)"><span class="bl">Exa</span><span class="bt"><i style="--v:46.7%"></i></span><span class="bv">7 $</span></div><div class="bar" role="listitem" data-tip="Brave Search API: 5 $ la 1.000, cu 5 $ credit lunar (raportat)"><span class="bl">Brave Search API</span><span class="bt"><i style="--v:33.3%"></i></span><span class="bv">5 $</span></div><div class="bar" role="listitem" data-tip="Google Custom Search JSON API, vechiul API: 5 $ la 1.000 după 100 de cereri gratuite pe zi (raportat)"><span class="bl">Google CSE (vechi)</span><span class="bt"><i style="--v:33.3%"></i></span><span class="bv">5 $</span></div><div class="bar" role="listitem" data-tip="Google Agent Search Enterprise (căutare în site): 4 $ la 1.000 (raportat)"><span class="bl">Agent Search Enterprise</span><span class="bt"><i style="--v:26.7%"></i></span><span class="bv">4 $</span></div><div class="bar" role="listitem" data-tip="Google Agent Search Standard: 1,50 $ la 1.000, plus 5 $ pe GB pe lună (raportat)"><span class="bl">Agent Search Standard</span><span class="bt"><i style="--v:10.0%"></i></span><span class="bv">1,50 $</span></div><div class="bar" role="listitem" data-tip="Serper: ~1 $ la 1.000 (raportat de un comparator terț, sept. 2026)"><span class="bl">Serper</span><span class="bt"><i style="--v:6.7%"></i></span><span class="bv">~1 $</span></div></div><p class="src">Surse: <a href="https://scrapfly.io/blog/posts/google-custom-search-api-alternatives">Scrapfly</a> · <a href="https://brave.com/learn/google-api-shutdown/">Brave</a> · <a href="https://apicostcalc.com/blog/exa-vs-tavily-vs-serper-vs-brave-web-search-api-cost.html">apicostcalc</a> · <a href="https://developers.google.com/custom-search/v1/overview?hl=en">Google</a> · <a href="https://www.firecrawl.dev/blog/google-search-json-api-alternative">Firecrawl</a>. Pentru un site cu câteva mii de căutări pe lună, costul API-ului e de câțiva dolari: clientul plătește pentru muncă, nu pentru diferența de preț.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> un scanner minimal (un formular „trimite URL-ul” plus o căutare după <code>googleapis.com/customsearch/v1</code> și <code>cx=</code> în codul public) și o pagină în română cu două oferte: audit gratuit în 24 de ore și migrare cu preț fix, de exemplu 490 lei (ipoteză). Scrii la 40 de agenții și firme de mentenanță WordPress și la 20 de firme de monitorizare a prețurilor sau integratori de chatboți. După 1 ianuarie schimbi mesajul în „Căutarea de pe site s-a oprit? Reparăm în 24 de ore”.</p>
+    <p><strong>Ce măsori:</strong> câte URL-uri primești la scanare și, mai ales, câte au efectiv apeluri din server către API; câte agenții răspund; câte comenzi plătite sau acorduri white-label obții.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 5% dintre site-urile scanate au apeluri din server (adică folosesc widgetul, care rămâne gratuit); zero comenzi din peste 60 de contacte; răspunsul dominant „facem noi în 2 ore”; nicio cerere de reparare în prima săptămână din ianuarie.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Validator SAF-T (D406) față de decontul de TVA (D300), rulat în lot pe tot portofoliul unui cabinet contabil</h2>
+  <p class="dek">Rulează pe toate firmele unui cabinet cele trei verificări cerute de ANAF: structura taxelor, erorile contabile și comparația D406 cu D300. Fiecare diferență e explicată pe cont și pe tip de eroare. Plătesc cabinetele de contabilitate, cu abonament pe CUI, și producătorii mici de ERP, care l-ar integra. Ideea vine din semnalul „SAF-T: ANAF verifică D406 și din perspectivă contabilă și arată în SPV diferențele față de decontul de TVA” (secțiunea 04) și din mișcarea „Validator SAF-T vs. D300 pentru cabinete” (secțiunea 05) din <a href="../editii/ed-2026-12-25.html">ediția din 25 decembrie</a>. Diferă de pre-check-ul de rambursare TVA (1 decembrie) și de raportul de anomalii SPV-extras bancar (28 noiembrie): aici e vorba de fișierul SAF-T.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>AnalizaFiscala.ro, de la Medialogic (producătorul Mastercont și Tigris), face sute de verificări pe D406, încrucișate cu D394, D390, D300 și e-Factura. Are vedere de portofoliu pentru contabili, API, conector MCP și 15 zile de probă (raportat, articol sponsorizat). Latitude App reunește verificările ANAF într-un singur flux, face reconcilierea pe rânduri cu D300 și permite corectarea declarației. Spune că are peste 400 de companii clienți (raportat, inclusiv într-un articol scris de co-fondator). ANAF oferă gratuit DUKIntegrator și aplicațiile de verificare D406 și D406→D300, care rulează local, câte un fișier pe rând. ERP-urile (WinMentor, Saga, Odoo) generează D406.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>~870.000 de firme depun SAF-T, iar ~580.000 depun și D300 (raportat ANAF, via Economedia). În pilotul din septembrie–noiembrie 2026, ANAF a găsit 7 tipuri de erori. Aplicațiile au fost republicate de 5 ori (raportat). În 2024, ANAF a trimis peste 15.000 de notificări pe testele de consistență D406 (raportat). CECCAR are peste 47.000 de membri persoane fizice (raportat, 2024). Amenzile pentru D406 eronat ajung până la 5.000 lei (raportat, Contabilul.ro). La 1–2% din cele 580.000 de CUI și 20–50 lei pe lună, piața adresabilă ar fi ~116.000–580.000 lei pe lună (estimare).</dd>
+    <dt>Prețuri</dt><dd>AnalizaFiscala și Latitude nu publică prețuri, iar aplicațiile ANAF sunt gratuite. Integrarea Odoo e-Factura plus SAF-T de la ECOSIRE pornește de la 999 $, plată unică (raportat). N-am găsit niciun preț public pe CUI pentru un validator românesc.</dd>
+    <dt>Bariere</dt><dd>ANAF oferă gratuit chiar fluxul de trei pași din idee și din 2027 face comparația publică în SPV. Medialogic are deja baza de clienți Mastercont și Tigris. Saga, WinMentor sau SmartBill pot adăuga validarea gratuit. Specificațiile se schimbă des. Cabinetele sunt sensibile la preț.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nevoia e reală și are termen, dar funcția de bază e gratuită și are deja doi concurenți locali. Rămân verificarea în lot pe sute de CUI (ANAF n-a anunțat-o), un preț public mic pe CUI și integrarea în ERP-urile mici.</dd></dl>
+    <p class="src"><a href="https://startupcafe.ro/anaf-va-lansa-o-aplicatie-care-evalueaza-datele-din-saf-t-d406-din-perspectiva-contabila-dupa-ce-a-descoperit-mai-multe-erori-in-declaratiile-transmise-lista-greselilor-112214">StartupCafe · pilotul ANAF</a> · <a href="https://hotnews.ro/anaf-va-arata-firmelor-in-spv-diferentele-dintre-saf-t-si-decontul-de-tva-2439626">HotNews · comparația din SPV</a> · <a href="https://economedia.ro/anaf-lanseaza-doua-aplicatii-gratuite-pentru-verificarea-declaratiilor-saf-t.html">Economedia · aplicațiile ANAF</a> · <a href="https://www.fiscalitatea.ro/anaf-lanseaza-doua-aplicatii-gratuite-pentru-verificarea-datelor-raportate-prin-declaratia-d406-saf-t-24986/">Fiscalitatea</a> · <a href="https://startupcafe.ro/aplicatia-romaneasca-care-iti-verifica-declaratiile-saf-t-inainte-s-o-faca-anaf-103669">StartupCafe · AnalizaFiscala (sponsorizat)</a> · <a href="https://www.wall-street.ro/articol/it-and-c/saf-t-intra-intr-o-noua-etapa.html">Wall-Street · Latitude</a> · <a href="https://www.revistabiz.ro/ciprian-busila-latitude-app-romanii-care-automatizeaza-facturarea-electronica/">Revista Biz · Latitude</a> · <a href="https://contabilul.manager.ro/a/30150/saf-t-declaratia-406-cine-depune-termene-sanctiuni-si-raportare.html">Contabilul.ro · D406</a> · <a href="https://www.vatupdate.com/2024/09/04/challenges-with-saf-t-reporting-legislation-and-implementation-issues-in-romania">VATupdate · notificări 2024</a> · <a href="https://financialintelligence.ro/profesia-contabila-la-ceas-aniversar-103-ani-de-la-infiintarea-celui-mai-mare-organism-profesional-din-romania/">Financial Intelligence · CECCAR</a> · <a href="https://ecosire.com/hi/apps/odoo/romania-efactura-saft-d406">ECOSIRE · Odoo</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Sovos validează și generează SAF-T pentru Norvegia, Polonia, Portugalia, Lituania și Franța, cu 142 de conectori ERP. EY PrimeTax JPK Tester face peste 500 de teste pe fișierele poloneze JPK. Taxivity (Lituania) analizează fișierul SAF-T prin teste tehnice, fiscale și contabile. În Polonia mai sunt Weryfikator JPK (ASB) și KPMG VATcheck.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru o cifră la nivelul UE. Banii din tax tech merg spre firmele mijlocii și mari: Fonoa a luat 110 mil. $ în mai 2026, Taxwire 25 mil. $ în iulie 2026 (raportat). ViDA face raportarea digitală obligatorie pentru tranzacțiile B2B între țări din 1 iulie 2030, ceea ce pe termen lung scade importanța fișierelor SAF-T lunare.</dd>
+    <dt>Prețuri</dt><dd>Taxivity de la 50 € pe lună pe firmă, plus TVA. Programele poloneze care generează JPK pornesc de la 49 PLN pe lună (Norman, Zaksio) (raportat). Sovos, EY și KPMG: preț la cerere.</dd>
+    <dt>Bariere</dt><dd>Fiecare țară are altă specificație SAF-T și altă limbă, iar furnizorii locali sunt deja integrați în ERP-uri (Comarch, Rivile).</dd>
+    <dt>Verdict</dt><dd>Aglomerat: fiecare piață cu SAF-T are validatoare locale. Un produs românesc nu se exportă fără să fie refăcut pentru fiecare țară.</dd></dl>
+    <p class="src"><a href="https://aws.amazon.com/marketplace/pp/prodview-n6oyjixysv7pa">AWS Marketplace · Sovos</a> · <a href="https://www.ey.com/pl_pl/services/aplikacje-podatkowe/jpk-tester">EY · JPK Tester</a> · <a href="https://www.rivile.lt/en/apps/taxivity">Rivile · Taxivity</a> · <a href="https://asbgroup.eu/pl/weryfikator-jpk-vat-oraz-jpk-fa">ASB · Weryfikator JPK</a> · <a href="https://norman.finance/pl/blog/program-do-jpk-v7.md">Norman · programe JPK</a> · <a href="https://thenextweb.com/news/fonoa-110m-series-c-pwc-tax-edge">TNW · Fonoa</a> · <a href="https://fintech.global/2026/07/02/taxwire-lands-25m-to-automate-global-sales-tax/">FinTech Global · Taxwire</a> · <a href="https://taxation-customs.ec.europa.eu/news/adoption-vat-digital-age-package-2025-03-11_en">Comisia Europeană · ViDA</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: loc pentru nișă, dar nu pentru un jucător din RO</h3><dl>
+    <dt>Cine o face deja</dt><dd>Money Forward are un agent AI care verifică încadrarea la taxa pe consum (消費税区分チェックエージェント), lansat în martie 2026 pentru o parte dintre cabinetele fiscale. freee verifică înregistrările duplicate și erorile de încadrare. Bakuraku (LayerX) verifică numărul de înregistrare al furnizorului din sistemul de facturi calificate.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>82.756 de consultanți fiscali (税理士) înregistrați la 30 noiembrie 2026 (raportat). Japonia n-are SAF-T și nici echivalent D406: regulile vin din sistemul de facturi calificate, din legea arhivării electronice și din e-Tax.</dd>
+    <dt>Prețuri</dt><dd>freee pentru firme de la 1.980 ¥ pe lună, ca program complet de contabilitate (raportat). Restul: la cerere.</dd>
+    <dt>Bariere</dt><dd>Verificarea e integrată în programele dominante, iar distribuția trece prin rețelele TKC și MJS. Nu există un fișier standard pe care să-l verifice un produs separat.</dd>
+    <dt>Verdict</dt><dd>Nișă acoperită local, iar produsul nu se poate transfera. Singapore are un fișier asemănător (IRAS Audit File), dar doar pentru audit.</dd></dl>
+    <p class="src"><a href="https://voix.jp/?p=78663">Voix · Money Forward</a> · <a href="https://aurant-technologies.com/blog/accounting-1380/">Aurant · freee și Bakuraku</a> · <a href="https://www.agaroot.jp/zeirishi/column/tax-accountants/">Agaroot · consultanți fiscali</a> · <a href="https://learn.microsoft.com/en-us/dynamics365/finance/localizations/singapore/apac-sgp-iras-audit-file">Microsoft · IRAS Audit File</a></p>
+  </div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Verificarea D406 vs. D300 pe tot portofoliul, 50+ CUI deodată, cu raport pe cont și pe tip de eroare, înainte să apară diferențele în SPV”, cu două prețuri afișate (de exemplu 19 și 39 lei pe CUI pe lună, ipoteză) și o listă de așteptare care cere numărul de CUI. În paralel, o ofertă manuală: „trimite 5 perechi D406 + D300 anonimizate și primești raportul în 24 de ore”. Distribui pagina în grupurile de contabili de pe Facebook și LinkedIn și scrii direct la 30 de cabinete.</p>
+    <p><strong>Ce măsori:</strong> câte cabinete trimit fișiere reale (țintă: cel puțin 10 din 30), câte CUI au în medie, câte acceptă prețul (țintă: cel puțin 3) și de ce nu le ajung aplicația ANAF sau AnalizaFiscala.</p>
+    <p><strong>Ce ar invalida ideea:</strong> cabinetele spun că le ajung aplicația ANAF și comparația din SPV; folosesc deja AnalizaFiscala sau Latitude și sunt mulțumite; nu plătesc nici 10 lei pe CUI; sub 3 din 30 trimit fișiere; ERP-urile mici spun că adaugă singure validarea, gratuit.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Tracker al impozitelor locale pe 2027, cu calculul pe portofoliu pentru firmele cu multe locații</h2>
+  <p class="dek">Strânge hotărârile consiliilor locale: cine a indexat cu 7,3% și ce cote are pe clădiri, teren, mașini și taxe fixe. Calculează apoi impozitul pe 2027 pentru toate locațiile unei firme. O pagină gratuită pentru persoane fizice aduce trafic. Plătesc rețelele de retail și logistică, administratorii de imobile și firmele de leasing și flote. Ideea vine din semnalul „Impozitele locale pe 2027: fiecare primărie decide până pe 31 decembrie dacă indexează cu 7,3%” (secțiunea 04) și din mișcarea „Tracker de impozite locale 2027” (secțiunea 05) din <a href="../editii/ed-2026-12-25.html">ediția din 25 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Pentru persoane fizice există calculatoare gratuite de impozit auto: Dailydriven, Zarina CRM, impozitul.ro, folositor.ro. Toate folosesc tariful național și spun că cota adițională a primăriei trebuie verificată separat. Primăriile publică formulele și anexele în PDF, fiecare în alt format (Timișoara, Buzău, comuna Dostat). Presa face liste punctuale: Observator scrie că „cel puțin 25 de orașe” îngheață taxele pe 2027, iar Antena 3 a publicat o hartă a creșterilor pe 2026. N-am găsit dovezi că Ghișeul.ro sau bazele juridice (Lege5, Sintact, Indaco) oferă cotele structurate la nivel național.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>2.862 de comune, 216 orașe și 103 municipii, adică 3.181 de UAT-uri (estimare din cifre raportate). Impozitele pe clădiri, teren și mașini au adus ~13,9 mld. lei în primele 11 luni din 2026, cu 27,8% peste 2025 (raportat). Impozitele pe proprietate au urcat în 2026 cu ~70% în medie, după Guvern (raportat). Parcul auto: 10,79 milioane de vehicule la finalul lui 2024 (raportat, DGPCI), fără defalcare pe firme. N-am găsit câte firme au clădiri în mai multe localități.</dd>
+    <dt>Prețuri</dt><dd>Calculatoarele pentru persoane fizice sunt gratuite, plătite din reclame. Pentru prețul din ediție, 1.000–5.000 lei pe an pentru 10–50 de locații, n-am găsit nimic comparabil în România.</dd>
+    <dt>Bariere</dt><dd>3.181 de surse în PDF, unele scanate, fiecare cu alt format. Majoritatea marilor orașe (București, Cluj, Brașov, Timișoara, Oradea) îngheață cotele pe 2027, deci 2027 aduce puține schimbări. Valoarea reală apare din 2028, când indexarea redevine obligatorie și hotărârile se iau până pe 30 aprilie. Firmele primesc oricum decizia de impunere de la fiecare primărie, așa că produsul trebuie să aducă buget, verificare și termene, nu doar calculul.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: partea pentru firme n-are un concurent vizibil. Lipsesc însă dovezile că firmele ar plăti, iar momentul bun e primăvara lui 2028, nu ianuarie 2027 (estimare).</dd></dl>
+    <p class="src"><a href="https://startupcafe.ro/decizia-anuntata-de-guvern-privind-impozitul-pe-proprietate-111678">StartupCafe · OUG 52/2026</a> · <a href="https://financiarul.ro/economie/guvernul-a-aprobat-pentru-2027-cresterea-cu-7-3-a-sumelor-fixe-folosite-la-unele-taxe-si-impozite-locale/">Financiarul · sume fixe</a> · <a href="https://www.euronews.ro/articole/impozite-locale-2027-primariile-decid-daca-aplica-indexarea-de-73percent-pentru-c">Euronews · creșterea de ~70%</a> · <a href="https://observatornews.ro/economic/peste-25-de-orase-mari-ingheata-taxele-in-2027-dar-altele-au-anuntat-ca-le-majoreaza-675315.html">Observator · orașe care îngheață taxele</a> · <a href="https://www.antena3.ro/actualitate/harta-taxelor-locale-cat-au-crescut-impozitele-in-2026-in-functie-de-orasul-de-domiciliu-772765.html">Antena 3 · harta taxelor</a> · <a href="https://dailydriven.ro/calculator-impozit-auto">Dailydriven</a> · <a href="https://www.zarinacrm.ro/calculator-impozit-auto/">Zarina CRM</a> · <a href="https://impozitul.ro/impozit-auto">impozitul.ro</a> · <a href="https://cursdeguvernare.ro/reorganizare-teritoriala-intarzie-probleme-comune-cresc.html">CursDeGuvernare · UAT-uri</a> · <a href="https://economedia.ro/?p=387979">Economedia · încasări 2026</a> · <a href="https://www.economica.net/in-romania-sunt-inmatriculate-108-milioane-de-vehicule-parcul-auto-s-a-majorat-cu-4-anul-trecut_804829.html">Economica · parcul auto</a> · <a href="https://assets.primariatm.ro/fecac5fe-a3e3-4dec-91c6-ef28a36e49df/formule%20de%20calcul%202026.pdf">Primăria Timișoara · formule 2026</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat în vest, loc pentru nișă în Europa de Est</h3><dl>
+    <dt>Cine o face deja</dt><dd>Germania: DIHK publică gratuit cotele (Hebesätze) pentru 706 orașe, iar pentru declarațiile Grundsteuer există zeci de unelte (INFOLOG, PwC, Taxy.io, KPMG Grundsteuer Digital, GrundsteuerPRO). Franța publică gratuit pe data.gouv.fr cotele votate pe fiecare comună. Italia are un calculator IMU gratuit care preia cotele fiecărei comune și acceptă imobile din comune diferite. În Marea Britanie, consultanții (Ryan, Knight Frank, Eddisons) contestă business rates cu plată la succes. Polonia publică doar agregate pentru cele 2.479 de comune; n-am găsit un tracker comercial.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>În vest piața B2B e mare: Ryan a cumpărat divizia de impozit pe proprietate a Altus Group cu 700 mil. CAD (tranzacție încheiată pe 2 ianuarie 2025). Ryan raportează 1,1 mld. £ economisite pentru clienți în Marea Britanie (raportat). Media UE a impozitelor pe proprietate e 1,9% din PIB, față de 0,65% în România (raportat).</dd>
+    <dt>Prețuri</dt><dd>GrundsteuerPRO: 15 € pe declarație, până la 5 € la volum mare; Grundsteuer-Online: 12,60 € pe transmitere (raportat). Datele de stat și calculatorul IMU sunt gratuite (vezi graficul).</dd>
+    <dt>Bariere</dt><dd>În vest, datele de bază sunt deja gratuite și standardizate, iar banii sunt în contestare și conformare, unde jucătorii mari lucrează cu plată la succes. Fiecare țară are altă lege.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Germania, Franța, Italia și Marea Britanie. În România și posibil în Polonia, unde statul nu centralizează cotele, rămâne loc pentru nișă.</dd></dl>
+    <p class="src"><a href="https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/hebesaetze-187116">DIHK · Hebesätze</a> · <a href="https://www.taxandbytes.de/tools/grundsteuer/infolog-grundsteuermanagement/alternativen">TaxAndBytes · unelte Grundsteuer</a> · <a href="https://kpmg.com/de/de/dienstleistungen/tax/tax-technology-and-operations/grundsteuer-digital.html">KPMG · Grundsteuer Digital</a> · <a href="https://www.data.gouv.fr/fr/datasets/fiscalite-locale-des-entreprises/">data.gouv.fr · fiscalitate locală</a> · <a href="https://www.amministrazionicomunali.it/imu/calcolo_imu_2025.php">Calculator IMU</a> · <a href="https://www.podatki.gov.pl/media/1p1hokoz/wysokość-stawek-w-opodatkowaniu-nieruchomości-w-2026-r.pdf">Podatki.gov.pl · cote 2026</a> · <a href="https://tax.ryan.com/business-rates-appeal">Ryan · business rates</a> · <a href="https://www.altusgroup.com/press-releases/altus-group-completes-sale-of-property-tax-business">Altus Group · vânzarea către Ryan</a> · <a href="https://www.taxandbytes.de/tools/grundsteuer/grundsteuerpro/preise">GrundsteuerPRO · prețuri</a> · <a href="https://www.taxandbytes.de/tools/grundsteuer/grundsteuer-online/preise">Grundsteuer-Online · prețuri</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>TKC e-TAX償却資産 depune declarațiile de active amortizabile (償却資産申告) la toate municipalitățile, prin eLTAX. Japan KFC depune la 226 de municipalități într-o singură zi (raportat). freee申告 generează automat câte o declarație pentru fiecare municipalitate. Money Forward are ghiduri pe subiect.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Impozitul pe proprietate (固定資産税) se aplică în toate municipalitățile, cu o cotă standard de 1,4% (raportat, ministerul japonez de interne). Diferențele de cotă între localități sunt mici. Nevoia reală e depunerea, nu urmărirea cotelor.</dd>
+    <dt>Prețuri</dt><dd>TKC: 11.000 ¥ pe an pentru până la 100 de municipalități, plus 11.000 ¥ pentru fiecare 100 în plus; freee: 59.800 ¥ pe an (raportat).</dd>
+    <dt>Bariere</dt><dd>Furnizori locali ieftini, integrați cu registrul de mijloace fixe și cu eLTAX, plus limba și relația cu consultanții fiscali.</dd>
+    <dt>Verdict</dt><dd>Aglomerat. Un jucător din România n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://tkc.jp/consolidate/e-tax/shoukyaku">TKC · e-TAX償却資産</a> · <a href="https://www.freee.co.jp/tax-filing/dep-assets-tax/">freee · 償却資産</a> · <a href="https://biz.moneyforward.com/accounting/basic/80067/">Money Forward · ghid</a> · <a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/149767_08.html">Ministerul japonez de interne · 固定資産税</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă un portofoliu de 50 de locații pe an</strong><span>euro; uneltele germane sunt pentru declarații, nu trackere, deci comparația e orientativă</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Ipoteza din ediție: până la 5.000 lei pe an pentru 50 de locații, ~955 € (estimare, la ~5,23 lei/€)"><span class="bl">Ipoteza ediției (maxim)</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">~955 €</span></div><div class="bar" role="listitem" data-tip="GrundsteuerPRO: 50 × 15 € pe declarație = 750 € (estimare din preț raportat)"><span class="bl">GrundsteuerPRO</span><span class="bt"><i style="--v:78.5%"></i></span><span class="bv">750 €</span></div><div class="bar" role="listitem" data-tip="Grundsteuer-Online: 50 × 12,60 € pe transmitere = 630 € (estimare din preț raportat)"><span class="bl">Grundsteuer-Online</span><span class="bt"><i style="--v:66.0%"></i></span><span class="bv">630 €</span></div><div class="bar" role="listitem" data-tip="Ipoteza din ediție, minimul: 1.000 lei pe an, ~191 € (estimare)"><span class="bl">Ipoteza ediției (minim)</span><span class="bt"><i style="--v:20.0%"></i></span><span class="bv">~191 €</span></div><div class="bar" role="listitem" data-tip="Calculatorul IMU de pe amministrazionicomunali.it, Italia: gratuit, cu cotele fiecărei comune (raportat)"><span class="bl">Calculator IMU (Italia)</span><span class="bt"><i style="--v:0.5%"></i></span><span class="bv">0 €</span></div></div><p class="src">Surse: <a href="https://www.taxandbytes.de/tools/grundsteuer/grundsteuerpro/preise">GrundsteuerPRO</a> · <a href="https://www.taxandbytes.de/tools/grundsteuer/grundsteuer-online/preise">Grundsteuer-Online</a> · <a href="https://www.amministrazionicomunali.it/imu/calcolo_imu_2025.php">amministrazionicomunali.it</a> · <a href="https://www.zf.ro/auto/analiza-zf-sapte-zece-masini-vandute-romania-primele-cinci-luni-2026-23171881">Ziarul Financiar (cursul folosit)</a>. În Japonia, TKC cere 11.000 ¥ pe an pentru 100 de municipalități.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> strângi manual hotărârile pe 2027 de la cele 41 de reședințe de județ și București (termenul legal e 31 decembrie, chiar săptămâna asta) și le pui într-un tabel public: indexează sau nu, cota la clădirile nerezidențiale, sumele fixe. Adaugi un formular pentru firme: „Trimite lista locațiilor (CSV) și primești calculul pe 2027”, cu prețul afișat (de exemplu 1.500 lei pe an pentru 20 de locații, ipoteză). Scrii la 50 de directori financiari de la rețele de retail, firme de logistică, administratori de imobile și firme de leasing.</p>
+    <p><strong>Ce măsori:</strong> traficul organic pe căutări „impozit 2027 [oraș]”, numărul de firme care trimit un CSV real, câte acceptă o discuție de 15 minute și cât durează extragerea datelor dintr-o hotărâre (de asta depinde costul de a acoperi toate cele 3.181 de UAT-uri).</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 CSV-uri reale din 50 de contacte; răspunsuri de tipul „primim deciziile de impunere, plătește contabilul”; peste 20–30 de minute pe hotărâre, adică peste 1.000 de ore pentru toate primăriile (estimare); confirmarea că aproape toate orașele mari îngheață cotele, ceea ce mută testul real în primăvara lui 2028.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 25 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 27 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare. Au fost lăsate deoparte: simulatorul de cost salarial 2027 (o funcție pe care producătorii de payroll o vor adăuga oricum), integrarea TollRo (cere un furnizor autorizat și garanții mari), modulul de plafon de numerar (depinde de decizia CCR), recepționerul AI pentru service-uri auto (analizat pe 25 noiembrie) și registrul de concedii. Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator, presă sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative.</p>
+  <p>Limitări: site-ul AnalizaFiscala.ro a cerut aprobare de acces, care a expirat în rularea automată și la reîncercare, așa că prețurile lui n-au putut fi verificate; descrierea vine dintr-un articol sponsorizat, iar cea a Latitude App dintr-un articol scris de co-fondator. Data articolului Wall-Street.ro e neclară (12 octombrie în text, 24 decembrie în metadate). Paginile Drupal ale modulelor Google CSE au cerut aprobare sau au redirecționat, deci numărul de instalări Drupal lipsește. Paginile de module Odoo, o pagină de prețuri japoneză (ITreview), o pagină de prețuri Neuron ES, un articol Europa Liberă despre bugetele locale și două pagini TaxAndBytes și economie.gouv.fr n-au putut fi deschise. Rămân neverificate: furnizorul „Ateve” citat în ediție, prețul Staan, runda Linkup, numărul de firme pe CAEN 7311, numărul de firme românești cu clădiri în mai multe localități, defalcarea parcului auto pe firme și regimul impozitului auto la leasing. Prețul Apify citat într-o sursă (20 $ la 1.000) e ambiguu și n-a fost folosit în grafic. Profit.ro blochează accesul automat.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. La ideea 1, scanarea codului unui site se face doar cu acordul proprietarului. La ideea 2, validatorul nu înlocuiește verificarea contabilului și cere acordul clienților și respectarea GDPR pentru fișierele fiscale. La ideea 3, calculele sunt estimări; suma datorată rămâne cea din decizia de impunere a fiecărei primării.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
