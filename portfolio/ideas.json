@@ -1,9 +1,133 @@
 [
   {
+    "slug": "cueclear-ro-cee",
+    "title": "CueClear RO/CEE",
+    "score": 59,
+    "status": "Semnal · primul test manual Radar, fără avans confirmat",
+    "buyer": "Producător independent cu cel puțin patru seri pe trimestru și regulă existentă «fără filmare».",
+    "problem": "Regula trebuie comunicată înainte și aplicată coerent la intrare, inclusiv în caz de excepții.",
+    "wedge": "Pachet RO/EN pentru bilet, afiș QR, briefing echipă, excepții și raportare agregată. Fără hardware sau colectare de date despre public.",
+    "test": "Ofertă de 149 EUR pentru o seară, la 15 organizatori (ipoteză).",
+    "gate": "Un avans de 49 EUR și o dată confirmată în 48h.",
+    "risk": "Echipa poate folosi un șablon intern; Yondr și LOCKSTA acoperă deja evenimente cu hardware.",
+    "next": "Livrează manual doar dacă ambele condiții sunt confirmate.",
+    "tags": [
+      "evenimente",
+      "cultură",
+      "filmare",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-25",
+    "lastCommitteeReview": null,
+    "aliases": [
+      "protocol fără filmare",
+      "phone-free events"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-25.html"
+    ]
+  },
+  {
+    "slug": "cinema-access-sheet-ro",
+    "title": "Cinema Access Sheet RO",
+    "score": 53,
+    "status": "Semnal · alternativă, fără pilot confirmat",
+    "buyer": "Curator de festival de film sau cinematograf independent.",
+    "problem": "O etichetă generică SUB/DUB nu spune dacă proiecția are audiodescriere sau subtitrare descriptivă.",
+    "wedge": "Metadate confirmate pe proiecție, în widget, CSV și format printabil; fără procesarea filmului sau certificare.",
+    "test": "249 EUR pentru maximum 30 proiecții, ipoteză.",
+    "gate": "Un avans de 79 EUR și un program autorizat de la 20 curatori contactați; nu este testul prioritar al acestei ediții.",
+    "risk": "Alternative interne, piață sezonieră, bugete necunoscute.",
+    "next": "Păstrează în observare, fără build.",
+    "tags": [
+      "film",
+      "festival",
+      "accesibilitate"
+    ],
+    "scoreDate": "2026-12-25",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-25.html"
+    ]
+  },
+  {
+    "slug": "toy-recall-batch-ro",
+    "title": "Toy Recall Batch RO",
+    "score": 51,
+    "status": "Semnal · triere manuală posibilă, fără pilot confirmat",
+    "buyer": "Consignație sau revânzător de jucării second-hand.",
+    "problem": "Marcajele din inventar trebuie confruntate cu alerta exactă, iar multe listări pot avea date insuficiente.",
+    "wedge": "Listă internă de potriviri documentate și articole neidentificabile; nu certifică siguranța.",
+    "test": "249 lei pentru un inventar de 30 articole, ipoteză.",
+    "gate": "Un avans de 99 lei și inventar autorizat. Nu este testul prioritar al ediției.",
+    "risk": "Surse gratuite deja disponibile, falsă precizie și cost de verificare umană.",
+    "next": "Observare; nu crea un monitor generic.",
+    "tags": [
+      "recommerce",
+      "jucării",
+      "Safety Gate"
+    ],
+    "scoreDate": "2026-12-25",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-25.html"
+    ]
+  },
+  {
+    "slug": "aftercare-outdoor-drop-ro",
+    "title": "Aftercare Outdoor Drop RO",
+    "score": 50,
+    "status": "Watch · logistică directă existentă în România",
+    "buyer": "Retailer independent de echipament outdoor care nu are atelier propriu.",
+    "problem": "Preluarea și actualizarea clienților consumă timp; nu știm dacă e suficient pentru externalizare.",
+    "wedge": "Trieri foto pentru cusături, petice sau fermoare și trimitere la atelier, fără stoc, promisiuni tehnice sau intervenții de siguranță.",
+    "test": "349 lei pentru cinci trieri ca ipoteză; lucrările și transportul separat.",
+    "gate": "Un avans de 99 lei și capacitate confirmată în scris de un atelier; nu este testul prioritar al ediției.",
+    "risk": "Ateliere proprii, Retușescu, curier, marjă mică la refaceri.",
+    "next": "Observare, fără investiție în logistică.",
+    "tags": [
+      "outdoor",
+      "reparații",
+      "circularitate"
+    ],
+    "scoreDate": "2026-12-25",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-25.html"
+    ]
+  },
+  {
+    "slug": "calendarul-din-mesaj-ro",
+    "title": "Calendarul din Mesaj RO",
+    "score": 44,
+    "status": "Respins · produs generic acoperit de concurenți",
+    "buyer": "Părinte cu anunțuri școlare în mai multe canale.",
+    "problem": "Datele și termenele se pierd între platforme și conversații.",
+    "wedge": "Propunere inițială: extragere din mesaje anonimizate și ICS confirmat de părinte.",
+    "test": "Niciun test prioritar; validarea durerei nu este dovada unui buget.",
+    "gate": "Redeschidere numai pentru un segment care arată de ce substitutul nu funcționează și acceptă un test plătit.",
+    "risk": "MamaCopilot și Hermo există; datele minorilor cresc riscul.",
+    "next": "Nu construi aplicația generică.",
+    "tags": [
+      "educație",
+      "părinți",
+      "calendar"
+    ],
+    "scoreDate": "2026-12-25",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-25.html"
+    ]
+  },
+  {
     "slug": "guidefresh-sprint-ro-cee",
     "title": "GuideFresh Sprint RO/CEE",
-    "score": 55,
-    "status": "Semnal · primul test manual, fără depozite confirmate",
+    "score": 50,
+    "status": "Watch · nu mai conduce testele Radar; dovadă nouă nedocumentată",
     "aliases": [
       "travel guide freshness audit",
       "itinerary link audit"
@@ -14,8 +138,9 @@
     "test": "25 de creatori: cinci verificări gratuite, apoi audit complet la 249 EUR.",
     "gate": "Două depozite de 49 EUR și un ghid real de la 25 de creatori până la 25 decembrie 2026, 09:24 (48h de la prima publicare Radar, rotunjit la minut). Dacă lipsesc, testul se oprește.",
     "risk": "Buget mic, editare gratuită, crawl blocat și informații care se învechesc imediat.",
-    "next": "Livrează primul audit manual înainte de dashboard.",
+    "next": "Nu continua la expirare în lipsa avansurilor și a ghidului; nu prelungi automat.",
     "related": [
+      "radar/oportunitati-2026-12-25.html",
       "radar/investment-committee-2026-12-24.html",
       "radar/oportunitati-2026-12-23.html"
     ],
@@ -26,7 +151,7 @@
       "Romania",
       "CEE"
     ],
-    "scoreDate": "2026-12-24",
+    "scoreDate": "2026-12-25",
     "lastCommitteeReview": "2026-12-24"
   },
   {
@@ -1696,6 +1821,7 @@
     "risk": "Hărți de capacitate și produse de grid intelligence există deja; date incomplete și premise contradictorii între rapoarte.",
     "next": "Cinci interviuri cu cumpărători",
     "related": [
+      "radar/oportunitati-2026-12-25.html",
       "radar/oportunitati-2026-12-21.html",
       "radar/oportunitati-2026-12-19.html",
       "radar/investment-committee-2026-12-18.html",
