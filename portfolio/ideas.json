@@ -2,13 +2,13 @@
   {
     "slug": "cueclear-ro-cee",
     "title": "CueClear RO/CEE",
-    "score": 59,
-    "status": "Semnal · primul test manual Radar, fără avans confirmat",
+    "score": 56,
+    "status": "Semnal · primul test manual, fără avans documentat",
     "buyer": "Producător independent cu cel puțin patru seri pe trimestru și regulă existentă «fără filmare».",
     "problem": "Regula trebuie comunicată înainte și aplicată coerent la intrare, inclusiv în caz de excepții.",
     "wedge": "Pachet RO/EN pentru bilet, afiș QR, briefing echipă, excepții și raportare agregată. Fără hardware sau colectare de date despre public.",
     "test": "Ofertă de 149 EUR pentru o seară, la 15 organizatori (ipoteză).",
-    "gate": "Un avans de 49 EUR și o dată confirmată în 48h.",
+    "gate": "Un avans de 49 EUR și o seară confirmată cu un organizator care aplică deja regula, până la 27 decembrie 2026, 09:20 dacă fereastra de 48h curge de la publicarea Radar.",
     "risk": "Echipa poate folosi un șablon intern; Yondr și LOCKSTA acoperă deja evenimente cu hardware.",
     "next": "Livrează manual doar dacă ambele condiții sunt confirmate.",
     "tags": [
@@ -17,13 +17,14 @@
       "filmare",
       "Romania"
     ],
-    "scoreDate": "2026-12-25",
-    "lastCommitteeReview": null,
+    "scoreDate": "2026-12-26",
+    "lastCommitteeReview": "2026-12-26",
     "aliases": [
       "protocol fără filmare",
       "phone-free events"
     ],
     "related": [
+      "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
     ]
   },
@@ -31,7 +32,7 @@
     "slug": "cinema-access-sheet-ro",
     "title": "Cinema Access Sheet RO",
     "score": 53,
-    "status": "Semnal · alternativă, fără pilot confirmat",
+    "status": "Semnal · metadate pentru proiecții, fără pilot documentat",
     "buyer": "Curator de festival de film sau cinematograf independent.",
     "problem": "O etichetă generică SUB/DUB nu spune dacă proiecția are audiodescriere sau subtitrare descriptivă.",
     "wedge": "Metadate confirmate pe proiecție, în widget, CSV și format printabil; fără procesarea filmului sau certificare.",
@@ -45,9 +46,10 @@
       "accesibilitate"
     ],
     "scoreDate": "2026-12-25",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-26",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
     ]
   },
@@ -55,7 +57,7 @@
     "slug": "toy-recall-batch-ro",
     "title": "Toy Recall Batch RO",
     "score": 51,
-    "status": "Semnal · triere manuală posibilă, fără pilot confirmat",
+    "status": "Semnal · triere de inventar, fără pilot documentat",
     "buyer": "Consignație sau revânzător de jucării second-hand.",
     "problem": "Marcajele din inventar trebuie confruntate cu alerta exactă, iar multe listări pot avea date insuficiente.",
     "wedge": "Listă internă de potriviri documentate și articole neidentificabile; nu certifică siguranța.",
@@ -69,17 +71,18 @@
       "Safety Gate"
     ],
     "scoreDate": "2026-12-25",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-26",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
     ]
   },
   {
     "slug": "aftercare-outdoor-drop-ro",
     "title": "Aftercare Outdoor Drop RO",
-    "score": 50,
-    "status": "Watch · logistică directă existentă în România",
+    "score": 47,
+    "status": "Watch · cost suplimentar și atelier nedovedit",
     "buyer": "Retailer independent de echipament outdoor care nu are atelier propriu.",
     "problem": "Preluarea și actualizarea clienților consumă timp; nu știm dacă e suficient pentru externalizare.",
     "wedge": "Trieri foto pentru cusături, petice sau fermoare și trimitere la atelier, fără stoc, promisiuni tehnice sau intervenții de siguranță.",
@@ -92,10 +95,11 @@
       "reparații",
       "circularitate"
     ],
-    "scoreDate": "2026-12-25",
-    "lastCommitteeReview": null,
+    "scoreDate": "2026-12-26",
+    "lastCommitteeReview": "2026-12-26",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
     ]
   },
@@ -103,7 +107,7 @@
     "slug": "calendarul-din-mesaj-ro",
     "title": "Calendarul din Mesaj RO",
     "score": 44,
-    "status": "Respins · produs generic acoperit de concurenți",
+    "status": "Closed · substitut direct pentru aplicația generică",
     "buyer": "Părinte cu anunțuri școlare în mai multe canale.",
     "problem": "Datele și termenele se pierd între platforme și conversații.",
     "wedge": "Propunere inițială: extragere din mesaje anonimizate și ICS confirmat de părinte.",
@@ -117,9 +121,10 @@
       "calendar"
     ],
     "scoreDate": "2026-12-25",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-26",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
     ]
   },
@@ -127,7 +132,7 @@
     "slug": "guidefresh-sprint-ro-cee",
     "title": "GuideFresh Sprint RO/CEE",
     "score": 50,
-    "status": "Watch · nu mai conduce testele Radar; dovadă nouă nedocumentată",
+    "status": "Pause · gate expirat la 25 decembrie",
     "aliases": [
       "travel guide freshness audit",
       "itinerary link audit"
@@ -136,10 +141,11 @@
     "problem": "Orele, prețurile, închiderile și linkurile de rezervare se schimbă, iar ghidul evergreen produce suport și pierde conversie.",
     "wedge": "Audit manual multi-platformă cu sursă, dată, captură și changelog; nu scrie ghidul și nu certifică siguranța destinației.",
     "test": "25 de creatori: cinci verificări gratuite, apoi audit complet la 249 EUR.",
-    "gate": "Două depozite de 49 EUR și un ghid real de la 25 de creatori până la 25 decembrie 2026, 09:24 (48h de la prima publicare Radar, rotunjit la minut). Dacă lipsesc, testul se oprește.",
+    "gate": "Redeschidere numai cu două depozite de 49 EUR și un ghid real de la un cumpărător identificat.",
     "risk": "Buget mic, editare gratuită, crawl blocat și informații care se învechesc imediat.",
     "next": "Nu continua la expirare în lipsa avansurilor și a ghidului; nu prelungi automat.",
     "related": [
+      "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html",
       "radar/investment-committee-2026-12-24.html",
       "radar/oportunitati-2026-12-23.html"
@@ -152,7 +158,7 @@
       "CEE"
     ],
     "scoreDate": "2026-12-25",
-    "lastCommitteeReview": "2026-12-24"
+    "lastCommitteeReview": "2026-12-26"
   },
   {
     "slug": "family-scam-drill-ro",
@@ -2502,5 +2508,65 @@
     ],
     "scoreDate": "2026-12-24",
     "lastCommitteeReview": "2026-12-24"
+  },
+  {
+    "slug": "local-tax-portfolio-tracker-ro",
+    "title": "Registru impozite locale pentru portofolii RO",
+    "score": 48,
+    "status": "Semnal · urmărirea hotărârilor locale pentru firme multilocație",
+    "aliases": [
+      "tracker impozite locale",
+      "HCL portfolio monitor",
+      "registre cote 2027"
+    ],
+    "buyer": "Responsabil fiscal sau financiar la o firmă cu proprietăți în mai multe UAT-uri.",
+    "problem": "Proiectele, hotărârile adoptate și anexele publicate au versiuni diferite, iar aplicabilitatea trebuie urmărită pe fiecare localitate.",
+    "wedge": "Registru documentat pe cinci UAT-uri, cu link, an fiscal, versiune și schimbările care cer revizie fiscală.",
+    "test": "Compară sursele cu evidența deținută de client și oferă un raport manual pe un portofoliu.",
+    "gate": "Un portofoliu autorizat, o diferență utilă semnalată și un pilot plătit aprobat de buyer.",
+    "risk": "Documente locale gratuite, verificare manuală costisitoare, frecvență anuală și consultanță fiscală existentă.",
+    "next": "Testează valoarea versiunilor și excepțiilor pe cinci UAT-uri reale.",
+    "related": [
+      "radar/investment-committee-2026-12-26.html",
+      "businessradarclaude/analize/an-2026-12-25.html"
+    ],
+    "tags": [
+      "property",
+      "local tax",
+      "monitoring",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-26",
+    "lastCommitteeReview": "2026-12-26"
+  },
+  {
+    "slug": "urbanism-intake-precheck-ro",
+    "title": "Pre-verificare dosare de urbanism RO",
+    "score": 47,
+    "status": "Semnal · completitudine pentru un singur tip de dosar",
+    "aliases": [
+      "ghiseu urbanism",
+      "public permit intake",
+      "verificare completitudine autorizație"
+    ],
+    "buyer": "Arhitect-șef sau responsabil de registratură dintr-un UAT cu suficiente dosare similare.",
+    "problem": "Lipsurile și inconsecvențele trebuie identificate, motivate și comunicate în termenul procedurii aplicabile.",
+    "wedge": "Audit de completitudine pentru un singur tip de dosar pe notificări autorizate și anonimizate, cu revizie de către funcționar.",
+    "test": "Clasifică un eșantion de 30 de notificări după cauze și compară cu ceea ce acoperă platforma actuală.",
+    "gate": "UAT partener, 30 de notificări autorizate și anonimizate, responsabil desemnat și buget sau pilot plătit pe o funcție lipsă.",
+    "risk": "Primarium și UrbanismDigital gestionează deja fluxul, există ghișeu național prevăzut în lege, iar achizițiile publice au ciclu lung.",
+    "next": "Dovedește o lacună repetată în fluxul real al unui UAT înainte de prototip.",
+    "related": [
+      "radar/investment-committee-2026-12-26.html",
+      "briefings/2026-12-26.html"
+    ],
+    "tags": [
+      "govtech",
+      "urbanism",
+      "document intake",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-26",
+    "lastCommitteeReview": "2026-12-26"
   }
 ]
