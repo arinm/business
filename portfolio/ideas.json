@@ -1,29 +1,155 @@
 [
   {
+    "slug": "gift-exchange-desk-ro",
+    "title": "Gift Exchange Desk RO",
+    "score": 57,
+    "status": "Semnal · primul test manual Radar, fără avans confirmat",
+    "buyer": "Retailer independent de modă ori cadouri fără flux pentru beneficiarul unui cadou.",
+    "problem": "Beneficiarul poate avea nevoie de altă variantă fără să cunoască detaliile cumpărătorului.",
+    "wedge": "Formular cu referință de bon cadou și coadă de schimburi sub brandul magazinului. Magazinul verifică, decide și facturează; fără logistică sau rambursări din produs.",
+    "test": "Pilot 490 lei / 30 zile către 12 comercianți, ipoteză.",
+    "gate": "149 lei avans și zece cazuri anonimizate de la același comerciant în 48h.",
+    "risk": "Loop, ReturnGO și fluxuri interne; sezon; volum mic sau prea mult suport.",
+    "next": "Validează manual înainte de cod; fără ambele dovezi, stop.",
+    "tags": [
+      "retail",
+      "cadouri",
+      "schimb produs",
+      "Romania"
+    ],
+    "scoreDate": "2026-12-27",
+    "lastCommitteeReview": null,
+    "aliases": [
+      "schimb cadou",
+      "bon cadou",
+      "gift exchange"
+    ],
+    "related": [
+      "radar/oportunitati-2026-12-27.html"
+    ]
+  },
+  {
+    "slug": "linen-exit-receipt-ro-cee",
+    "title": "Linen Exit Receipt RO/CEE",
+    "score": 54,
+    "status": "Watch · operator și lot necesare",
+    "buyer": "Hotel independent sau spălătorie cu lenjerii proprii scoase din uz.",
+    "problem": "Colectarea datelor, acceptul unui operator și confirmarea predării sunt operațiuni diferite.",
+    "wedge": "Fișă de lot și accept scris; fără transport, manipulare, certificare sau textile medicale.",
+    "test": "129 EUR/lot, ipoteză.",
+    "gate": "Avans de 39 EUR, inventar autorizat și acordul operatorului pentru acel tip de material; nu este testul prioritar.",
+    "risk": "Spălătorii și colectori existenți; costuri indirecte și regimul lotului.",
+    "next": "Observare, fără logistică proprie.",
+    "tags": [
+      "hotel",
+      "textile",
+      "circularitate"
+    ],
+    "scoreDate": "2026-12-27",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-27.html"
+    ]
+  },
+  {
+    "slug": "quietstay-verification-ro",
+    "title": "QuietStay Verification RO",
+    "score": 48,
+    "status": "Watch · nișă sezonieră, fără dovadă de plată",
+    "buyer": "Proprietar de animal care caută cazare în preajma Revelionului.",
+    "problem": "O etichetă pet-friendly nu spune dacă hotelul organizează artificii.",
+    "wedge": "Verificare factuală a politicii declarate direct de hotel; fără garanție de liniște.",
+    "test": "Fără test prioritar; mai întâi dovezi de disponibilitate și plată.",
+    "gate": "Redeschidere numai dacă există cereri repetate și plătite pentru același tip de sejur.",
+    "risk": "Sezon scurt, suprapunere PetTrip și oferte directe.",
+    "next": "Nu construi un agregator.",
+    "tags": [
+      "călătorii",
+      "animale",
+      "Revelion"
+    ],
+    "scoreDate": "2026-12-27",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-27.html"
+    ]
+  },
+  {
+    "slug": "deviz-doua-oferte-ro",
+    "title": "Deviz Două Oferte RO",
+    "score": 46,
+    "status": "Respins · comparația generică e deja acoperită",
+    "buyer": "Proprietar care primește oferte de renovare greu de comparat.",
+    "problem": "Cantitățile, excluderile și materialele nu sunt mereu prezentate la fel.",
+    "wedge": "Reconciliere factuală a documentelor, fără verdict tehnic/juridic.",
+    "test": "Niciun test prioritar la comparatorul generic.",
+    "gate": "Redeschidere doar pe diferențe față de un deviz semnat, cu exemple redactate și două plăți.",
+    "risk": "Locado, RenovAI, consultanți, foi de calcul și modele gratuite.",
+    "next": "Nu construi produs generic.",
+    "tags": [
+      "renovare",
+      "deviz",
+      "proprietari"
+    ],
+    "scoreDate": "2026-12-27",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-27.html"
+    ]
+  },
+  {
+    "slug": "brad-pickup-slot-ro",
+    "title": "Brad Pickup Slot RO",
+    "score": 34,
+    "status": "Respins · substitut public și sezon foarte scurt",
+    "buyer": "Gospodării și magazine care vor predare programată după sărbători.",
+    "problem": "Orele și punctele de colectare pot depinde de localitate.",
+    "wedge": "Propunere inițială: programare via operator existent, fără transport propriu.",
+    "test": "Niciun pilot recomandat.",
+    "gate": "Mai întâi ar trebui dovedită o nevoie plătită neacoperită de serviciul public.",
+    "risk": "Colectare municipală, furnizori cu ridicare, rentabilitate slabă.",
+    "next": "Abandon.",
+    "tags": [
+      "colectare",
+      "servicii casnice",
+      "sezonier"
+    ],
+    "scoreDate": "2026-12-27",
+    "lastCommitteeReview": null,
+    "aliases": [],
+    "related": [
+      "radar/oportunitati-2026-12-27.html"
+    ]
+  },
+  {
     "slug": "cueclear-ro-cee",
     "title": "CueClear RO/CEE",
-    "score": 56,
-    "status": "Semnal · primul test manual, fără avans documentat",
+    "score": 51,
+    "status": "Pause · termen trecut, avans și seară nedocumentate",
     "buyer": "Producător independent cu cel puțin patru seri pe trimestru și regulă existentă «fără filmare».",
     "problem": "Regula trebuie comunicată înainte și aplicată coerent la intrare, inclusiv în caz de excepții.",
     "wedge": "Pachet RO/EN pentru bilet, afiș QR, briefing echipă, excepții și raportare agregată. Fără hardware sau colectare de date despre public.",
     "test": "Ofertă de 149 EUR pentru o seară, la 15 organizatori (ipoteză).",
     "gate": "Un avans de 49 EUR și o seară confirmată cu un organizator care aplică deja regula, până la 27 decembrie 2026, 09:20 dacă fereastra de 48h curge de la publicarea Radar.",
     "risk": "Echipa poate folosi un șablon intern; Yondr și LOCKSTA acoperă deja evenimente cu hardware.",
-    "next": "Livrează manual doar dacă ambele condiții sunt confirmate.",
+    "next": "Redeschide doar cu avans și dată confirmată pentru o seară reală.",
     "tags": [
       "evenimente",
       "cultură",
       "filmare",
       "Romania"
     ],
-    "scoreDate": "2026-12-26",
+    "scoreDate": "2026-12-27",
     "lastCommitteeReview": "2026-12-26",
     "aliases": [
       "protocol fără filmare",
       "phone-free events"
     ],
     "related": [
+      "radar/oportunitati-2026-12-27.html",
       "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
     ]
@@ -145,6 +271,7 @@
     "risk": "Buget mic, editare gratuită, crawl blocat și informații care se învechesc imediat.",
     "next": "Nu continua la expirare în lipsa avansurilor și a ghidului; nu prelungi automat.",
     "related": [
+      "radar/oportunitati-2026-12-27.html",
       "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html",
       "radar/investment-committee-2026-12-24.html",
@@ -1827,6 +1954,7 @@
     "risk": "Hărți de capacitate și produse de grid intelligence există deja; date incomplete și premise contradictorii între rapoarte.",
     "next": "Cinci interviuri cu cumpărători",
     "related": [
+      "radar/oportunitati-2026-12-27.html",
       "radar/oportunitati-2026-12-25.html",
       "radar/oportunitati-2026-12-21.html",
       "radar/oportunitati-2026-12-19.html",
