@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 28 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 28 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Luni, 28 decembrie 2026</span><span>Ediția analizată: nr. 28</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 28, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-28.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă e sprintul de poziționare cu preț fix, vândut firmelor de software din toată Europa Centrală și de Est: în regiune n-am găsit pe nimeni care să-l ofere, deși în vest un sprint costă de obicei 10.000–20.000 $. La F-gaze, ediția a supraevaluat interdicția: aparatele split clasice se vând până în 2029, iar stocul deja introdus pe piață rămâne legal. La contabilitatea pentru PFA, SOLO și ContApp au deja pagini dedicate medicilor și șoferilor</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Verificarea catalogului de aparate HVAC față de calendarul F-gaze 2027/2029, plus ateliere practice R290 pentru instalatori</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Contabilitate pentru PFA pe meserie: medici cu contracte la clinici, șoferi Bolt/Uber și curieri</span></div>
+    <div class="stat" role="listitem"><b>Nișă (CEE)</b><span>Sprint de poziționare cu preț fix pentru firmele de software B2B din România și din regiune</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>F-gaze pentru HVAC:</strong> din 1 ianuarie 2027 nu mai pot fi <em>introduse pe piață</em> aparatele monobloc cu GWP ≥150 și pompele de căldură split aer-apă de până la 12 kW. Aparatele deja introduse se pot vinde în continuare, iar split-urile aer-aer clasice cu R32 rămân permise până în 2029. Cursurile sunt acoperite în România de AGFR, cu certificare la 90 € plus TVA. Rămâne loc pentru o unealtă a distribuitorilor: dovada datei de introducere pe piață și pregătirea pentru 2029. În UK, un curs R290 de o zi costă 315–465 £. Japonia are propriul sistem, ieftin și administrat de stat.</li>
+    <li><strong>Contabilitate PFA pe meserie:</strong> SOLO are 18.000 de clienți, peste 2.000 de medici și un parteneriat cu Bolt din septembrie 2026. ContApp are pagini pentru medici și pentru șoferi Uber/Bolt, de la 49 lei pe lună. Rămân descoperite trei lucruri: contractele cu clinicile, importul automat al rapoartelor Bolt/Uber și închiderea PFA-ului fără restanțe. În UK, Polonia și Japonia piața e deja ocupată.</li>
+    <li><strong>Sprint de poziționare:</strong> FletchPMM, Wynter, STFO și April Dunford acoperă vestul la 10.000–80.000 $. În România, cele ~50 de agenții de „brand messaging” listate pe Clutch nu au ofertă dedicată SaaS. Piața românească aduce însă doar ~10–20 de clienți calificați pe an (estimare), așa că oferta trebuie vândută în toată regiunea. Japonia e accesibilă doar printr-un partener local.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Verificarea catalogului de aparate HVAC față de calendarul F-gaze 2027–2029, plus ateliere practice R290 pentru instalatori</h2>
+  <p class="dek">Distribuitorii și importatorii HVAC trimit catalogul sau stocul. Primesc înapoi un raport cu ce intră sub interdicția din 2027, ce iese în 2029 și ce dovezi privind data introducerii pe piață trebuie să păstreze. Instalatorii primesc separat ateliere practice despre vânzarea și service-ul aparatelor cu propan (R290). Ideea vine din semnalul „F-gaze: din 1 ianuarie nu se mai vând aparate de aer condiționat monobloc și pompe de căldură mici cu GWP ≥150” (secțiunea 04) și din mișcarea „Lista de verificare F-gaze pentru distribuitori HVAC” (secțiunea 05) din <a href="../editii/ed-2026-12-28.html">ediția din 28 decembrie</a>. <strong>Corectură față de ediție:</strong> Regulamentul UE 2024/573 interzice <em>introducerea pe piață</em>, adică prima punere la dispoziție în UE, nu orice vânzare. Aparatele introduse înainte de 1 ianuarie 2027 se pot vinde și instala în continuare, cu dovada datei păstrată 5 ani. Din 2027 sunt interzise aparatele monobloc și autonome cu GWP ≥150 (până la 12 kW și între 12 și 50 kW) și split-urile aer-apă de până la 12 kW. Split-urile aer-aer de până la 12 kW, adică aparatul clasic de perete cu R32, intră sub interdicție abia la 1 ianuarie 2029. Regulamentul 2026/2486 citat în ediție nu instituie interdicția: el amână cu un an, până la 31 decembrie 2027, interdicția pentru câteva pompe de căldură monobloc de interior.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>AGFR (Asociația Generală a Frigotehniștilor din România) este organism de certificare și centru de formare autorizat. Organizează cursuri F-gaze și cursuri pentru agenți inflamabili (HFO, R32, hidrocarburi), CO2 și amoniac, în peste 9 orașe, plus programul european „Real Alternatives”. Următoarea sesiune e la București, pe 8–9 ianuarie 2027. RINA Simtex certifică și ea personal pentru F-gaze. Calificarea de frigotehnist o vând Profesional PN și Școala de frig. N-am găsit niciun software românesc care să verifice stocul sau catalogul după criteriile F-gaze.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Pe CAEN 4322 (instalații sanitare, de încălzire și aer condiționat) erau 16.769 de firme active în 2025, cu o cifră de afaceri de 15,79 mld. lei, dintre care peste 9.000 de microîntreprinderi (raportat, Termene.ro via Economica). România a importat aparate de aer condiționat de 249,8 mil. € în 2024, din care 155,2 mil. € unități rezidențiale și pentru birouri mici (raportat, Eurostat via Wall-Street.ro). Cererea de cursuri are un termen clar: cine a fost certificat după vechiul regulament 517/2014 trebuie să facă o reîmprospătare până pe 12 martie 2029 (Reg. 2024/573, art. 10). N-am găsit numărul de persoane certificate F-gaze în România.</dd>
+    <dt>Prețuri</dt><dd>Certificarea sau recertificarea personalului la AGFR costă 90 € plus TVA, iar a firmei 250–350 € plus TVA. Calificarea de frigotehnist costă 2.500 lei la Profesional PN și 5.999 lei plus TVA la Școala de frig. Cursul de instalator de pompe de căldură (360 de ore) costă 5.900 lei cu TVA (raportat).</dd>
+    <dt>Bariere</dt><dd>Un certificat F-gaze recunoscut se poate elibera doar printr-un centru autorizat sau în parteneriat cu AGFR sau RINA. AGFR are rețea, legitimitate și ofertă pe agenți naturali, deci un curs nou concurează direct cu el. Urgența e mai mică decât sugera ediția, pentru că stocurile se pot lichida legal. Producătorii mari (Daikin, Gree etc.) ar putea oferi gratuit distribuitorilor liste de conformitate (ipoteză, neverificată).</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: cursurile sunt acoperite de AGFR, dar n-am găsit nicio unealtă pentru distribuitori care să țină dovada datei de introducere pe piață și să pregătească anul 2029, când ies din piață split-urile R32, segmentul cu cel mai mare volum. Merge și conținut practic despre vânzarea și service-ul R290, pe lângă certificarea oficială.</dd></dl>
+    <p class="src"><a href="https://eur-lex.europa.eu/eli/reg/2024/573/2024-02-20/eng/pdf">EUR-Lex · Reg. 2024/573</a> · <a href="https://www.boe.es/doue/2026/2486/L00001-00002.pdf">JO UE · Reg. 2026/2486 (derogarea)</a> · <a href="https://climate.ec.europa.eu/areas-action/fluorinated-greenhouse-gases/climate-friendly-alternatives-f-gases/air-conditioning_en">Comisia Europeană · aer condiționat</a> · <a href="https://www.daikin.eu/en_us/daikin-blog/f-gas-regulation/air-to-air-heat-pumps-air-conditioners.html">Daikin · calendar</a> · <a href="https://projetcelsius.com/en/blog/f-gas-regulation-2027-bans/">Projet Celsius</a> · <a href="https://www.agfro.ro/">AGFR</a> · <a href="https://www.agfro.ro/doc/adresa-re-certificare2024.pdf">AGFR · tarife certificare</a> · <a href="https://www.rina.org/ro/certification-of-personnel-involved-in-the-use-of-fluorinated-gases">RINA Simtex</a> · <a href="https://profesional-pn.ro/curs-de-perfectionare-cu-certificare-europeana-conform-regulamentului-573-2024-curs-fgas/">Profesional PN</a> · <a href="https://scoaladefrig.ro/cursuri/">Școala de frig</a> · <a href="https://www.economica.net/?p=976696">Economica · CAEN 4322</a> · <a href="https://www.wall-street.ro/articol/retail/analiza-un-deceniu-de-canicula-in-romania-piata-aparatelor-de-ac.html">Wall-Street.ro · importuri AC</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat (nișă doar pentru verificarea cataloagelor la distribuitori)</h3><dl>
+    <dt>Cine o face deja</dt><dd>În UK, schema REFCOM certifică firmele. Avea 7.000 de firme înscrise în 2021, circa 90% din sector (raportat). Pentru jurnalul de service F-gaze există Speigo (Lituania), Opusflow, MSA Parasense și Locus Technologies, lansat în UE în august 2026. Toate se adresează operatorilor de echipamente, nu distribuitorilor care verifică ce mai pot introduce pe piață. Cursurile R290 le țin distribuitorii (Beijer Ref Academy) și colegiile (College of FET, Irlanda).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Cota UE de HFC scade de la 42.874.410 t CO2e (2025–2026) la 21.665.691 t CO2e (2027–2029), deci agenții frigorifici clasici se vor scumpi (raportat, Anexa VII). N-am găsit runde de finanțare recente în nișă (căutare limitată).</dd>
+    <dt>Prețuri</dt><dd>Curs de o zi pentru agenți inflamabili în UK: 315–465 £ fără TVA (vezi graficul). REFCOM costă 150–400 £ pe an pentru varianta standard și 400–800 £ pentru Elite (estimare a unui terț, Squote).</dd>
+    <dt>Bariere</dt><dd>Formarea e instituționalizată în fiecare țară și se vinde în limba locală. Jurnalele de service au deja mai mulți furnizori. Pentru Europa de Est n-am găsit software local, dar nici date despre cerere.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pe formare și pe jurnale de service. Verificarea cataloagelor la distribuitori pare neacoperită, dar n-am găsit dovezi că s-ar plăti pentru ea.</dd></dl>
+    <p class="src"><a href="https://refindustry.com/news/refcom-hits-milestone-7-000th-registration/">Refindustry · REFCOM</a> · <a href="https://squote.app/knowledge/air-conditioning/refcom-certification">Squote · cost REFCOM</a> · <a href="https://play.google.com/store/apps/details?id=lt.speigo.app&amp;hl=en">Speigo</a> · <a href="https://opusflow.io/blog/updates/f-gas-logbook-software/">Opusflow</a> · <a href="https://www.fmj.co.uk/refrigerant-tracking-and-compliance-software-an-overview-for-the-european-market/">FMJ · software pentru agenți frigorifici</a> · <a href="https://www.locustec.com/press-release/locus-technologies-eu-refrigerant-management-software/">Locus Technologies</a> · <a href="https://collegeoffet.ie/fgas/">College of FET</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Legea japoneză privind reducerea emisiilor de fluorocarburi (フロン排出抑制法, 2013) cere ca verificările de scurgeri și încărcarea agentului să fie făcute de persoane calificate, de exemplu tehnicianul certificat de clasa I (第一種冷媒フロン類取扱技術者). Cursul e organizat de JARAC. Jurnalele de echipament se țin în sistemul oficial RaMS, administrat de JRECO.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru o cifră. Japonia nu are interdicții de tip UE, ci ținte de GWP pe categorii de produs. Pentru aerul condiționat casnic ținta e GWP 750, din 2018 (raportat, METI).</dd>
+    <dt>Prețuri</dt><dd>Cursul de o zi costă 27.830 ¥ cu taxe, iar certificatul e valabil 5 ani. RaMS costă 550–660 ¥ pe echipament, plus 100 ¥ pe an pentru reînnoirea jurnalului (raportat).</dd>
+    <dt>Bariere</dt><dd>Infrastructura e de stat și ieftină, totul se face în japoneză, iar regula diferă de cea europeană.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: un jucător din România sau din UE n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://www.mhi-mth.co.jp/technology/lecture/freon2/pdf/outline.pdf">MHI-MTH · curs clasa I</a> · <a href="https://www.jarac.or.jp/qualification/01_first">JARAC</a> · <a href="https://www.jreco.or.jp/data/price_202604.pdf">JRECO · tarife RaMS</a> · <a href="https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kagaku_busshitsu/flon_taisaku/pdf/017_08_00.pdf">METI · ținte GWP</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă un curs de o zi pentru agenți inflamabili (R290) în UK</strong><span>lire sterline, fără TVA, decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Polar Pumps: 558 £ cu TVA, ~465 £ fără TVA (estimare, TVA 20%)"><span class="bl">Polar Pumps</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">~465 £</span></div><div class="bar" role="listitem" data-tip="3T Services: 415 £ plus TVA (raportat)"><span class="bl">3T Services</span><span class="bt"><i style="--v:89.2%"></i></span><span class="bv">415 £</span></div><div class="bar" role="listitem" data-tip="Beijer Ref Academy: 395 £, TVA nespecificat (raportat)"><span class="bl">Beijer Ref Academy</span><span class="bt"><i style="--v:84.9%"></i></span><span class="bv">395 £</span></div><div class="bar" role="listitem" data-tip="HTAA: 315 £ plus TVA (raportat)"><span class="bl">HTAA</span><span class="bt"><i style="--v:67.7%"></i></span><span class="bv">315 £</span></div></div><p class="src">Surse: <a href="https://polarpumps.co.uk/products/1-day-a2l-hydrocarbon-flammables-course">Polar Pumps</a> · <a href="https://www.3tservices.org.uk/courses/hydrocarbon-1-day">3T Services</a> · <a href="https://www.beijerrefacademy.co.uk/product/hydrocarbon-flammable-refrigerants-46/">Beijer Ref Academy</a> · <a href="https://htaa.co.uk/course/r290/">HTAA</a>. Prin comparație, certificarea personalului la AGFR costă 90 € plus TVA, ceea ce ancorează jos prețurile din România.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română cu două oferte. Pentru distribuitori: „Raport de conformitate a catalogului 2027/2029 și dosarul de dovezi pentru data introducerii pe piață”, cu un preț-ancoră de 300–500 € pe catalog (ipoteză de testat). Pentru instalatori: un atelier practic R290 de o zi, cu precomandă. Contactezi direct 30–40 de distribuitori și importatori HVAC (lista o faci din Termene.ro, pe CAEN 4322 și 4674), postezi în 3 grupuri de frigotehniști și ții 10 apeluri de descoperire.</p>
+    <p><strong>Ce măsori:</strong> câți distribuitori îți trimit catalogul sau acceptă o ofertă plătită (ținta: cel puțin 3) și câte precomenzi sau avansuri primești la atelier (ținta: cel puțin 15).</p>
+    <p><strong>Ce ar invalida ideea:</strong> distribuitorii spun că producătorii le dau deja gratuit liste de conformitate; nimeni nu simte urgență, pentru că stocul vechi se vinde legal; instalatorii preferă cursurile AGFR sau Real Alternatives, care dau certificat recunoscut; nimeni nu plătește peste nivelul de ~90 € fixat de AGFR.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Contabilitate online pentru PFA pe meserie: medici cu contracte la clinici, șoferi Bolt/Uber și curieri</h2>
+  <p class="dek">Pentru medici: contractele cu clinicile, cheltuielile deductibile, CAS, CASS și Declarația unică. Pentru șoferi și curieri: importul rapoartelor Bolt și Uber și închiderea PFA-ului fără restanțe. Plătesc PFA-urile, pe abonament, iar clinicile și operatorii de flote ar putea oferi serviciul colaboratorilor, ca avantaj la recrutare. Ideea vine din semnalul „PFA-urile noi s-au dublat, iar medicii și șoferii de ride-sharing au luat locul IT-ului” (secțiunea 04) din <a href="../editii/ed-2026-12-28.html">ediția din 28 decembrie</a>. <strong>Atenție la cifra din ediție:</strong> cele ~8.900 de PFA-uri pe lună sunt o declarație a co-fondatoarei SOLO. ONRC raportează 34.699 de PFA-uri înmatriculate în ianuarie–iulie 2026, adică ~4.960 pe lună (estimare). Diferența poate veni din profesiile liberale înregistrate direct la ANAF, dar explicația n-am confirmat-o.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere (spre aglomerat)</h3><dl>
+    <dt>Cine o face deja</dt><dd>SOLO are o pagină dedicată medicilor și, din 22 septembrie 2026, e partener autorizat Bolt, cu un preț de 139 lei pe lună pentru șoferi. ContApp are pagini pentru medici și stomatologi și pentru șoferi Uber și Bolt. Keez, StartCo și Aprobat vând contabilitate pentru PFA fără verticală de meserie. N-am găsit pe nimeni care să comunice importul automat al rapoartelor Bolt/Uber sau un pachet de închidere a PFA-ului fără restanțe. Pagina ContApp pentru medici nu pomenește contractele cu clinicile.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>SOLO avea 18.000 de clienți activi în iunie 2026, dintre care peste 2.000 de medici (+86% într-un an) și ~1.400 de curieri, iar ride-sharing-ul crește cu peste 50% pe an (raportat). În septembrie trecuse de 19.000 de utilizatori (raportat). În 2025 s-au înființat ~75.000 de PFA-uri și s-au închis ~32.000 (raportat de SOLO). În primul semestru din 2026 s-au înregistrat 9.335 de entități de ride-hailing, ~76% PFA (raportat). ARR a emis 66.166 de copii conforme pentru ride-sharing, dintre care 45.255 (68,4%) pe mașini luate în comodat. Un proiect de lege aflat în Parlament ar elimina comodatul, ceea ce ar putea împinge mulți șoferi spre PFA propriu (estimare de impact). Câți medici lucrează ca PFA sau CMI: date insuficiente.</dd>
+    <dt>Prețuri</dt><dd>Între 49 și ~309 lei pe lună (vezi graficul). ContApp oferă doar platforma la 49 lei (40 lei cu plata anuală) și platforma plus contabil partener de la 199 lei. SOLO pentru plătitorii de TVA costă 249 lei, sau 132 lei cu plata anuală în avans (raportat). Contabilii clasici cer 160–300 lei pentru un PFA simplu și 200–500+ lei pentru sistemul real (estimările brig.ro).</dd>
+    <dt>Bariere</dt><dd>Contabilitatea prestată ca serviciu cere autorizare CECCAR (StartCo și Aprobat o afișează). Modelul ContApp, software plus contabil partener, ocolește cerința. SOLO are deja parteneriatul Bolt și avantaje pentru șoferi, iar prețurile coboară sub 50 lei pe lună, deci marjele sunt mici.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă, aproape de aglomerat: verticalele de meserie există deja. Rămân doar diferențieri de produs (importul automat Bolt/Uber, închiderea PFA-ului, contractele cu clinicile) și canalul B2B prin clinici, unde n-am găsit pe nimeni. Uber pare să nu aibă încă un partener de contabilitate.</dd></dl>
+    <p class="src"><a href="https://www.economica.net/medicii-si-soferii-de-uber-si-bolt-au-detronat-it-ul-la-noile-pfa-uri-co-fondator-solo-astazi-alegerea-dintre-pfa-si-srl-nu-se-mai-face-in-functie-de-taxe_961176.html/amp">Economica · SOLO</a> · <a href="https://www.capital.ro/schimbare-neasteptata-pe-piata-pfa-urilor-cine-sunt-romanii-care-au-inceput-sa-domine-activitatea-independenta.html">Capital</a> · <a href="https://www.forbes.ro/onrc-numarul-firmelor-si-pfa-urilor-nou-infiintate-a-crescut-in-2026-bucurestiul-lider-detasat-517327">Forbes · date ONRC</a> · <a href="https://www.revistabiz.ro/solo-si-bolt-parteneriat-pentru-gestionarea-digitala-a-contabilitatii-soferilor/">Revista Biz · SOLO și Bolt</a> · <a href="https://www.wall-street.ro/articol/sanatate/medic-nu-contabil-cum-sa-scapi-elegant-de-birocratie.html">Wall-Street.ro · SOLO pentru medici</a> · <a href="https://contapp.ro/contabilitate-pentru-medici-si-stomatologi/">ContApp · medici</a> · <a href="https://contapp.ro/contabilitate-pentru-soferi-uber-si-bolt/">ContApp · șoferi</a> · <a href="https://contapp.ro/preturi/">ContApp · prețuri</a> · <a href="https://quasa.io/ro/media/keez-sau-solo-pentru-pfa-pretul-mic-se-opreste-la-numerar-si-produse">Quasa · Keez vs. SOLO</a> · <a href="https://startco.ro/facturare">StartCo</a> · <a href="https://www.aprobat.ro/contabilitate/pfa">Aprobat</a> · <a href="https://brig.ro/serviciu/contabilitate-pfa">brig.ro</a> · <a href="https://startupcafe.ro/proiectul-care-elimina-comodatul-din-ridesharing-afecteaza-aproape-70-din-parcul-autorizat-pentru-uber-si-bolt-peste-45-000-de-masini-103623">StartupCafe · comodatul în ride-sharing</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat în vest, date insuficiente în est</h3><dl>
+    <dt>Cine o face deja</dt><dd>În UK, GoForma are oferte pentru medicii locum și pentru șoferii Uber, cu contabil inclus. Tot pentru șoferi Uber lucrează Accotax. În Franța, Indy are o verticală pentru medici și profesii liberale din sănătate. În Belgia și Germania, Accountable deservește freelancerii. În Polonia, ifirma are o ofertă dedicată medicilor cu contract B2B.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Accountable a strâns 16 mil. € în total și avea peste 20.000 de utilizatori, dar cifrele sunt din 2022 (raportat). N-am găsit runde mai recente în nișă.</dd>
+    <dt>Prețuri</dt><dd>GoForma pentru medici locum: de la 22 £ pe lună, 44 £ pentru sole trader (raportat). ifirma pentru medici: de la 211 PLN net pe lună, cu contabil personal (raportat). Prețurile Indy n-au putut fi verificate.</dd>
+    <dt>Bariere</dt><dd>Fiecare țară are alt sistem fiscal, iar contabilitatea se face cu profesioniști autorizați local. Bulgaria, Ungaria și Balcanii n-au fost verificate.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în UK, Franța, Germania și Polonia. Un produs românesc nu se exportă fără să fie refăcut pe sistemul fiecărei țări.</dd></dl>
+    <p class="src"><a href="https://www.goforma.com/service/accountants-for-locum-doctors">GoForma · medici locum</a> · <a href="https://goforma.com/accountant-near-me/accountants-for-uber-drivers">GoForma · șoferi Uber</a> · <a href="https://accotax.co.uk/accountants-for-uber/">Accotax</a> · <a href="https://www.indy.fr/comptabilite-medecin-generaliste/">Indy · medici</a> · <a href="https://www.pymnts.com/?p=1298213">PYMNTS · Accountable</a> · <a href="https://www.ifirma.pl/ksiegowosc-dla-lekarzy/">ifirma · medici</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>freee, Money Forward și Yayoi domină contabilitatea pentru întreprinzătorii individuali. Yayoi are un ghid dedicat curierilor Uber Eats. Declarațiile pentru alții le pot întocmi doar consultanții fiscali licențiați (税理士), unii specializați pe medici.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru verticala de medici. Pagina Uber Japonia nu arată niciun partener de contabilitate.</dd>
+    <dt>Prețuri</dt><dd>freee pentru întreprinzători individuali: 980–4.150 ¥ pe lună, cu plata anuală (raportat). La un consultant fiscal, o declarație albastră cu contabilitate inclusă costă 150.000–300.000 ¥ pe an. Declarația unui medic salariat cu un job part-time costă ~30.000–50.000 ¥, după un articol promoțional (raportat).</dd>
+    <dt>Bariere</dt><dd>Licența de consultant fiscal, limba, alt sistem fiscal și trei lideri locali bine instalați.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: un jucător din România sau din UE n-are practic nicio șansă.</dd></dl>
+    <p class="src"><a href="https://www.freee.co.jp/personal-business/accounting/pricing/">freee · prețuri</a> · <a href="https://gyomu-keisan.jp/articles/tax/kaisha-kaikei-hikaku/">gyomu-keisan · comparație</a> · <a href="https://gyomu-keisan.jp/articles/tax/zeirishi-cost/">gyomu-keisan · onorarii</a> · <a href="https://2ndlabo.com/article/884/">2ndLabo · medici</a> · <a href="https://www.yayoi-kk.co.jp/shinkoku/oyakudachi/uber-eats/">Yayoi · Uber Eats</a> · <a href="https://www.uber.com/jp/ja/drive/tax-information/faq-and-resources">Uber Japonia</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă contabilitatea pentru un PFA în România</strong><span>lei pe lună, preț de listă, decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Keez, sistem real: 59 € plus TVA, ~309 lei (estimare, la 5,24 lei/€)"><span class="bl">Keez, sistem real</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">~309 lei</span></div><div class="bar" role="listitem" data-tip="Aprobat Freelancer: 50 € plus TVA, ~262 lei (estimare)"><span class="bl">Aprobat Freelancer</span><span class="bt"><i style="--v:84.8%"></i></span><span class="bv">~262 lei</span></div><div class="bar" role="listitem" data-tip="ContApp cu contabil partener: de la 199 lei (raportat)"><span class="bl">ContApp + contabil</span><span class="bt"><i style="--v:64.4%"></i></span><span class="bv">199 lei</span></div><div class="bar" role="listitem" data-tip="SOLO Premium: 185 lei (raportat)"><span class="bl">SOLO Premium</span><span class="bt"><i style="--v:59.9%"></i></span><span class="bv">185 lei</span></div><div class="bar" role="listitem" data-tip="Keez, normă de venit: 30 € plus TVA, ~157 lei (estimare)"><span class="bl">Keez, normă de venit</span><span class="bt"><i style="--v:50.8%"></i></span><span class="bv">~157 lei</span></div><div class="bar" role="listitem" data-tip="StartCo GROW: 30 €, ~157 lei (estimare)"><span class="bl">StartCo GROW</span><span class="bt"><i style="--v:50.8%"></i></span><span class="bv">~157 lei</span></div><div class="bar" role="listitem" data-tip="SOLO Standard, inclusiv oferta pentru șoferii Bolt: 139 lei (raportat)"><span class="bl">SOLO Standard</span><span class="bt"><i style="--v:45.0%"></i></span><span class="bv">139 lei</span></div><div class="bar" role="listitem" data-tip="ContApp Contabilitate Expert, doar platforma: 49 lei (raportat)"><span class="bl">ContApp, platformă</span><span class="bt"><i style="--v:15.9%"></i></span><span class="bv">49 lei</span></div></div><p class="src">Surse: <a href="https://quasa.io/ro/media/keez-sau-solo-pentru-pfa-pretul-mic-se-opreste-la-numerar-si-produse">Quasa</a> · <a href="https://www.aprobat.ro/contabilitate/pfa">Aprobat</a> · <a href="https://contapp.ro/preturi/">ContApp</a> · <a href="https://www.economica.net/medicii-si-soferii-de-uber-si-bolt-au-detronat-it-ul-la-noile-pfa-uri-co-fondator-solo-astazi-alegerea-dintre-pfa-si-srl-nu-se-mai-face-in-functie-de-taxe_961176.html/amp">Economica</a> · <a href="https://startco.ro/facturare">StartCo</a>. Prețurile în euro sunt convertite la 5,24 lei/€; cele „plus TVA” sunt afișate fără TVA.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> două pagini de destinație separate. Prima: „Contabilitate PFA pentru medici cu contracte la clinici”, cu un calculator de CAS și CASS. A doua: „Import automat Bolt/Uber și închiderea PFA-ului fără restanțe”. Afișezi 99 lei pe lună (sub SOLO, peste ContApp) și ceri un depozit de o lună. Cheltui ~1.000 lei pe reclame Meta și Google și postezi în grupurile de șoferi Bolt/Uber și de medici rezidenți. În paralel trimiți 10 mesaje către HR-ul clinicilor private și 10 către operatori de flotă: „Ați plăti X lei pe colaborator, ca beneficiu la recrutare?”</p>
+    <p><strong>Ce măsori:</strong> conversia de la vizită la lead (ținta: cel puțin 5%), depozitele plătite (cel puțin 10) și apelurile B2B cu interes concret (cel puțin 2).</p>
+    <p><strong>Ce ar invalida ideea:</strong> conversie sub 2% sau răspunsuri dominante de tipul „am deja SOLO sau ContApp”; nicio clinică și nicio flotă dispusă să plătească; intervievații spun că importul Bolt/Uber e deja rezolvat în SOLO; nu găsești un contabil autorizat CECCAR la un cost care să permită un preț sub 139 lei.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Sprint de poziționare cu preț fix pentru firmele de software B2B din România și din Europa Centrală și de Est</h2>
+  <p class="dek">În două săptămâni, la un preț fix care crește cu mărimea clientului, firma primește 4–6 variante de poziționare, un deck intern și homepage-ul rescris (wireframe și text). Plătesc firmele de software B2B din România și din regiune, de la stadiul seed la Seria A, care vând în SUA sau în vestul Europei. Ideea vine din semnalul „FletchPMM: consultanță transformată în produs, 1,7 mil. $ pe an din «sprinturi de poziționare» de două săptămâni” (secțiunea 01) și din mișcarea „Sprint de poziționare cu preț fix pentru SaaS-uri românești” (secțiunea 05) din <a href="../editii/ed-2026-12-28.html">ediția din 28 decembrie</a>. Diferă de SEO-ul livrat ca pull request (13 decembrie): aici se vinde mesajul, nu traficul.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Clutch listează 50 de agenții românești de „brand messaging”, cu proiecte minime de 1.000–10.000 $ și tarife de 25–199 $ pe oră (raportat). Câteva vorbesc despre „brand positioning” (Toud, High Contrast, TARNOVSKI Branding Studio), dar niciuna nu se prezintă ca specializată pe SaaS sau B2B. Restul pieței sunt consultanți individuali, cu oferte neambalate ca produs.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>În 2025, startupurile românești au atras 103 mil. € în 40 de tranzacții, cu 20% mai puțin decât în 2024. Runda seed medie a fost de 1,5 mil. €, iar cea pre-seed de 526.000 € (raportat, How to Web și Underline Ventures). Dealroom numără 336 de startupuri românești care au strâns între 100.000 $ și 15 mil. $. Dacă cel mult jumătate dintre cele 40 de runde sunt firme B2B care vând în vest, rezultă ~10–20 de clienți calificați noi pe an, față de ~100 pe an la FletchPMM (estimare). Semnal de interes: How to Web a vândut un workshop de poziționare cu April Dunford la 367 €.</dd>
+    <dt>Prețuri</dt><dd>Agențiile românești de pe Clutch pornesc de la proiecte de 1.000–10.000 $. Un sprint de 10.000 $ ar însemna ~0,7% dintr-o rundă seed medie (estimare).</dd>
+    <dt>Bariere</dt><dd>Fondatorii tehnici tind să vadă poziționarea ca pe un cost de marketing care se poate amâna. Un furnizor local fără clienți americani ca referință e greu de crezut. Modelul FletchPMM trăiește din audiență: fondatorii au ~80.000 și ~68.000 de urmăritori pe LinkedIn (raportat). Fără ea, costul de achiziție al unui client crește mult.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: nimeni din România nu vinde acest produs, dar cererea internă ajunge doar pentru un consultant solo. Ideea funcționează ca punct de plecare pentru toată regiunea. Canalele sunt fondurile cu portofolii regionale (GapMinder a condus o rundă de 3 mil. $ în Codeplain, din Slovenia; Early Game a investit 1 mil. € în Naratix), How to Web, Techcelerator și Innovation Labs.</dd></dl>
+    <p class="src"><a href="https://indiehackers.com/post/services/building-a-1-7m-yr-tech-enabled-consultancy-by-productizing-a-repeatable-2-week-service-ss4jghP8eGhgaTs70kks">Indie Hackers · FletchPMM</a> · <a href="https://clutch.co/ro/agencies/branding/messaging">Clutch · agenții de messaging din România</a> · <a href="https://www.romania-insider.com/romanian-startups-funding-2025">Romania Insider · finanțări 2025</a> · <a href="https://dealroom.co/countries/romania/">Dealroom · România</a> · <a href="https://startupcafe.ro/piata-it-romania-23-miliarde-euro-un-sfert-exporturi-servicii-itc-studiu-anis-91343">StartupCafe · studiul ANIS</a> · <a href="https://www.howtoweb.co/workshop/product-positioning-so-clients-get-it-buy-it-love-it/">How to Web · workshop</a> · <a href="https://www.romania-insider.com/business/early-game-ventures-naratix-june-2026">Romania Insider · Naratix</a> · <a href="https://www.romania-insider.com/gapminder-funding-codeplain-july-2026">Romania Insider · Codeplain</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: loc pentru nișă în Europa Centrală și de Est, aglomerat în vest</h3><dl>
+    <dt>Cine o face deja</dt><dd>În vest: STFO (Dublin, Louis Grenier), Genesys Growth (UK), Wynter cu „Messaging Makeover” și, la nivel global, FletchPMM și April Dunford. În Polonia, GrowMy.tech vinde CMO fracționat pentru SaaS și IT B2B, fără un sprint de poziționare cu preț fix. În Europa Centrală și de Est n-am găsit niciun serviciu productizat de poziționare pentru SaaS.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru o cifră regională. Fondurile din regiune investesc deja peste granițe, deci un furnizor poate ajunge la portofoliile lor.</dd>
+    <dt>Prețuri</dt><dd>Între ~10.000 și 80.000 $ (vezi graficul). STFO cere 45.000 $ sau 40.000 €, cu următorul loc liber în februarie 2027. Genesys Growth cere 12.500 $ pe lună, minimum 3 luni. GrowMy.tech: 50–99 $ pe oră, proiecte de la 2.000 € (raportat). Un sprint regional ar putea porni de la 4.000–7.000 € (estimare, de testat).</dd>
+    <dt>Bariere</dt><dd>În vest, concurenții au audiențe mari și studii de caz cu firme americane. Textul în engleză trebuie scris sau validat de vorbitori nativi.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă în Europa Centrală și de Est, la un preț de 2–3 ori mai mic decât în vest, cu poziționare pentru piața americană și europeană. Aglomerat în UK și în vestul Europei.</dd></dl>
+    <p class="src"><a href="https://stfo.io/">STFO</a> · <a href="https://genesysgrowth.com/pricing">Genesys Growth · prețuri</a> · <a href="https://genesysgrowth.com/blog/genesys-growth-vs-april-dunford-vs-fletch-pmm">Genesys Growth · comparație</a> · <a href="https://wynter.com/messaging-makeover">Wynter · Messaging Makeover</a> · <a href="https://www.goodfirms.co/company/growmy-tech">GoodFirms · GrowMy.tech</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>btrax (San Francisco și Tokyo) vinde „Japan Ignite”, un sprint de 4 săptămâni cu interviuri și landing page în japoneză, pentru firmele de software străine care intră în Japonia. Gradient Consulting (Tokyo) ajută startupurile străine să intre pe piața japoneză. Pe piața internă, consultanța de marketing B2B se vinde lunar, nu pe proiect.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente. Programul J-StarX al JETRO și METI include „narațiuni pentru piața SUA” pentru startupurile japoneze, dar ținta e Silicon Valley. Există și o ediție J-StarX pentru climate tech în Europa. Firmele de software japoneze care vor să iasă în afară numesc ca bariere limba, cultura, GDPR-ul și TVA-ul european.</dd>
+    <dt>Prețuri</dt><dd>Stock Sun: de la 250.000 ¥ pe lună, cu minimum 3 luni, sau 500.000 ¥ pe lună, cu minimum 6 luni (raportat). btrax nu publică prețul.</dd>
+    <dt>Bariere</dt><dd>Deciziile se iau prin consens, ciclurile de vânzare sunt lungi, iar relațiile personale contează mult. E nevoie de limba japoneză sau de un partener local.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente, cu înclinație spre nișă: singura cale realistă ar fi subcontractarea în programele JETRO care duc firme japoneze spre Europa.</dd></dl>
+    <p class="src"><a href="https://btrax.com/japan-market-entry-sprint">btrax · Japan Ignite</a> · <a href="https://www.gradientconsult.com/insights/the-3-steps-startups-use-to-turn-japan-into-a-1m-market">Gradient Consulting</a> · <a href="https://stock-sun.com/service/btob-marketing/">Stock Sun</a> · <a href="https://www.shopowner-support.net/attracting_customers/system-development-ad/saas/saas-expanding-overseas/">shopowner-support · bariere la export</a> · <a href="https://www.jetro.go.jp/ext_images/services/jstarx/pdf/2026/gtm_en_v3.pdf">JETRO · J-StarX</a> · <a href="https://www.jetro.go.jp/ext_images/_Bid/nea/Attachment1_Applicatiomguideline_J-StarX_GlobalGrowthforClimateTechin_Europe.pdf">JETRO · J-StarX Europa</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă un proiect de poziționare pentru o firmă de software</strong><span>mii de dolari, preț de pornire, decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="April Dunford: 50.000 $ pentru startupuri, 80.000 $ enterprise, workshop de 3 zile (raportat de o sursă terță, Genesys Growth)"><span class="bl">April Dunford</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">50.000 $</span></div><div class="bar" role="listitem" data-tip="STFO (Dublin): 45.000 $ / 40.000 €, ~8 săptămâni (raportat)"><span class="bl">STFO</span><span class="bt"><i style="--v:90.0%"></i></span><span class="bv">45.000 $</span></div><div class="bar" role="listitem" data-tip="In The Kitchen: de la 20.000 $, ~5 săptămâni (raportat de o sursă terță)"><span class="bl">In The Kitchen</span><span class="bt"><i style="--v:40.0%"></i></span><span class="bv">20.000 $</span></div><div class="bar" role="listitem" data-tip="SandsDX „Gap Map”: 15.000–20.000 $, 2 săptămâni (raportat de o sursă terță); afișat capătul de jos"><span class="bl">SandsDX</span><span class="bt"><i style="--v:30.0%"></i></span><span class="bv">15.000 $</span></div><div class="bar" role="listitem" data-tip="FletchPMM: 10.000 $ pentru clienți sub 2 mil. $ venit; 20.000 $ și 30.000 $ peste (raportat)"><span class="bl">FletchPMM</span><span class="bt"><i style="--v:20.0%"></i></span><span class="bv">10.000 $</span></div><div class="bar" role="listitem" data-tip="Olivine Marketing: proiecte de la 10.000 $ (raportat de o sursă terță)"><span class="bl">Olivine Marketing</span><span class="bt"><i style="--v:20.0%"></i></span><span class="bv">10.000 $</span></div><div class="bar" role="listitem" data-tip="Wynter Messaging Makeover: de la 9.900 $, plus abonament minim de 20.000 $ pe an (raportat)"><span class="bl">Wynter</span><span class="bt"><i style="--v:19.8%"></i></span><span class="bv">9.900 $</span></div></div><p class="src">Surse: <a href="https://genesysgrowth.com/blog/b2b-saas-positioning-agencies-consultants">Genesys Growth</a> (April Dunford, In The Kitchen, SandsDX, Olivine; sursa e un concurent al acestora) · <a href="https://stfo.io/">STFO</a> · <a href="https://indiehackers.com/post/services/building-a-1-7m-yr-tech-enabled-consultancy-by-productizing-a-repeatable-2-week-service-ss4jghP8eGhgaTs70kks">Indie Hackers</a> · <a href="https://wynter.com/messaging-makeover">Wynter</a>.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină de ofertă: „Sprint de poziționare pentru firmele de software din Europa Centrală și de Est care vând în SUA și UE”, 10 zile, 4–6 variante de poziționare, deck intern, wireframe și text pentru homepage, cu prețuri fixe afișate (de exemplu 4.900 € și 8.900 €, de testat). În primele două zile publici pe LinkedIn 3 audituri gratuite de homepage pentru firme românești cunoscute. Apoi trimiți 50 de mesaje directe fondatorilor din portofoliile GapMinder, Early Game, Sparking și Techcelerator și le propui la 5 parteneri de fonduri un „sprint subvenționat pentru portofoliu”.</p>
+    <p><strong>Ce măsori:</strong> câte apeluri de descoperire obții (ținta: cel puțin 5) și dacă primești cel puțin un avans plătit sau o scrisoare de intenție de la un fond.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 2 apeluri din 50 de mesaje; obiecția repetată că peste 3.000 € e prea scump; răspunsuri de tipul „facem asta intern” sau „lucrăm deja cu un consultant american”; fondurile refuză să recomande serviciul.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 28 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 28 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare. Au fost lăsate deoparte: calculatorul de câștiguri cripto pentru D212 (analizat pe 7 decembrie), conectorul MCP pentru SmartBill și Oblio (apropiat de conectorul analizat pe 10 decembrie), „clauza de combustibil” (mecanismul expiră pe 31 ianuarie și compensarea la motorină a fost analizată pe 4 decembrie), checklistul de scutiri locale (termenul e în 3 zile, iar impozitele locale au fost analizate pe 25 decembrie) și pagina de produs optimizată pentru asistenții AI (o tactică de marketing, nu o afacere). Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator, presă sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative (5,24 lei/€).</p>
+  <p>Limitări: un articol Europa Liberă despre excluderea SRL-urilor pentru medici (un posibil motiv pentru care medicii trec pe PFA) a redirecționat, iar cererea de acces a expirat în rularea automată și la reîncercare, deci subiectul rămâne neverificat. Pagina de prețuri Indy pentru profesiile din sănătate (lonasante.com) a întors eroare de server. O pagină de prețuri japoneză (ITreview) n-a putut fi citită. O pagină Lovguiden despre amânarea interdicției F-gaze a întors eroare (am folosit Jurnalul Oficial al UE). Pagina EUR-Lex a Regulamentului 2024/573 s-a deschis doar în varianta PDF. Rămân neverificate: numărul de persoane certificate F-gaze în România, câți medici lucrează ca PFA sau CMI, prețurile Contzilla, Money Forward și Yayoi, eventuale runde recente la Kontist, Finom, Xolo și Crunch, situația din Bulgaria, Ungaria și Balcani pentru contabilitatea PFA și anul cifrelor Dealroom despre România. Prețurile April Dunford, In The Kitchen, SandsDX și Olivine vin dintr-un articol al unui concurent (Genesys Growth). Data postării Indie Hackers despre FletchPMM nu apare. Afirmația că din 2028 și revânzătorii trebuie să dovedească data introducerii pe piață vine dintr-o singură sursă și n-a fost verificată în textul regulamentului. Profit.ro blochează accesul automat.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. La ideea 1, raportul de conformitate nu înlocuiește verificarea juridică și declarațiile producătorului, iar cursurile cu certificat F-gaze cer statut de centru de formare autorizat. La ideea 2, contabilitatea prestată ca serviciu cere un expert sau o firmă autorizată CECCAR, iar datele fiscale ale clienților cer acordul lor și respectarea GDPR. La ideea 3, prețurile propuse sunt estimări de testat.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
