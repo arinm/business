@@ -2,13 +2,13 @@
   {
     "slug": "gift-exchange-desk-ro",
     "title": "Gift Exchange Desk RO",
-    "score": 57,
-    "status": "Semnal · primul test manual Radar, fără avans confirmat",
+    "score": 54,
+    "status": "Semnal · primul test manual, fără avans documentat",
     "buyer": "Retailer independent de modă ori cadouri fără flux pentru beneficiarul unui cadou.",
     "problem": "Beneficiarul poate avea nevoie de altă variantă fără să cunoască detaliile cumpărătorului.",
     "wedge": "Formular cu referință de bon cadou și coadă de schimburi sub brandul magazinului. Magazinul verifică, decide și facturează; fără logistică sau rambursări din produs.",
     "test": "Pilot 490 lei / 30 zile către 12 comercianți, ipoteză.",
-    "gate": "149 lei avans și zece cazuri anonimizate de la același comerciant în 48h.",
+    "gate": "149 lei avans și zece cazuri autorizate, anonimizate, de la același comerciant până la 29 decembrie 2026, 09:26, dacă cele 48h curg de la prima publicare Radar.",
     "risk": "Loop, ReturnGO și fluxuri interne; sezon; volum mic sau prea mult suport.",
     "next": "Validează manual înainte de cod; fără ambele dovezi, stop.",
     "tags": [
@@ -17,14 +17,15 @@
       "schimb produs",
       "Romania"
     ],
-    "scoreDate": "2026-12-27",
-    "lastCommitteeReview": null,
+    "scoreDate": "2026-12-28",
+    "lastCommitteeReview": "2026-12-28",
     "aliases": [
       "schimb cadou",
       "bon cadou",
       "gift exchange"
     ],
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
     ]
   },
@@ -32,7 +33,7 @@
     "slug": "linen-exit-receipt-ro-cee",
     "title": "Linen Exit Receipt RO/CEE",
     "score": 54,
-    "status": "Watch · operator și lot necesare",
+    "status": "Watch · acord de operator și lot nedovedite",
     "buyer": "Hotel independent sau spălătorie cu lenjerii proprii scoase din uz.",
     "problem": "Colectarea datelor, acceptul unui operator și confirmarea predării sunt operațiuni diferite.",
     "wedge": "Fișă de lot și accept scris; fără transport, manipulare, certificare sau textile medicale.",
@@ -46,9 +47,10 @@
       "circularitate"
     ],
     "scoreDate": "2026-12-27",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-28",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
     ]
   },
@@ -56,7 +58,7 @@
     "slug": "quietstay-verification-ro",
     "title": "QuietStay Verification RO",
     "score": 48,
-    "status": "Watch · nișă sezonieră, fără dovadă de plată",
+    "status": "Watch · sezonier, cerere plătită nedovedită",
     "buyer": "Proprietar de animal care caută cazare în preajma Revelionului.",
     "problem": "O etichetă pet-friendly nu spune dacă hotelul organizează artificii.",
     "wedge": "Verificare factuală a politicii declarate direct de hotel; fără garanție de liniște.",
@@ -70,9 +72,10 @@
       "Revelion"
     ],
     "scoreDate": "2026-12-27",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-28",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
     ]
   },
@@ -80,7 +83,7 @@
     "slug": "deviz-doua-oferte-ro",
     "title": "Deviz Două Oferte RO",
     "score": 46,
-    "status": "Respins · comparația generică e deja acoperită",
+    "status": "Closed · substitut direct pentru comparația generică",
     "buyer": "Proprietar care primește oferte de renovare greu de comparat.",
     "problem": "Cantitățile, excluderile și materialele nu sunt mereu prezentate la fel.",
     "wedge": "Reconciliere factuală a documentelor, fără verdict tehnic/juridic.",
@@ -94,9 +97,10 @@
       "proprietari"
     ],
     "scoreDate": "2026-12-27",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-28",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
     ]
   },
@@ -104,7 +108,7 @@
     "slug": "brad-pickup-slot-ro",
     "title": "Brad Pickup Slot RO",
     "score": 34,
-    "status": "Respins · substitut public și sezon foarte scurt",
+    "status": "Closed · alternativă municipală și recurență nedovedită",
     "buyer": "Gospodării și magazine care vor predare programată după sărbători.",
     "problem": "Orele și punctele de colectare pot depinde de localitate.",
     "wedge": "Propunere inițială: programare via operator existent, fără transport propriu.",
@@ -118,9 +122,10 @@
       "sezonier"
     ],
     "scoreDate": "2026-12-27",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-28",
     "aliases": [],
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
     ]
   },
@@ -128,12 +133,12 @@
     "slug": "cueclear-ro-cee",
     "title": "CueClear RO/CEE",
     "score": 51,
-    "status": "Pause · termen trecut, avans și seară nedocumentate",
+    "status": "Pause · gate expirat la 27 decembrie",
     "buyer": "Producător independent cu cel puțin patru seri pe trimestru și regulă existentă «fără filmare».",
     "problem": "Regula trebuie comunicată înainte și aplicată coerent la intrare, inclusiv în caz de excepții.",
     "wedge": "Pachet RO/EN pentru bilet, afiș QR, briefing echipă, excepții și raportare agregată. Fără hardware sau colectare de date despre public.",
     "test": "Ofertă de 149 EUR pentru o seară, la 15 organizatori (ipoteză).",
-    "gate": "Un avans de 49 EUR și o seară confirmată cu un organizator care aplică deja regula, până la 27 decembrie 2026, 09:20 dacă fereastra de 48h curge de la publicarea Radar.",
+    "gate": "Redeschidere numai cu un avans de 49 EUR și o seară confirmată cu un organizator care aplică deja regula.",
     "risk": "Echipa poate folosi un șablon intern; Yondr și LOCKSTA acoperă deja evenimente cu hardware.",
     "next": "Redeschide doar cu avans și dată confirmată pentru o seară reală.",
     "tags": [
@@ -143,12 +148,13 @@
       "Romania"
     ],
     "scoreDate": "2026-12-27",
-    "lastCommitteeReview": "2026-12-26",
+    "lastCommitteeReview": "2026-12-28",
     "aliases": [
       "protocol fără filmare",
       "phone-free events"
     ],
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html",
       "radar/investment-committee-2026-12-26.html",
       "radar/oportunitati-2026-12-25.html"
@@ -2671,7 +2677,7 @@
     "slug": "urbanism-intake-precheck-ro",
     "title": "Pre-verificare dosare de urbanism RO",
     "score": 47,
-    "status": "Semnal · completitudine pentru un singur tip de dosar",
+    "status": "Semnal · test prin furnizor, buget de modul nedovedit",
     "aliases": [
       "ghiseu urbanism",
       "public permit intake",
@@ -2681,12 +2687,14 @@
     "problem": "Lipsurile și inconsecvențele trebuie identificate, motivate și comunicate în termenul procedurii aplicabile.",
     "wedge": "Audit de completitudine pentru un singur tip de dosar pe notificări autorizate și anonimizate, cu revizie de către funcționar.",
     "test": "Clasifică un eșantion de 30 de notificări după cauze și compară cu ceea ce acoperă platforma actuală.",
-    "gate": "UAT partener, 30 de notificări autorizate și anonimizate, responsabil desemnat și buget sau pilot plătit pe o funcție lipsă.",
+    "gate": "Un furnizor de urbanism cu un UAT partener, o cerință neacoperită, 30 de notificări autorizate și anonimizate și un pilot plătit sau buget explicit pentru test.",
     "risk": "Primarium și UrbanismDigital gestionează deja fluxul, există ghișeu național prevăzut în lege, iar achizițiile publice au ciclu lung.",
-    "next": "Dovedește o lacună repetată în fluxul real al unui UAT înainte de prototip.",
+    "next": "Verifică la un furnizor de modul o cerință documentată de la un UAT.",
     "related": [
+      "radar/investment-committee-2026-12-28.html",
       "radar/investment-committee-2026-12-26.html",
-      "briefings/2026-12-26.html"
+      "briefings/2026-12-26.html",
+      "briefings/2026-12-28.html"
     ],
     "tags": [
       "govtech",
@@ -2695,6 +2703,36 @@
       "Romania"
     ],
     "scoreDate": "2026-12-26",
-    "lastCommitteeReview": "2026-12-26"
+    "lastCommitteeReview": "2026-12-28"
+  },
+  {
+    "slug": "b2b-positioning-sprint-cee",
+    "title": "Sprint poziționare software B2B CEE",
+    "score": 50,
+    "status": "Semnal · ofertă de serviciu cu preț fix",
+    "aliases": [
+      "B2B SaaS positioning sprint",
+      "homepage positioning",
+      "sprint de poziționare"
+    ],
+    "buyer": "Fondator sau responsabil de marketing la o firmă B2B software din Europa Centrală și de Est, cu clienți și o lansare apropiată.",
+    "problem": "Pagina de produs și materialele de vânzare descriu categorii diferite, iar echipa nu știe ce mesaj merită testat.",
+    "wedge": "Sprint manual cu un singur segment: trei discuții autorizate și revizie a poziționării și a paginii principale.",
+    "test": "Propune un sprint cu livrabile și tarif fix. Stabilește costul după accesul la interviuri și durata proiectului.",
+    "gate": "O echipă din CEE plătește un pilot și facilitează trei conversații autorizate cu clienți.",
+    "risk": "FletchPMM, Unmuted și agențiile locale oferă servicii similare. Canalul de vânzare și recurența rămân de validat.",
+    "next": "Testează un singur segment înainte de ofertă extinsă.",
+    "related": [
+      "radar/investment-committee-2026-12-28.html",
+      "businessradarclaude/analize/an-2026-12-28.html"
+    ],
+    "tags": [
+      "B2B SaaS",
+      "positioning",
+      "services",
+      "CEE"
+    ],
+    "scoreDate": "2026-12-28",
+    "lastCommitteeReview": "2026-12-28"
   }
 ]
