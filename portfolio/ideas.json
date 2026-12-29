@@ -1,23 +1,163 @@
 [
   {
+    "slug": "crew-night-ledger-ro",
+    "title": "Crew Night Ledger RO",
+    "score": 57,
+    "status": "Primul test manual Radar, fără avans confirmat",
+    "buyer": "Firmă de montaj sau mentenanță cu minimum doi furnizori de cazare și 30+ nopți pe lună.",
+    "problem": "Nopțile și modificările aprobate pot să nu corespundă liniilor facturate.",
+    "wedge": "Reconciliere factuală a două exporturi anonimizate, cu diferențe legate de sursă. Fără rezervări, contestații sau verdict fiscal.",
+    "test": "Pilot ipotetic 490 lei către 12 firme.",
+    "gate": "149 lei avans, 20 linii anonimizate și o diferență verificabilă de la aceeași firmă în 48h.",
+    "risk": "Agenții și furnizori cu raportare proprie, lipsa referințelor comune, prea multă verificare manuală.",
+    "next": "Validează manual înainte de cod.",
+    "aliases": [
+      "cazare echipe",
+      "decont",
+      "reconciliere"
+    ],
+    "tags": [
+      "cazare echipe",
+      "decont",
+      "reconciliere"
+    ],
+    "scoreDate": "2026-12-29",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-29.html"
+    ]
+  },
+  {
+    "slug": "guest-disruption-brief-ro",
+    "title": "Guest Disruption Brief RO",
+    "score": 53,
+    "status": "Watch · necesită pilot plătit",
+    "buyer": "Pensiune sau hotel independent fără flux de alertare pentru oaspeți.",
+    "problem": "Anunțurile despre lucrări și facilități indisponibile sunt separate de comunicarea rezervării.",
+    "wedge": "Card bilingv, mesaj înainte de sosire și fișă de recepție; hotelul confirmă impactul și distribuie.",
+    "test": "Ipoteză: 349 lei pentru o schimbare confirmată.",
+    "gate": "99 lei avans și o modificare verificată. Nu este testul prioritar.",
+    "risk": "WhatsApp, Hostfully, Guest Brain și GetWelcom acoperă mare parte din utilizare.",
+    "next": "Nu adăuga automatizare fără o situație reală și mandat.",
+    "aliases": [
+      "turism",
+      "comunicare",
+      "recepție"
+    ],
+    "tags": [
+      "turism",
+      "comunicare",
+      "recepție"
+    ],
+    "scoreDate": "2026-12-29",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-29.html"
+    ]
+  },
+  {
+    "slug": "museum-sensory-preview-ro",
+    "title": "Museum Sensory Preview RO",
+    "score": 47,
+    "status": "Watch · temă apropiată de Cinema Access",
+    "buyer": "Muzeu sau spațiu cultural care dorește o fișă verificată de orientare senzorială.",
+    "problem": "Vizitatorul nu știe ce zgomote, lumini ori zone de pauză îl așteaptă.",
+    "wedge": "Fișă factuală aprobată de organizator, nu certificare sau garanție.",
+    "test": "Nicio vânzare prioritară în această ediție.",
+    "gate": "Mandat de la un loc și măsurători furnizate sau validate la fața locului.",
+    "risk": "Ghidurile există, verificarea pe teren costă, bugetul nu e confirmat.",
+    "next": "Păstrează în observare.",
+    "aliases": [
+      "muzee",
+      "accesibilitate",
+      "senzorial"
+    ],
+    "tags": [
+      "muzee",
+      "accesibilitate",
+      "senzorial"
+    ],
+    "scoreDate": "2026-12-29",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-29.html"
+    ]
+  },
+  {
+    "slug": "luggage-part-match-ro",
+    "title": "Luggage Part Match RO",
+    "score": 45,
+    "status": "Respins ca verificare generică pentru consumatori",
+    "buyer": "Atelier de reparații care primește solicitări între mai multe mărci.",
+    "problem": "Unele solicitări nu identifică exact modelul și piesa.",
+    "wedge": "Triere din fotografii și codul modelului, fără lucru fizic sau garanția compatibilității.",
+    "test": "Niciun test prioritar; prețul de 79 lei este ipotetic.",
+    "gate": "Comandă plătită de atelier, cu exemple pe care nu le poate rezolva deja.",
+    "risk": "Potrivire riscantă, cost de suport, canal direct al mărcii și service local.",
+    "next": "Nu lansa motor generic.",
+    "aliases": [
+      "bagaje",
+      "reparații",
+      "piese"
+    ],
+    "tags": [
+      "bagaje",
+      "reparații",
+      "piese"
+    ],
+    "scoreDate": "2026-12-29",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-29.html"
+    ]
+  },
+  {
+    "slug": "finder-handoff-ro",
+    "title": "Finder Handoff RO",
+    "score": 43,
+    "status": "Respins ca registru generic",
+    "buyer": "Cabinet veterinar sau ONG cu circuit de predare deja existent.",
+    "problem": "Persoana care găsește un animal și organizația pot folosi canale separate.",
+    "wedge": "Propunere inițială: fișă internă după găsire, fără date personale ori microcip public și fără manipulare.",
+    "test": "Fără test prioritar.",
+    "gate": "Cabinet sau ONG plătitor cu un proces propriu demonstrat.",
+    "risk": "Registru și alerte existente, buget neconfirmat.",
+    "next": "Nu construi alternativă la registru.",
+    "aliases": [
+      "animale",
+      "predare",
+      "comunitate"
+    ],
+    "tags": [
+      "animale",
+      "predare",
+      "comunitate"
+    ],
+    "scoreDate": "2026-12-29",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-29.html"
+    ]
+  },
+  {
     "slug": "gift-exchange-desk-ro",
     "title": "Gift Exchange Desk RO",
-    "score": 54,
-    "status": "Semnal · primul test manual, fără avans documentat",
+    "score": 51,
+    "status": "Watch · pierde prioritatea Radar; avans și lot nedocumentate",
     "buyer": "Retailer independent de modă ori cadouri fără flux pentru beneficiarul unui cadou.",
     "problem": "Beneficiarul poate avea nevoie de altă variantă fără să cunoască detaliile cumpărătorului.",
     "wedge": "Formular cu referință de bon cadou și coadă de schimburi sub brandul magazinului. Magazinul verifică, decide și facturează; fără logistică sau rambursări din produs.",
     "test": "Pilot 490 lei / 30 zile către 12 comercianți, ipoteză.",
     "gate": "149 lei avans și zece cazuri autorizate, anonimizate, de la același comerciant până la 29 decembrie 2026, 09:26, dacă cele 48h curg de la prima publicare Radar.",
     "risk": "Loop, ReturnGO și fluxuri interne; sezon; volum mic sau prea mult suport.",
-    "next": "Validează manual înainte de cod; fără ambele dovezi, stop.",
+    "next": "Nu relua fără avans și zece cazuri anonimizate autorizate.",
     "tags": [
       "retail",
       "cadouri",
       "schimb produs",
       "Romania"
     ],
-    "scoreDate": "2026-12-28",
+    "scoreDate": "2026-12-29",
     "lastCommitteeReview": "2026-12-28",
     "aliases": [
       "schimb cadou",
@@ -25,6 +165,7 @@
       "gift exchange"
     ],
     "related": [
+      "radar/oportunitati-2026-12-29.html",
       "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
     ]
