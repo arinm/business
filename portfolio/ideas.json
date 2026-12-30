@@ -2,15 +2,15 @@
   {
     "slug": "crew-night-ledger-ro",
     "title": "Crew Night Ledger RO",
-    "score": 57,
-    "status": "Primul test manual Radar, fără avans confirmat",
+    "score": 55,
+    "status": "Semnal · primul test manual, fără avans sau date documentate",
     "buyer": "Firmă de montaj sau mentenanță cu minimum doi furnizori de cazare și 30+ nopți pe lună.",
     "problem": "Nopțile și modificările aprobate pot să nu corespundă liniilor facturate.",
     "wedge": "Reconciliere factuală a două exporturi anonimizate, cu diferențe legate de sursă. Fără rezervări, contestații sau verdict fiscal.",
     "test": "Pilot ipotetic 490 lei către 12 firme.",
-    "gate": "149 lei avans, 20 linii anonimizate și o diferență verificabilă de la aceeași firmă în 48h.",
+    "gate": "Până la 31 decembrie 2026, 09:26 (ora României, 48 h de la publicarea Radar): avans de 149 lei, 20 de linii anonimizate și o diferență verificabilă confirmată de aceeași firmă.",
     "risk": "Agenții și furnizori cu raportare proprie, lipsa referințelor comune, prea multă verificare manuală.",
-    "next": "Validează manual înainte de cod.",
+    "next": "Trimite oferta manuală înainte de dezvoltare.",
     "aliases": [
       "cazare echipe",
       "decont",
@@ -21,9 +21,10 @@
       "decont",
       "reconciliere"
     ],
-    "scoreDate": "2026-12-29",
-    "lastCommitteeReview": null,
+    "scoreDate": "2026-12-30",
+    "lastCommitteeReview": "2026-12-30",
     "related": [
+      "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
     ]
   },
@@ -31,7 +32,7 @@
     "slug": "guest-disruption-brief-ro",
     "title": "Guest Disruption Brief RO",
     "score": 53,
-    "status": "Watch · necesită pilot plătit",
+    "status": "Watch · întrerupere documentată, mandat și pilot nedovedite",
     "buyer": "Pensiune sau hotel independent fără flux de alertare pentru oaspeți.",
     "problem": "Anunțurile despre lucrări și facilități indisponibile sunt separate de comunicarea rezervării.",
     "wedge": "Card bilingv, mesaj înainte de sosire și fișă de recepție; hotelul confirmă impactul și distribuie.",
@@ -50,8 +51,9 @@
       "recepție"
     ],
     "scoreDate": "2026-12-29",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-30",
     "related": [
+      "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
     ]
   },
@@ -59,7 +61,7 @@
     "slug": "museum-sensory-preview-ro",
     "title": "Museum Sensory Preview RO",
     "score": 47,
-    "status": "Watch · temă apropiată de Cinema Access",
+    "status": "Watch · mandat local, acces pe teren și pilot nedovedite",
     "buyer": "Muzeu sau spațiu cultural care dorește o fișă verificată de orientare senzorială.",
     "problem": "Vizitatorul nu știe ce zgomote, lumini ori zone de pauză îl așteaptă.",
     "wedge": "Fișă factuală aprobată de organizator, nu certificare sau garanție.",
@@ -78,8 +80,9 @@
       "senzorial"
     ],
     "scoreDate": "2026-12-29",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-30",
     "related": [
+      "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
     ]
   },
@@ -87,7 +90,7 @@
     "slug": "luggage-part-match-ro",
     "title": "Luggage Part Match RO",
     "score": 45,
-    "status": "Respins ca verificare generică pentru consumatori",
+    "status": "Closed · triere generică, suport și canal nedovedite",
     "buyer": "Atelier de reparații care primește solicitări între mai multe mărci.",
     "problem": "Unele solicitări nu identifică exact modelul și piesa.",
     "wedge": "Triere din fotografii și codul modelului, fără lucru fizic sau garanția compatibilității.",
@@ -106,8 +109,9 @@
       "piese"
     ],
     "scoreDate": "2026-12-29",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-30",
     "related": [
+      "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
     ]
   },
@@ -115,7 +119,7 @@
     "slug": "finder-handoff-ro",
     "title": "Finder Handoff RO",
     "score": 43,
-    "status": "Respins ca registru generic",
+    "status": "Closed · registru generic, cumpărător nedovedit",
     "buyer": "Cabinet veterinar sau ONG cu circuit de predare deja existent.",
     "problem": "Persoana care găsește un animal și organizația pot folosi canale separate.",
     "wedge": "Propunere inițială: fișă internă după găsire, fără date personale ori microcip public și fără manipulare.",
@@ -134,8 +138,9 @@
       "comunitate"
     ],
     "scoreDate": "2026-12-29",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2026-12-30",
     "related": [
+      "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
     ]
   },
@@ -143,14 +148,14 @@
     "slug": "gift-exchange-desk-ro",
     "title": "Gift Exchange Desk RO",
     "score": 51,
-    "status": "Watch · pierde prioritatea Radar; avans și lot nedocumentate",
+    "status": "Pause · gate expirat la 29 decembrie fără avans și lot documentate",
     "buyer": "Retailer independent de modă ori cadouri fără flux pentru beneficiarul unui cadou.",
     "problem": "Beneficiarul poate avea nevoie de altă variantă fără să cunoască detaliile cumpărătorului.",
     "wedge": "Formular cu referință de bon cadou și coadă de schimburi sub brandul magazinului. Magazinul verifică, decide și facturează; fără logistică sau rambursări din produs.",
     "test": "Pilot 490 lei / 30 zile către 12 comercianți, ipoteză.",
-    "gate": "149 lei avans și zece cazuri autorizate, anonimizate, de la același comerciant până la 29 decembrie 2026, 09:26, dacă cele 48h curg de la prima publicare Radar.",
+    "gate": "Gate expirat la 29 decembrie 2026, 09:26. Redeschidere cu 149 lei avans și zece cazuri autorizate, anonimizate, de la același comerciant.",
     "risk": "Loop, ReturnGO și fluxuri interne; sezon; volum mic sau prea mult suport.",
-    "next": "Nu relua fără avans și zece cazuri anonimizate autorizate.",
+    "next": "Oprește testul curent.",
     "tags": [
       "retail",
       "cadouri",
@@ -158,13 +163,14 @@
       "Romania"
     ],
     "scoreDate": "2026-12-29",
-    "lastCommitteeReview": "2026-12-28",
+    "lastCommitteeReview": "2026-12-30",
     "aliases": [
       "schimb cadou",
       "bon cadou",
       "gift exchange"
     ],
     "related": [
+      "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html",
       "radar/investment-committee-2026-12-28.html",
       "radar/oportunitati-2026-12-27.html"
@@ -2832,6 +2838,8 @@
     "risk": "Primarium și UrbanismDigital gestionează deja fluxul, există ghișeu național prevăzut în lege, iar achizițiile publice au ciclu lung.",
     "next": "Verifică la un furnizor de modul o cerință documentată de la un UAT.",
     "related": [
+      "radar/investment-committee-2026-12-30.html",
+      "briefings/2026-12-30.html",
       "radar/investment-committee-2026-12-28.html",
       "radar/investment-committee-2026-12-26.html",
       "briefings/2026-12-26.html",
@@ -2844,7 +2852,7 @@
       "Romania"
     ],
     "scoreDate": "2026-12-26",
-    "lastCommitteeReview": "2026-12-28"
+    "lastCommitteeReview": "2026-12-30"
   },
   {
     "slug": "b2b-positioning-sprint-cee",
@@ -2875,5 +2883,98 @@
     ],
     "scoreDate": "2026-12-28",
     "lastCommitteeReview": "2026-12-28"
+  },
+  {
+    "title": "Dosar EPR ambalaje transfrontalier RO",
+    "score": 49,
+    "status": "Semnal · schimbare legislativă verificată, fără client plătitor",
+    "buyer": "Magazin online din România care vinde direct consumatorilor în Germania și Franța.",
+    "problem": "Înscrierea și contribuțiile EPR rămân aplicabile, iar pașii diferă între piețe.",
+    "wedge": "Serviciu manual cu stare vizibilă și preț fix pentru pregătirea a două dosare, cu validare locală.",
+    "test": "Verifică procedura directă cu organismele locale și cere ultima factură de conformitate de la un magazin interesat.",
+    "gate": "La 15 ianuarie 2027: un magazin cu caz documentat, acces autorizat la factură sau dosar, și ofertă plătită pentru cele două piețe înainte de dezvoltare.",
+    "risk": "Suspendarea reprezentantului reduce bugetul adresabil. ecosistant și Amazon acoperă părți din flux; ghidul LUCID cere clarificare pentru cazurile acoperite de suspendare.",
+    "next": "Observă până la o discuție cu dosar și preț acceptat.",
+    "tags": [
+      "EPR",
+      "ambalaje",
+      "ecommerce",
+      "PPWR"
+    ],
+    "slug": "epr-ambalaje-transfrontalier-ro",
+    "aliases": [
+      "EPR",
+      "ambalaje",
+      "ecommerce",
+      "PPWR"
+    ],
+    "scoreDate": "2026-12-30",
+    "lastCommitteeReview": "2026-12-30",
+    "related": [
+      "radar/investment-committee-2026-12-30.html",
+      "briefings/2026-12-30.html"
+    ]
+  },
+  {
+    "title": "Audit de migrare Atlassian Connect → Forge",
+    "score": 46,
+    "status": "Semnal · termen de suport confirmat, canal și plată nedovedite",
+    "buyer": "Echipă care deține o aplicație privată activă pe Jira sau Confluence Cloud.",
+    "problem": "Suportul Connect se încheie, iar proprietarul trebuie să decidă dacă migrează, înlocuiește ori retrage aplicația.",
+    "wedge": "Inventar al capabilităților și plan de migrare, cu acces autorizat la documentația aplicației.",
+    "test": "Ofertă punctuală de diagnostic pentru o aplicație privată; preț de validat la primul buyer.",
+    "gate": "Până la 31 ianuarie 2027: proprietarul aplicației aprobă accesul la manifest și la un mediu de test și plătește diagnosticul.",
+    "risk": "Atlassian oferă documentație gratuită și trimite către Solution Partners. Serviciul e punctual, iar aplicațiile pot continua după termen, cu suport redus.",
+    "next": "Ține în verificare până la mandat și buget.",
+    "tags": [
+      "Atlassian",
+      "Jira",
+      "Forge",
+      "migrare"
+    ],
+    "slug": "atlassian-connect-forge-audit",
+    "aliases": [
+      "Atlassian",
+      "Jira",
+      "Forge",
+      "migrare"
+    ],
+    "scoreDate": "2026-12-30",
+    "lastCommitteeReview": "2026-12-30",
+    "related": [
+      "radar/investment-committee-2026-12-30.html",
+      "briefings/2026-12-30.html"
+    ]
+  },
+  {
+    "title": "Pre-verificare dosare de garanție auto RO",
+    "score": 38,
+    "status": "Watch · acces la un dealer, dosare și pilot nedovedite",
+    "buyer": "Manager aftersales al unui dealer autorizat pentru o singură marcă.",
+    "problem": "Pregătirea și retrimiterea dosarelor de decontare către producător consumă timp.",
+    "wedge": "Verificare manuală a completitudinii unui tip de dosar pe baza regulilor aprobate de producător.",
+    "test": "Revizie manuală pentru un singur dealer și o singură marcă; preț nedescoperit.",
+    "gate": "Dealerul autorizează acces la zece dosare redactate și la regulile aplicabile și acceptă un pilot plătit.",
+    "risk": "Dependență de regulile și sistemul producătorului, date personale și ofertă concurentă de audit.",
+    "next": "Rămâne în Watch până la acces autorizat și plată.",
+    "tags": [
+      "auto",
+      "dealer",
+      "garanții",
+      "aftersales"
+    ],
+    "slug": "dealer-warranty-precheck-ro",
+    "aliases": [
+      "auto",
+      "dealer",
+      "garanții",
+      "aftersales"
+    ],
+    "scoreDate": "2026-12-30",
+    "lastCommitteeReview": "2026-12-30",
+    "related": [
+      "radar/investment-committee-2026-12-30.html",
+      "briefings/2026-12-29.html"
+    ]
   }
 ]
