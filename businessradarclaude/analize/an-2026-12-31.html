@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 31 decembrie 2026</title>
+<meta name="description" content="Trei idei din ediția nr. 28 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Joi, 31 decembrie 2026</span><span>Ediția analizată: nr. 29</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 29, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2026-12-31.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Nicio idee nu are loc liber. Cea mai bună șansă sunt notificările pe WhatsApp pentru magazinele online mici, legate de AWB-urile curierilor români și de Gomag: concurenții europeni încep de la ~60–200 € pe lună și n-au integrări locale. La SGR, contribuția pentru ambalajele nereturnate pare calculată pe tot sistemul și recuperată de RetuRO prin tarif, deci o berărie nu-și scade factura urmărindu-și propriile returnări. Raportarea risipei alimentare are deja cel puțin șase ofertanți, la 199–588 lei pe an</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO, Est)</b><span>Notificări și marketing pe WhatsApp pentru magazinele online românești, legate de curieri și Gomag</span></div>
+    <div class="stat" role="listitem"><b>Nișă îngustă (RO)</b><span>Calculator de cost SGR (tarif RetuRO și contribuție) pentru producătorii mici de băuturi</span></div>
+    <div class="stat" role="listitem"><b>Nișă (UE)</b><span>Raport de risipă alimentară și registru de donații, vândut cabinetelor contabile</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>WhatsApp pentru magazine online:</strong> Chatarmin are deja site în română, iar MessengerOS și White Image au adăugat WhatsApp. Niciunul nu se leagă public de AWB-urile Sameday, Fan Courier sau Cargus ori de Gomag și MerchantPro. Gomag are aproape 5.000 de comercianți activi. Problema e costul Meta: 0,086 $ pe mesaj de marketing în România. Ce se poate vinde sunt notificările „utility”, la 0,029 $. În Japonia piața e a LINE și e aglomerată.</li>
+    <li><strong>Calculator SGR:</strong> ~3.000 de producători au contract cu RetuRO, iar rata de returnare a fost de 85% în primele nouă luni din 2026. Contribuția pe 2026 e scadentă pe 25 ianuarie 2027. Două surse spun că administratorul sistemului o plătește și o recuperează prin tarif. Pentru o berărie mică, expunerea calculată e de ordinul a ~6.000 lei pe an (estimare), prea puțin pentru un abonament de 300–1.500 lei pe lună. Rămâne un calculator de bugetare, vândut ieftin sau prin contabili. Japonia nu are sistem de garanție.</li>
+    <li><strong>Raportul de risipă alimentară:</strong> risipa-alimente.ro (300–420 lei pe an), e-raportare.ro (49 lei pe lună), SigAl (199 lei) și calo.ro acoperă deja raportul MADR. Microîntreprinderile și firmele mici nu riscă amendă pentru neîncărcare, deci piața care plătește e mică. Unghiul liber: potrivirea cu băncile de alimente, cu dovada transferului, și o licență pentru cabinetele contabile cu mulți clienți. În Japonia formularul de stat e gratuit.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Notificări și marketing pe WhatsApp pentru magazinele online românești, legate de AWB-urile curierilor și de Gomag</h2>
+  <p class="dek">Mesaje de coș abandonat, confirmări de comandă și de livrare cu AWB-ul Sameday, Fan Courier, Cargus sau DPD, newslettere și un chatbot în română, conectate la Shopify, WooCommerce, Gomag și MerchantPro. Plătesc magazinele online mici și medii: un abonament lunar plus taxele Meta pe mesaj. Ideea vine din semnalul „Chatarmin (Austria): marketing pe WhatsApp pentru magazine online, 8 mil. € ARR în 50 de luni, fără investitori” (secțiunea 01) și din mișcarea „WhatsApp pentru magazine online românești, după modelul Chatarmin” (secțiunea 05) din <a href="../editii/ed-2026-12-31.html">ediția din 31 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Chatarmin are pagini în română pentru coșul abandonat și integrarea cu WooCommerce, dar nu listează curieri români, Gomag sau MerchantPro și nu publică prețuri. MessengerOS, platformă românească de email și SMS, a adăugat WhatsApp, cu mesaje de marketing „de la 8 cenți” (moneda nu e precizată, raportat). Agenția White Image a lansat în mai 2026 o variantă „Enterprise” a soluției sale WhatsApp. theMarketer anunța WhatsApp pentru trimestrul 2 din 2025, dar n-am confirmat lansarea. Mai există pluginuri generice WooCommerce și Shopify și conectorul easySales cu WhatsApp Business.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Comerțul online românesc a ajuns la 12,9 mld. € în 2025, iar ARMO estimează 13,5 mld. € pentru 2026. 60% dintre românii de 16–74 de ani au cumpărat online în 2025 (raportat). 92% dintre utilizatorii de social media folosesc WhatsApp (studiul Digital Evolution 2026). Gomag are aproape 5.000 de comercianți activi și 1.500 de magazine noi în 2025 (raportat). N-am găsit o cifră publică pentru numărul total de magazine online.</dd>
+    <dt>Prețuri</dt><dd>Taxele Meta pentru România, din 1 ianuarie 2027: 0,086 $ pe mesaj de marketing și 0,029 $ pe mesaj utility. Mesajele utility trimise în 24 de ore de la mesajul clientului sunt gratuite (regula plății per mesaj, din iulie 2025). O campanie către 1.000 de abonați costă ~86 $ doar în taxe Meta (estimare).</dd>
+    <dt>Bariere</dt><dd>Opt-in explicit (GDPR), șabloane aprobate de Meta și o definiție strictă a mesajelor utility, care nu pot fi promoționale. Costul mesajelor de marketing poate speria magazinele mici, obișnuite cu SMS-ul sau emailul. Gomag sau theMarketer pot lansa oricând o integrare nativă.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: există jucători, dar n-am găsit niciun produs ieftin, gata de folosit, care să trimită automat starea AWB-ului curierilor români pe WhatsApp pentru magazinele de pe Gomag sau MerchantPro. Unghiul vandabil sunt notificările de livrare, ieftine, nu campaniile de marketing.</dd></dl>
+    <p class="src"><a href="https://chatarmin.com/ro/whatsapp-integration/woocommerce">Chatarmin · WooCommerce (RO)</a> · <a href="https://chatarmin.com/en/pricing-marketing">Chatarmin · prețuri</a> · <a href="https://www.zf.ro/zf-it-generation/zf-it-generation-teodor-mincu-fondator-messengeros-platforma-23164953">ZF · MessengerOS</a> · <a href="https://startupcafe.ro/firma-romaneasca-email-marketing-lansare-produs-b2b-whatsapp-99336">StartupCafe · White Image</a> · <a href="https://www.wall-street.ro/articol/eCommerce/312091/rares-banescu-themarketer-pentru-e-commerce-whatsapp-va-fi-un-game-changer-lucram-la-noi-functionalitati.html">Wall-Street.ro · theMarketer</a> · <a href="https://support.easy-sales.com/hc/en-us/articles/35369441976594">easySales</a> · <a href="https://startupcafe.ro/sector-comert-electronic-romania-estimat-13-5-miliarde-euro-2026-armo-108486">StartupCafe · ARMO</a> · <a href="https://romania-insider.com/survey-shows-social-media-usage-romania-facebook-leads">Romania Insider · Digital Evolution 2026</a> · <a href="https://www.zf.ro/business-hi-tech/platforma-comert-electronic-gomag-incheiem-2025-afaceri-5-milioane-22982613">ZF · Gomag</a> · <a href="https://www.useinvent.com/whatsapp-pricing/romania">Invent · tarife Meta România</a> · <a href="https://help.zoho.com/portal/es/community/topic/whatsapp-pricing-changes-pay-per-message-starting-july-1-2025">Zoho · plata per mesaj</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat în vest, loc pentru nișă în est</h3><dl>
+    <dt>Cine o face deja</dt><dd>Charles (Berlin) a luat o rundă Series A de 20 mil. $ în 2022, condusă de Salesforce Ventures. Superchat a luat 15,6 mil. $ tot în 2022. Klaviyo a lansat WhatsApp în iunie 2025. Brevo și Spoki (Italia) îl oferă și ele. Chatarmin are pagini în poloneză și cehă. N-am găsit runde noi în nișă în 2024–2026.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru o cifră pe Europa. Succesul Chatarmin (peste 500 de branduri, raportat în ediție) arată cerere în DACH.</dd>
+    <dt>Prețuri</dt><dd>Planul de bază: WATI ~62 € (69 $), Superchat 149 € (contract minim de 12 luni), Spoki 199 €. Pentru Charles, 349–499 € e o estimare a concurentului Chatarmin, nu un preț publicat (vezi graficul). WATI adaugă ~1,6x peste taxele Meta la mesajele de marketing.</dd>
+    <dt>Bariere</dt><dd>GDPR și ePrivacy cer opt-in pentru marketing. Integrările cu curierii și platformele locale (Shoper în Polonia etc.) trebuie construite pe fiecare țară.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Europa de Vest. În Europa de Est n-am găsit ofertă sub 60 € pe lună cu integrări locale, dar asta e o observație calitativă, fără date de cerere.</dd></dl>
+    <p class="src"><a href="https://techcrunch.com/2022/07/20/charles-raises-20m-to-bring-conversational-commerce-to-whatsapp-in-europe">TechCrunch · Charles</a> · <a href="https://techcrunch.com/2022/01/12/omnichannel-customer-messaging-platform-superchat-raises-15-6m-round-led-by-blossom">TechCrunch · Superchat</a> · <a href="https://www.nasdaq.com/press-release/klaviyo-rewrites-omnichannel-marketing-playbook-ai-era-2025-06-24">Nasdaq · Klaviyo</a> · <a href="https://www.brevo.com/whatsapp-api/">Brevo</a> · <a href="https://chatarmin.com/pl/marketing">Chatarmin (PL)</a> · <a href="https://superchat.com/plans">Superchat · planuri</a> · <a href="https://spoki.com/en/pricing">Spoki · prețuri</a> · <a href="https://www.eesel.ai/blog/wati-pricing">eesel · WATI</a> · <a href="https://chatarmin.com/en/blog/hello-charles-pricing">Chatarmin · despre prețurile Charles</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>În Japonia mesageria comercială înseamnă LINE, nu WhatsApp. Peste LINE Official Account (LY Corp) există CRM PLUS on LINE (aplicație Shopify, nota 5,0 din 39 de recenzii), Lステップ (L-step) și L Message (エルメ). În India și Asia de Sud-Est domină WATI, AiSensy, Interakt și Gupshup.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru o cifră; ecosistemul de unelte LINE e matur.</dd>
+    <dt>Prețuri</dt><dd>LINE Official Account: gratuit cu 200 de mesaje, 5.000 ¥ cu 5.000 de mesaje, 15.000 ¥ cu 30.000 de mesaje. CRM PLUS on LINE: de la 10 $ pe lună. L-step: de la 5.000 ¥ pe lună. L Message are plan gratuit (raportat).</dd>
+    <dt>Bariere</dt><dd>Altă platformă (LINE), limba japoneză și concurență locală ieftină.</dd>
+    <dt>Verdict</dt><dd>Aglomerat: un jucător din România sau din UE n-are o șansă realistă.</dd></dl>
+    <p class="src"><a href="https://www.lycbiz.com/jp/service/line-official-account/plan">LY Corp · planuri LINE</a> · <a href="https://apps.shopify.com/socialplus?locale=en">Shopify · CRM PLUS on LINE</a> · <a href="https://linestep.jp/lp/01/plan.html">L-step · prețuri</a> · <a href="https://lme.jp/manual/payment/">L Message</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă planul de bază al unei platforme WhatsApp pentru e-commerce în Europa</strong><span>euro pe lună, fără taxele Meta, decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Charles Starter: 349–499 €, estimare a concurentului Chatarmin, nu preț publicat; afișat capătul de jos"><span class="bl">Charles</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">~349 €</span></div><div class="bar" role="listitem" data-tip="Spoki Starter: 199 € pe lună, 179 € cu plată anuală (raportat)"><span class="bl">Spoki</span><span class="bt"><i style="--v:57.0%"></i></span><span class="bv">199 €</span></div><div class="bar" role="listitem" data-tip="Superchat Professional: 149 € pe lună, contract minim 12 luni (raportat)"><span class="bl">Superchat</span><span class="bt"><i style="--v:42.7%"></i></span><span class="bv">149 €</span></div><div class="bar" role="listitem" data-tip="WATI Growth: 69 $ pe lună, ~62 € (estimare, la ~0,9 €/$)"><span class="bl">WATI</span><span class="bt"><i style="--v:17.8%"></i></span><span class="bv">~62 €</span></div></div><p class="src">Surse: <a href="https://chatarmin.com/en/blog/hello-charles-pricing">Chatarmin (despre Charles)</a> · <a href="https://spoki.com/en/pricing">Spoki</a> · <a href="https://superchat.com/plans">Superchat</a> · <a href="https://www.eesel.ai/blog/wati-pricing">eesel (WATI)</a>. Chatarmin nu publică prețuri. Conversia dolar–euro e aproximativă.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină „Confirmări de comandă și AWB pe WhatsApp pentru magazinele Gomag și WooCommerce, 29 € pe lună”, cu listă de așteptare și precomandă cu 50% reducere în primele 3 luni (preț de testat). Trimiți mesaje directe la 100 de magazine din directorul Gomag și din grupurile de Facebook ale comercianților, plus 3 agenții de e-commerce. Celor interesați le oferi un pilot manual: trimiți tu notificările de livrare prin API, cu șabloane utility. Ții discuții de 15 minute despre volumul de comenzi, ce folosesc acum (SMS, email) și cât plătesc.</p>
+    <p><strong>Ce măsori:</strong> cel puțin 15 înscrieri și cel puțin 5 precomenzi plătite sau scrisori de intenție.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 2 magazine dispuse să plătească; obiecția dominantă e costul Meta față de SMS; magazinele vor WhatsApp doar pentru campanii de marketing (0,086 $ pe mesaj), nu pentru notificări; Gomag sau theMarketer anunță o integrare nativă.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Calculator de cost SGR (tarif RetuRO și contribuție pentru ambalajele nereturnate) pentru producătorii mici de băuturi</h2>
+  <p class="dek">Berăriile artizanale, îmbuteliatorii regionali de apă și producătorii de sucuri primesc o estimare a costului SGR pe 2027, pe tip de ambalaj, și alerte când tarifele se schimbă. Ideea vine din semnalul „SGR: producătorii de băuturi plătesc 1 leu pentru fiecare PET nereturnat sub prag” (secțiunea 04) și din mișcarea „Calculator de contribuție SGR pentru producători mici de băuturi” (secțiunea 05) din <a href="../editii/ed-2026-12-31.html">ediția din 31 decembrie</a>. <strong>Precizare față de ediție:</strong> pragul de referință e cea mai mare rată anuală de returnare verificată de AFM, pe tot sistemul și pe material. Financiarul scrie că administratorul sistemului declară și plătește contribuția la Fondul pentru Mediu și o recuperează de la producători prin tariful de administrare. Dacă așa este, o berărie nu-și poate scădea factura crescând returnarea propriilor produse, iar partea de „urmărire pe produs și campanii” din ediție n-are motiv economic. Avocatnet nu spune explicit cine declară contribuția, deci trebuie verificat în textul Legii 233/2026.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere (îngustă)</h3><dl>
+    <dt>Cine o face deja</dt><dd>RetuRO, operatorul sistemului, stabilește tarifele și raportează ratele de returnare. Există un modul Odoo pentru SGR (aerya_ro_sgr, pagina nu s-a deschis), iar consultanța pentru Fondul pentru Mediu și ambalaje o vând firme ca KPMG și OIREP. N-am găsit nicio unealtă independentă care să estimeze costul SGR al unui producător.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>~3.000 de producători sunt obligați să aibă contract cu RetuRO (raportat, citând Berarii României, cifră din 2025). Erau 85 de producători de bere în 2025. Rata de returnare a fost 83% în 2025 (peste 5,2 mld. ambalaje) și 85% în ianuarie–septembrie 2026, cu 97% în septembrie (raportat RetuRO). Pe material, în primul semestru din 2026: plastic 80%, metal 81%, sticlă 86%, deci sticla e deja peste ținta de 85%. Contribuția pe 2026 e scadentă pe 25 ianuarie 2027. Pentru o berărie cu 500.000 de doze pe an, la 2,5 puncte sub prag, expunerea ar fi ~6.250 lei pe an (estimare ipotetică).</dd>
+    <dt>Prețuri</dt><dd>Tariful de administrare RetuRO pe 2026, aplicat retroactiv: 0,2451 lei pe sticlă sub 500 ml și 0,1528 lei pe PET transparent (raportat). Prețul ipotetic din ediție, 300–1.500 lei pe lună, ar depăși expunerea anuală a unui producător mic (estimare).</dd>
+    <dt>Bariere</dt><dd>Datele de returnare sunt la RetuRO și AFM; nu știm dacă RetuRO dă date pe EAN. Dacă contribuția e socializată în tarif, valoarea pentru producător e doar bugetarea. Normele SGR se rescriu până la sfârșitul lui martie 2027.</dd>
+    <dt>Verdict</dt><dd>Nișă îngustă: un calculator de bugetare pentru tariful RetuRO (care se regularizează retroactiv) și contribuție, vândut ieftin sau prin contabili, nu un SaaS de 1.500 lei pe lună.</dd></dl>
+    <p class="src"><a href="https://www.rubinian.com/legea-233-2026-aprobarea-oug-154-2024-fondul-pentru-mediu-garantie-returnare">Rubinian · Legea 233/2026</a> · <a href="https://financiarul.ro/economie/producatorii-de-bauturi-platesc-acum-jumatate-din-taxa-pentru-sticlele-nereturnate-ce-se-intampla-cu-garantia-de-la-magazin/">Financiarul</a> · <a href="https://www.avocatnet.ro/articol_73195/Oficial-Garan%C8%9Bia-SGR-se-va-putea-m%C4%83ri-Ce-schimb%C4%83ri-vizeaz%C4%83-produc%C4%83torii.html">Avocatnet</a> · <a href="https://legislatie.just.ro/Public/DetaliiDocument/247209">Legislatie.just.ro</a> · <a href="https://www.economica.net/?p=824707">Economica · ~3.000 de producători</a> · <a href="https://www.revistabiz.ro/numarul-producatorilor-de-bere-din-romania-crestere-de-sapte-ori-in-20-de-ani/">Revista Biz · producători de bere</a> · <a href="https://www.romania-insider.com/society/romania-deposit-return-scheme-2025">Romania Insider · 2025</a> · <a href="https://newsweek.ro/economie/barometrul-returo-peste-41-miliarde-de-ambalaje-returnate-in-primele-noua-luni-din-2026">Newsweek · barometrul RetuRO</a> · <a href="https://circulareconomy.europa.eu/platform/en/good-practices/returo-romanias-national-deposit-system-drinks-packaging">EU Circular Economy Platform</a> · <a href="https://www.zf.ro/companii/retail-agrobusiness/calcule-date-peste-cap-producatorii-bauturi-au-platit-retroactiv-23154830">ZF · tarife retroactive</a> · <a href="https://www.forbes.ro/contributia-pentru-ambalajele-nereturnate-se-modifica-taxa-pentru-sticla-scade-la-jumatate-539190">Forbes România · scadența</a> · <a href="https://returosgr.ro">RetuRO</a> · <a href="https://kpmg.com/ro/ro/home/publicatii/2021/06/servicii-fiscale-contributii-fond-mediu.html">KPMG</a> · <a href="https://www.antena3.ro/continut-platit/consultanta-pentru-conformarea-cu-legea-249-2015-privind-ambalajele-in-2025-de-ce-sa-apelezi-la-oirep-767987.html">OIREP (conținut plătit)</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>IT-ul pentru sistemele de garanție se vinde operatorilor naționali: Sensoneo (furnizor pentru RetuRO și pentru operatorul polonez PSK) și Reverse Logistics Group. Pentru producători există deja multe SaaS-uri EPR ieftine: Lizenzero, PPWR Connect, servicii de raportare EPR.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Regulamentul PPWR face sistemul de garanție obligatoriu până în 2029, cu țintă de 90% (statele care ating 80% în 2026 pot fi scutite; vinul și laptele sunt excluse). Polonia are mai mulți operatori, cu ținte de 77% din 2025 și 90% în 2029: acolo producătorul își alege operatorul, deci o unealtă de comparare ar avea sens. Marea Britanie lansează în octombrie 2027, cu taxă de producător 0 până în decembrie 2028, apoi ~2,3p pe PET și 0,6p pe doză (estimat de operator).</dd>
+    <dt>Prețuri</dt><dd>Lizenzero de la 39 € pe an; PPWR Connect 99 € și 299 € pe lună; raportare EPR 190 / 220 / 620 € (perioadă neclară; toate raportate).</dd>
+    <dt>Bariere</dt><dd>Fiecare țară are reguli și operator proprii; datele sunt la operator.</dd>
+    <dt>Verdict</dt><dd>Aglomerat la nivel de operatori și EPR. O nișă posibilă e compararea operatorilor în Polonia, neverificată.</dd></dl>
+    <p class="src"><a href="https://www.sensoneo.com/en-us/products/drs-it-system">Sensoneo</a> · <a href="https://rev-log.com/vi_en/deposit-returns/it-infrastructure/">Reverse Logistics Group</a> · <a href="https://www.capterra.com/p/10054865/PPWR-Connect/">Capterra · PPWR Connect</a> · <a href="https://www.lizenzero.de/lizenzkosten/">Lizenzero</a> · <a href="https://vatcompliance.co/prices/epr">vatcompliance.co · EPR</a> · <a href="https://xyz.pl/poland-unpacked/deposit-return-system-in-poland-the-starting-line-4188/">XYZ.pl · Polonia</a> · <a href="https://www.packagingeurope.com/exchange-for-change-reveals-intended-producer-fees-for-uk-drs/">Packaging Europe · UK</a> · <a href="https://www.tomra.com/reverse-vending/media-center/feature-articles/packaging-waste-regulation-ppwr-deposit-return-schemes">TOMRA · PPWR</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>Japonia nu are sistem de garanție-returnare. Legea reciclării ambalajelor funcționează prin JCPRA, cu o taxă pe kg de ambalaj. Coreea are garanție doar pe sticlele de sticlă (70–350 KRW), iar producătorul trebuie să ramburseze cel puțin 80% din garanții. N-am găsit unelte comerciale dedicate.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente. În Japonia microfirmele sunt scutite de taxa JCPRA (în producție: până la 20 de angajați și 240 mil. ¥ cifră de afaceri).</dd>
+    <dt>Prețuri</dt><dd>Date insuficiente pentru unelte comerciale.</dd>
+    <dt>Bariere</dt><dd>Nu există mecanismul „rată de returnare față de prag” pe care s-ar baza produsul.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente și fără potrivire: un jucător din România n-are pe ce construi aici.</dd></dl>
+    <p class="src"><a href="https://www.maff.go.jp/kanto/keiei/zigyo/shokusan_kankyou/attach/pdf/Pamphlet.pdf">MAFF · broșura JCPRA</a> · <a href="https://www.keco.or.kr/en/lay1/S295T386C402/contents.do">KECO (Coreea)</a></p>
+  </div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> în ziua 1 verifici în textul Legii 233/2026 cine declară și plătește contribuția și dacă rata e națională sau pe producător, apoi întrebi RetuRO, prin canalul pentru producători, dacă dă date de returnare pe EAN. În zilele 2–5 faci un calculator gratuit în Excel, „Cât plătești la RetuRO în 2027: tarif și contribuție, pe material”, și îl trimiți la 30–50 de producători mici (berării, ape regionale) și 5–10 contabili, cu oferta unui raport plătit de 200–300 lei sau a unui abonament de 99 lei pe lună (prețuri de testat).</p>
+    <p><strong>Ce măsori:</strong> rata de răspuns (ținta: cel puțin 10%) și cel puțin 3 precomenzi.</p>
+    <p><strong>Ce ar invalida ideea:</strong> legea confirmă că RetuRO plătește contribuția la nivel de sistem și o împarte în tarif; RetuRO nu dă date pe produs și regiune; producătorii spun că le ajunge ce primesc de la RetuRO și de la contabil.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>Raport de risipă alimentară în formatul MADR și registru de donații, vândut cabinetelor contabile și operatorilor alimentari mijlocii</h2>
+  <p class="dek">Generator de plan anual și de raport privind alimentele transferate sau donate, registru digital al donațiilor și potrivire cu băncile de alimente și ONG-urile autorizate, vândut ca licență cabinetelor contabile cu clienți din HoReCa și retail. Ideea vine din semnalul „Risipa alimentară: pe 31 martie e primul termen de raportare fără perioadă de grație” (secțiunea 04) și din mișcarea „Pachet risipă alimentară pentru cabinete contabile” (secțiunea 05) din <a href="../editii/ed-2026-12-31.html">ediția din 31 decembrie</a>.</p>
+
+  <div class="opp"><h3>România: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>risipa-alimente.ro (Valori Nutriționale) face plan, registru de redistribuiri, Anexa 2, arhivare pe 3 ani și mai multe locații; prețul e acum public pe site. e-raportare.ro are abonament lunar, SigAl vinde un pachet de 8 documente, calo.ro are un modul HoReCa care generează planul și PDF-ul pentru MADR („Începe gratuit”, preț nevizibil). Consultanță fără preț public: risipa-alimentara.ro și raportarerisipaalimentara.ro. Kitro măsoară risipa la JW Marriott București, iar Bonapp are parteneriat cu Carrefour. N-am găsit modul MADR în Freya, Boogit, eBriza sau SmartBill.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>400.000–450.000 de firme obligate, 33–40% din operatori (estimare Grecu Partners, citată de StartupCafe). Amenzi de 10.000–40.000 lei pentru neîncărcarea planului și rapoartelor și 10.000–20.000 lei pentru regulile de transfer. Microîntreprinderile și firmele mici nu răspund contravențional pentru neîncărcarea în platformă, dar trebuie să publice planul pe site. Firma care chiar riscă amendă e cea mijlocie sau mare, o fracțiune mică din total (estimare). N-am găsit câte firme au raportat în 2026 și nici amenzi aplicate.</dd>
+    <dt>Prețuri</dt><dd>199–588 lei pe an, fără TVA (vezi graficul). Prețul ipotetic din ediție, 300–1.000 lei pe raport, e în zona de sus a pieței.</dd>
+    <dt>Bariere</dt><dd>Produs devenit comoditate, vândut prin SEO în jurul termenului din 31 martie. Lipsa amenzilor pentru firmele mici reduce presiunea de a plăti.</dd>
+    <dt>Verdict</dt><dd>Aglomerat pe generatorul de plan și raport. Rămân neacoperite potrivirea cu băncile de alimente, cu dovada transferului, și o licență pentru cabinetele contabile care servesc zeci de clienți.</dd></dl>
+    <p class="src"><a href="https://startupcafe.ro/termen-2026-firmele-trebuie-sa-raporteze-cat-mai-repede-cum-au-redus-risipa-alimentara-altfel-risca-amenzi-de-pana-la-40-000-lei-ce-documente-trebuie-pregatite-si-raportate-96097">StartupCafe</a> · <a href="https://ecoteca.ro/raportarea-risipei-alimentare-control-sanctiuni.html">Ecoteca · sancțiuni</a> · <a href="https://risipa-alimente.ro/">risipa-alimente.ro</a> · <a href="https://www.revistabiz.ro/valori-nutritionale-lanseaza-risipa-alimente-ro-pentru-a-proteja-antreprenorii-din-horeca-de-birocratie/">Revista Biz</a> · <a href="https://e-raportare.ro/servicii">e-raportare.ro</a> · <a href="https://sigal.ro/procedura-diminuare-risipa-alimentara-registre-si-plan-anual/">SigAl</a> · <a href="https://calo.ro/risipa-alimentara">calo.ro</a> · <a href="https://risipa-alimentara.ro/">risipa-alimentara.ro</a> · <a href="https://raportarerisipaalimentara.ro/">raportarerisipaalimentara.ro</a> · <a href="https://www.economica.net/ai-ul-a-ajuns-sa-stabileasca-cat-de-mari-sunt-portiile-din-restaurante-un-start-up-elvetian-care-ajuta-la-reducerea-risipei-alimentare-se-extinde-si-in-romania_963392.html/amp">Economica · Kitro</a> · <a href="https://www.romania-insider.com/carrefour-bonapp-expansion-romania-july-2026">Romania Insider · Bonapp</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Liderii vând măsurarea risipei în bucătării cu hardware și AI (Winnow, cu preț doar la cerere; Kitro, în peste 500 de bucătării din peste 40 de țări, raportat) sau piețe de surplus (Too Good To Go, peste 180.000 de parteneri, raportat). Raportarea de conformitate către autoritățile naționale nu e focusul lor.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Directiva (UE) 2025/1892 impune până în 2030 −10% risipă în procesare și fabricație și −30% pe cap de locuitor în retail și consum, față de media 2021–2023. Finanțări recente: Foodforecast (Germania), 8 mil. € în februarie 2026; Ganiga (Italia), 1,5 mil. € în octombrie 2026. Polonia obligă magazinele să doneze din 2020.</dd>
+    <dt>Prețuri</dt><dd>Date insuficiente pentru prețuri publice comparabile.</dd>
+    <dt>Bariere</dt><dd>Fiecare țară are format și platformă de raportare proprii. N-am verificat concurenții din Europa de Est.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: țintele obligatorii creează cerere, iar raportarea națională în Europa de Est pare prost deservită, dar fără date de cerere.</dd></dl>
+    <p class="src"><a href="https://food.ec.europa.eu/food-safety/food-waste/eu-food-waste-relevant-legislation/food-waste-reduction-targets_en">Comisia Europeană · ținte</a> · <a href="https://thenextweb.com/news/german-ai-foodtech-startup-foodforecast-raises-e8-million-to-cut-ultra-fresh-food-waste">TNW · Foodforecast</a> · <a href="https://dealroom.co/news/164213-ganiga-raises-1-5-million-to-scale-ai-food-waste-tool-for-kitchens/">Dealroom · Ganiga</a> · <a href="https://www.capterra.com/p/143157/The-Winnow-System/">Capterra · Winnow</a> · <a href="https://www.toogoodtogo.com/fr/press/too-good-to-go-accelere-son-developpement-international-et-s-etend-dans-un-21e-pays-en-2026-le-japon">Too Good To Go</a> · <a href="https://notesfrompoland.com/2020/03/02/polish-supermarkets-must-donate-unsold-food-under-new-law/">Notes from Poland</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>Firmele cu peste 100 de tone de deșeuri alimentare pe an trimit raportul anual (定期報告) până pe 30 iunie, ca formular Excel pe e-mail către MAFF; formularul de stat e gratuit și are formulele incluse. Pe partea de surplus: Kuradashi (480 mil. ¥ atrași în octombrie 2025, raportat) și Too Good To Go, lansat în Japonia în 2026 cu 80 de parteneri (raportat). N-am găsit softuri comerciale pentru raportul anual.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>2.808 firme au raportat pentru anul fiscal 2023, dintre care 2.060 producători (MAFF): o piață mică.</dd>
+    <dt>Prețuri</dt><dd>Formularul oficial e gratuit.</dd>
+    <dt>Bariere</dt><dd>Limba, relațiile locale și un instrument de stat gratuit.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente, cu șanse mici pentru un jucător din România.</dd></dl>
+    <p class="src"><a href="https://www.maff.go.jp/kanto/keiei/zigyo/shokusan_kankyou/SHOKURI-HOUKOKU.html">MAFF Kanto · raport</a> · <a href="https://www.maff.go.jp/j/shokusan/recycle/syokuhin/s_houkoku/seido_gaiyo.html">MAFF · sistemul de raportare</a> · <a href="https://www.maff.go.jp/j/shokusan/recycle/syokuhin/s_houkoku/kekka/attach/pdf/gaiyou-139.pdf">MAFF · rezultate 2023</a> · <a href="https://sogyotecho.jp/news/20251001kuradashi/">Sogyotecho · Kuradashi</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă raportarea risipei alimentare în România</strong><span>lei pe an, fără TVA, decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="e-raportare.ro: 49 lei pe lună, ~588 lei pe an (estimare), plus 20 lei pe lună pentru fiecare punct de lucru suplimentar (raportat)"><span class="bl">e-raportare.ro</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">~588 lei</span></div><div class="bar" role="listitem" data-tip="risipa-alimente.ro, firme noi: 420 lei pe an (raportat)"><span class="bl">risipa-alimente.ro (nou)</span><span class="bt"><i style="--v:71.4%"></i></span><span class="bv">420 lei</span></div><div class="bar" role="listitem" data-tip="risipa-alimente.ro, clienți existenți Valori Nutriționale: 300 lei pe an (raportat)"><span class="bl">risipa-alimente.ro (clienți)</span><span class="bt"><i style="--v:51.0%"></i></span><span class="bv">300 lei</span></div><div class="bar" role="listitem" data-tip="SigAl: pachet de 8 documente, 199 lei, plată unică (raportat)"><span class="bl">SigAl (documente)</span><span class="bt"><i style="--v:33.8%"></i></span><span class="bv">199 lei</span></div></div><p class="src">Surse: <a href="https://e-raportare.ro/servicii">e-raportare.ro</a> · <a href="https://risipa-alimente.ro/">risipa-alimente.ro</a> · <a href="https://sigal.ro/procedura-diminuare-risipa-alimentara-registre-si-plan-anual/">SigAl</a>. Prețul anual e-raportare e calculul nostru (49 × 12).</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină cu oferta „pachet pentru cabinete contabile”: licență pentru 10–50 de clienți, cu registru de donații și potrivire automată cu băncile de alimente și ONG-urile autorizate. Contactezi pe e-mail sau LinkedIn 30 de cabinete contabile și 20 de operatori cu peste 50 de angajați (lanțuri HoReCa, fabrici), cu precomandă la preț de lansare.</p>
+    <p><strong>Ce măsori:</strong> cel puțin 3 precomenzi sau scrisori de intenție plătite, ori 5 cabinete care cer demo.</p>
+    <p><strong>Ce ar invalida ideea:</strong> răspunsul „îl facem gratis direct în platforma MADR” sau „folosim deja o unealtă de 199–420 lei”; operatorii mari lucrează intern, cu Kitro sau cu ERP-ul; nu găsești nicio amendă aplicată, deci lipsește presiunea.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 31 decembrie 2026, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 29 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare (niciuna nu fusese analizată; EPR-ul pentru ambalaje în mai multe țări, din 7 decembrie, e un subiect apropiat, dar diferit de SGR). Au fost lăsate deoparte: clauza ETS2 pentru transportatori (apropiată de compensarea la motorină analizată pe 4 decembrie), aplicația Shopify cu o singură funcție (prea generică pentru o verificare de piață), factoringul pe granturi Start-Up Nation (cere autorizare de IFN și capital) și agentul de anunțuri pentru OLX/Vinted după modelul Offload. Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator, presă sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative (~0,9 €/$).</p>
+  <p>Limitări: pagina modulului Odoo pentru SGR (aerya_ro_sgr) a întors eroare de la site și la reîncercare. Pagina de prețuri AiSensy a cerut o aprobare de acces care a expirat în rularea automată, și la reîncercare la fel, deci prețul AiSensy lipsește. Pagina de prețuri Chatarmin s-a deschis, dar nu conține prețuri. Rămân neverificate: cine declară și plătește contribuția SGR (sursele de presă se contrazic parțial; trebuie citit textul Legii 233/2026), numărul actualizat de producători înregistrați în SGR pe 2026, ratele de returnare pe material pentru tot anul 2025, numărul total de magazine online din România și de magazine MerchantPro, lansarea WhatsApp la theMarketer, moneda prețului MessengerOS, câte firme au raportat risipa alimentară în 2026 și dacă s-au aplicat amenzi, concurenții din Europa de Est pentru raportarea risipei. Prețul Charles e o estimare a unui concurent. Profit.ro blochează accesul automat și n-a fost folosit.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. La ideea 1, mesajele de marketing pe WhatsApp cer consimțământul explicit al clienților, respectarea GDPR și a politicilor WhatsApp Business. La ideea 2, calculul contribuției SGR trebuie confirmat cu textul legii, cu normele noi și cu RetuRO. La ideea 3, raportul generat nu înlocuiește răspunderea operatorului pentru datele încărcate în platforma MADR, iar potrivirea cu ONG-uri trebuie să respecte regulile de transfer al alimentelor.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
