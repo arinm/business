@@ -1,16 +1,156 @@
 [
   {
+    "slug": "menu-change-receipt-ro",
+    "title": "Menu Change Receipt RO",
+    "score": 58,
+    "status": "Primul test manual Radar, fără avans confirmat",
+    "buyer": "Catering sau operator HoReCa cu meniu distribuit în mai multe canale.",
+    "problem": "Versiunile PDF, QR, POS și print pot diverge după o modificare aprobată.",
+    "wedge": "Fișă de distribuție pentru trei canale, cu aprobarea operatorului și dovada aplicării. Fără evaluarea ingredientelor, alergenilor sau conformității.",
+    "test": "590 lei pilot, ipoteză, ofertă la 12 operatori.",
+    "gate": "149 lei avans, exemplu redactat de divergență și responsabil desemnat de același client.",
+    "risk": "Apicbase, meez, Menutech și instrumentele locale rezolvă o parte din flux; șabloanele interne pot fi suficiente.",
+    "next": "Validează manual înainte de cod.",
+    "tags": [
+      "meniuri",
+      "catering",
+      "versiuni"
+    ],
+    "aliases": [
+      "meniuri",
+      "catering",
+      "versiuni"
+    ],
+    "scoreDate": "2026-12-31",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-31.html"
+    ]
+  },
+  {
+    "slug": "expo-load-in-brief-ro",
+    "title": "Expo Load-In Brief RO",
+    "score": 54,
+    "status": "Watch · numai caz plătit",
+    "buyer": "Organizator independent de târg.",
+    "problem": "Intervalele de descărcare și confirmările pot fi dispersate.",
+    "wedge": "Fișă print/QR cu interval confirmat de operator și listă internă, fără rutare, pază sau control automat.",
+    "test": "490 lei pilot, ipoteză.",
+    "gate": "149 lei avans, dată și listă autorizată; nu este testul prioritar.",
+    "risk": "Venulog, VisiFair, calendare și formulare simple.",
+    "next": "Nu construi fără caz confirmat.",
+    "tags": [
+      "târg",
+      "expozanți",
+      "descărcare"
+    ],
+    "aliases": [
+      "târg",
+      "expozanți",
+      "descărcare"
+    ],
+    "scoreDate": "2026-12-31",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-31.html"
+    ]
+  },
+  {
+    "slug": "lesson-makeup-pass-ro",
+    "title": "Lesson Makeup Pass RO",
+    "score": 46,
+    "status": "Watch · fără dovadă de plată",
+    "buyer": "Club de înot sau de activități cu ședințe plătite și posibilitate de recuperare.",
+    "problem": "Personalul verifică disponibilitatea și regulile pentru ședințele ratate.",
+    "wedge": "Confirmare administrativă aprobată de club, fără profiluri de copii ori reguli inventate.",
+    "test": "Niciun test prioritar.",
+    "gate": "Un club plătitor și dovada unor locuri nefolosite.",
+    "risk": "iClassPro și procesele interne acoperă deja mare parte din utilizare.",
+    "next": "Nu construi o suită de management.",
+    "tags": [
+      "înot",
+      "recuperare ședințe",
+      "sport"
+    ],
+    "aliases": [
+      "înot",
+      "recuperare ședințe",
+      "sport"
+    ],
+    "scoreDate": "2026-12-31",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-31.html"
+    ]
+  },
+  {
+    "slug": "nursery-offer-release-ro",
+    "title": "Nursery Offer Release RO",
+    "score": 40,
+    "status": "Respins generic",
+    "buyer": "Creșă privată cu propriul proces de înscriere.",
+    "problem": "Confirmarea sau eliberarea locurilor poate folosi canale separate.",
+    "wedge": "Bitacora deciziei luate de personal, fără selecție automată sau liste publice.",
+    "test": "Niciun pilot prioritar.",
+    "gate": "Ar necesita un caz plătit demonstrat pe o funcție lipsă.",
+    "risk": "Kinderpedia și Edulio acoperă zona; date sensibile și substituți puternici.",
+    "next": "Nu construi comparator sau CRM nou.",
+    "tags": [
+      "creșă",
+      "admitere",
+      "educație"
+    ],
+    "aliases": [
+      "creșă",
+      "admitere",
+      "educație"
+    ],
+    "scoreDate": "2026-12-31",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-31.html"
+    ]
+  },
+  {
+    "slug": "waste-change-card-ro",
+    "title": "Waste Change Card RO",
+    "score": 38,
+    "status": "Respins generic",
+    "buyer": "Asociație sau operator care comunică un calendar deja aprobat.",
+    "problem": "O zi de colectare se poate muta după publicarea calendarului.",
+    "wedge": "Card factual cu link la anunțul oficial și data, fără estimări.",
+    "test": "Niciun pilot recomandat.",
+    "gate": "Doar o comandă pentru informare pe un canal demonstrat neacoperit.",
+    "risk": "Comunicate gratuite, Sustivo, InfoDeșeuri.",
+    "next": "Nu construi aplicație generică.",
+    "tags": [
+      "reciclare",
+      "colectare",
+      "calendar"
+    ],
+    "aliases": [
+      "reciclare",
+      "colectare",
+      "calendar"
+    ],
+    "scoreDate": "2026-12-31",
+    "lastCommitteeReview": null,
+    "related": [
+      "radar/oportunitati-2026-12-31.html"
+    ]
+  },
+  {
     "slug": "crew-night-ledger-ro",
     "title": "Crew Night Ledger RO",
-    "score": 55,
-    "status": "Semnal · primul test manual, fără avans sau date documentate",
+    "score": 52,
+    "status": "Watch · pierde prioritatea Radar; avans și lot nedocumentate",
     "buyer": "Firmă de montaj sau mentenanță cu minimum doi furnizori de cazare și 30+ nopți pe lună.",
     "problem": "Nopțile și modificările aprobate pot să nu corespundă liniilor facturate.",
     "wedge": "Reconciliere factuală a două exporturi anonimizate, cu diferențe legate de sursă. Fără rezervări, contestații sau verdict fiscal.",
     "test": "Pilot ipotetic 490 lei către 12 firme.",
     "gate": "Până la 31 decembrie 2026, 09:26 (ora României, 48 h de la publicarea Radar): avans de 149 lei, 20 de linii anonimizate și o diferență verificabilă confirmată de aceeași firmă.",
     "risk": "Agenții și furnizori cu raportare proprie, lipsa referințelor comune, prea multă verificare manuală.",
-    "next": "Trimite oferta manuală înainte de dezvoltare.",
+    "next": "Nu relua fără avans, 20 linii anonimizate și o diferență verificabilă.",
     "aliases": [
       "cazare echipe",
       "decont",
@@ -21,9 +161,10 @@
       "decont",
       "reconciliere"
     ],
-    "scoreDate": "2026-12-30",
+    "scoreDate": "2026-12-31",
     "lastCommitteeReview": "2026-12-30",
     "related": [
+      "radar/oportunitati-2026-12-31.html",
       "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
     ]
