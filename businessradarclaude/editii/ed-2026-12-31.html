@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Ediția 29 · 31 decembrie 2026</title>
+<meta name="description" content="Briefing privat de business: idei bootstrapped, AI, startupuri finanțate și oportunități în România/UE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Ediția nr. 29</span><span>Joi, 31 decembrie 2026</span><span>Apare la 3 zile</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Briefing privat de business — idei, AI, capital și oportunități în România</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#pe-scurt">Pe scurt</a><a href="#idei">01 Idei</a><a href="#ai">02 AI</a><a href="#startupuri">03 Startupuri</a><a href="#ro-eu">04 RO/UE</a><a href="#miscari">05 Mișcări</a><a href="../index.html#arhiva">Arhivă</a>
+</nav>
+
+<main>
+<section id="pe-scurt" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Un marketing pe WhatsApp făcut la Viena ajunge la 8 mil. € ARR fără investitori, un reportofon AI devine unicorn, iar în România 2027 aduce producătorilor de băuturi o plată pentru fiecare ambalaj nereturnat și transportatorilor primul preț al carbonului</h2>
+  <ul class="lead">
+    <li><strong>Indie:</strong> Chatarmin (Austria) raportează 8 mil. € ARR din marketing pe WhatsApp pentru magazine online, cu sub 20 de oameni și fără investitori. Zigpoll face ~1,7 mil. $ ARR cu un singur fondator, aproape tot din Shopify App Store. Pe TrustMRR, generatorul video Vid.AI e scos la vânzare cu 1,5 mil. $, la ~51.600 $ MRR verificat.</li>
+    <li><strong>AI:</strong> Kimi K3.2 Flash coboară prețul prelucrării în masă a documentelor la 0,30 $ pe milion de tokeni. Un tribunal din Amsterdam oprește vânzarea ochelarilor Meta în Olanda. BBVA interzice clienților să le dea parola agenților AI. Un indie hacker cunoscut își vede venitul din cod scăzând de la peste 300.000 $ la ~65.000 $ pe an.</li>
+    <li><strong>Capital:</strong> PLAUD ia 73 mil. $ la o evaluare de peste 1 mld. $ pentru reportofoane AI purtabile, Pickle tot 73 mil. $ pentru un agent personal care sună și face rezervări în coreeană. India finanțează branduri D2C: tratament pentru păr, înghețată, genți. Săptămâna dintre sărbători n-a adus nicio rundă nouă în România.</li>
+    <li><strong>România:</strong> Legea 233/2026 (SGR) obligă producătorii să plătească 1 leu pentru fiecare PET nereturnat sub prag. Prima licitație ETS2 e pe 18 ianuarie. Pragul TVA la încasare urcă la 5,5 mil. lei. Bugetul pe 2027 are 1,26 mld. lei pentru plățile Start-Up Nation 2024, dar nicio ediție nouă.</li>
+    <li><strong>Termene:</strong> 1 ianuarie, plafonul nou de TVA la încasare. 5 ianuarie, intră în vigoare legea pensiilor private (Pilon II). 18 ianuarie, prima licitație ETS2. 31 martie, raportările anuale privind risipa alimentară și termenul pentru noile norme SGR. 30 octombrie, ultima zi de recuperare pe formularele vechi de concediu medical (dacă proiectul trece).</li>
+  </ul>
+</section>
+
+<section id="idei">
+  <p class="kicker">01 · Idei &amp; Indie Hackers</p>
+  <h2>Marketplace-urile mari dau distribuția, fondatorii singuri ajung la șapte cifre, iar aplicațiile scoase la vânzare se evaluează după curba de creștere</h2>
+  <p class="dek">Semnale din 15–30 decembrie. „Raportat” înseamnă cifră declarată de fondator, în general pe LinkedIn, preluată de ARR Club, neconfirmată de noi. „Verificat TrustMRR” înseamnă venit sincronizat automat din Stripe, RevenueCat sau Shopify pe TrustMRR (nu e un audit). Multiplii de preț sunt calculele redacției. Căutările pe Reddit, Hacker News, Product Hunt, Acquire.com și Starter Story n-au întors semnale recente cu cifre.</p>
+  <div class="charts"><figure class="chart"><figcaption><strong>Afaceri scoase la vânzare: venit recurent lunar</strong><span>dolari pe lună (MRR), verificat TrustMRR, 24–30 decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Vid.AI: 51.586 $ MRR din 683 de abonamente; preț cerut 1,5 mil. $"><span class="bl">Vid.AI</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">51.586 $</span></div><div class="bar" role="listitem" data-tip="Aplicație mobilă anonimă (Stealth Venture #92): 23.565 $ MRR din 1.534 de abonamente; preț cerut 1,2 mil. $"><span class="bl">Aplicație mobilă anonimă</span><span class="bt"><i style="--v:45.7%"></i></span><span class="bv">23.565 $</span></div><div class="bar" role="listitem" data-tip="Aplicație Shopify anonimă: 11.190 $ MRR din 569 de abonamente; preț cerut 430.000 $"><span class="bl">Aplicație Shopify</span><span class="bt"><i style="--v:21.7%"></i></span><span class="bv">11.190 $</span></div><div class="bar" role="listitem" data-tip="Stat AI: 10.379 $ MRR din 340 de abonamente; preț cerut 120.000 $"><span class="bl">Stat AI</span><span class="bt"><i style="--v:20.1%"></i></span><span class="bv">10.379 $</span></div></div><p class="src">Sursă: paginile TrustMRR ale fiecărei afaceri, 24–30 decembrie.</p></figure><figure class="chart"><figcaption><strong>Venit recurent anual (ARR) fără investitori</strong><span>milioane de dolari, declarat de fondatori, decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Chatarmin: 8 mil. € ARR (~8,6 mil. $), raportat, ARR Club, 17 dec."><span class="bl">Chatarmin</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">~8,6 mil. $</span></div><div class="bar" role="listitem" data-tip="Zigpoll: ~1,7 mil. $ ARR, un singur fondator (raportat, 18 dec.)"><span class="bl">Zigpoll</span><span class="bt"><i style="--v:19.8%"></i></span><span class="bv">~1,7 mil. $</span></div><div class="bar" role="listitem" data-tip="BigBean: 1.000.365 $ ARR (raportat, 15 dec.)"><span class="bl">BigBean</span><span class="bt"><i style="--v:11.6%"></i></span><span class="bv">1 mil. $</span></div><div class="bar" role="listitem" data-tip="Runway: 1 mil. $ ARR (raportat, 26 dec.)"><span class="bl">Runway</span><span class="bt"><i style="--v:11.6%"></i></span><span class="bv">1 mil. $</span></div><div class="bar" role="listitem" data-tip="Offload: 150.000 $ ARR la 4 luni de la lansare (raportat, 29 dec.)"><span class="bl">Offload</span><span class="bt"><i style="--v:1.7%"></i></span><span class="bv">0,15 mil. $</span></div></div><p class="src">Sursă: ARR Club, care preia postările fondatorilor. Pentru Chatarmin, echivalentul în dolari e cel dat de ARR Club. Toate cifrele sunt declarate de companii.</p></figure></div>
+  <div class="item"><h3>Chatarmin (Austria): marketing pe WhatsApp pentru magazine online, 8 mil. € ARR în 50 de luni, fără investitori</h3>
+    <p>Pornit în 2022 ca proiect secundar de Johannes Mansbart și Armin Daryabegi la Viena: newslettere pe WhatsApp, mesaje pentru coșuri abandonate, chatboți AI și o suită de suport pe mai multe canale pentru branduri de e-commerce. Un exemplu din regiune, cu o piață apropiată de România: WhatsApp are rată de deschidere mult peste e-mail, iar magazinele românești de pe Shopify, WooCommerce sau Gomag n-au o unealtă locală, în română, integrată cu curierii și facturarea. Venitul trece de 400.000 € pe angajat.</p>
+    <p class="meta"><span class="tag">raportat</span>8 mil. € ARR (~8,6 mil. $), MRR peste 600.000 € în 2026 față de peste 200.000 € în 2025, peste 500 de branduri, sub 20 de oameni (LinkedIn, preluat de ARR Club, 17 dec.).</p>
+    <p class="src"><a href="https://www.arr.club/signal/chatarmin-reached-8-6m-arr-bootstrapped-in-50-months">ARR Club</a></p></div>
+  <div class="grid two">
+    <div class="item"><h3>Zigpoll: un singur om, ~1,7 mil. $ ARR, aproape tot din Shopify App Store</h3>
+      <p>Sondaje după cumpărare, întrebări la ieșirea din site și date de atribuire („de unde ai aflat de noi?”) pentru magazine online. Fondatorul, Jason Zigelbaum, a pornit de la 10.000–15.000 $ MRR în 2022. Dovada că distribuția unui marketplace de aplicații poate duce un singur programator la șapte cifre — un model accesibil oricărui dezvoltator român.</p>
+      <p class="meta"><span class="tag">raportat</span>~142.000 $ MRR, ~1,7 mil. $ ARR, ~90% din venit prin Shopify App Store; țintă de 2 mil. $ anul acesta și 4 mil. $ anul viitor (interviu Niche Pursuits, preluat 18 dec.).</p>
+      <p class="src"><a href="https://www.arr.club/signal/zigpoll-reached-1-7m-arr-as-a-solo-founder">ARR Club</a></p></div>
+    <div class="item"><h3>BigBean (Japonia): aplicație AI de învățat engleza, 1 mil. $ ARR la un an după ce fondatorii erau gata să renunțe</h3>
+      <p>Construită de Jay Fujiwara McCaughrean și Mikoto Ando, fără investitori. Creșterea a venit din peste 100 de creatori care au promovat-o, iar marja din plata prin web (checkout în afara App Store și Google Play). O aplicație de limbă localizată se poate copia direct pentru vorbitorii de română și pentru diaspora care învață limba țării gazdă.</p>
+      <p class="meta"><span class="tag">raportat</span>1.000.365 $ ARR la mijlocul lui decembrie; 1.027 $ pe lună în decembrie 2025, 5.265 $ în februarie 2026, apoi ~+50% pe lună; conversia din descărcare în plată a crescut de 40 de ori (LinkedIn, 15 dec.).</p>
+      <p class="src"><a href="https://www.arr.club/signal/bigbean-hit-1m-arr-bootstrapped-after-nearly-quitting">ARR Club</a></p></div>
+    <div class="item"><h3>Offload: agent AI care pune obiectele second-hand la vânzare pe eBay, 150.000 $ ARR în 4 luni</h3>
+      <p>Agentul „Ollie” recunoaște obiectul din poză, scrie titlul și descrierea, propune un preț din vânzările comparabile și publică anunțul. Un abonament mic pe un marketplace uriaș. Analogul românesc e evident: OLX, Vinted și eMAG Marketplace, unde vânzătorii ocazionali pierd timp cu fiecare anunț.</p>
+      <p class="meta"><span class="tag">raportat</span>150.000 $ ARR la 4 luni de la lansare, abonament de 9,99 $ pe lună, obiecte scanate de peste 3 mil. $ (LinkedIn, 29 dec.).</p>
+      <p class="src"><a href="https://www.arr.club/signal/offload-hit-150k-arr-four-months-after-launch">ARR Club</a></p></div>
+    <div class="item"><h3>Runway: potrivire de joburi pentru studenți, de la 1.225 $ pe lună în februarie la 1 mil. $ ARR</h3>
+      <p>Adună anunțuri din peste 200.000 de pagini de cariere ale firmelor, le potrivește cu CV-ul studentului și adaugă explicații, pregătire de interviu și alerte. Fondatorul, Ford Coleman, a ieșit dintr-o agenție de 500.000 $ ARR: trecere de la servicii la produs de consum. Se poate replica pentru studenții români, cu paginile de cariere ale firmelor locale.</p>
+      <p class="meta"><span class="tag">raportat</span>1 mil. $ ARR, planuri între 10 și 40 $ pe lună (LinkedIn, 26 dec.).</p>
+      <p class="src"><a href="https://www.arr.club/signal/runway-students-hit-1m-arr-bootstrapped">ARR Club</a></p></div>
+    <div class="item"><h3>Vid.AI (SUA): generator de video „faceless”, la vânzare cu 1,5 mil. $ la ~51.600 $ MRR</h3>
+      <p>Transformă o idee într-un clip gata de postat (scenariu, voce, imagini, subtitrări, muzică) și publică automat pe YouTube, TikTok și Instagram; se poate folosi din ChatGPT și Claude. Fondat în septembrie 2024, fără investitori, clienți aduși din reclame Meta și influenceri. Prețul cerut e de ~2,4 ori venitul anualizat (calculul redacției): nișa vinde încă, dar cumpărătorii nu plătesc mult. Marja de 69% declarată e o proiecție după oprirea reclamelor, nu profit istoric.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>51.586 $ MRR din 683 de abonamente, 1.738.854 $ venit total, +5% pe lună; preț cerut 1,5 mil. $ (instantaneu din 29 dec.).</p>
+      <p class="src"><a href="https://trustmrr.com/startup/vidai-llc">TrustMRR</a> · <a href="https://trustmrr.com/acquire">TrustMRR Acquire</a></p></div>
+    <div class="item"><h3>Aplicație Shopify anonimă: 11.190 $ MRR, marjă de 85%, cerută la 430.000 $</h3>
+      <p>Funcția nu e dezvăluită; echipă de 2–5 oameni, fără investitori, planuri de 18,99 $ și 45 $. Plata trece prin Shopify, munca e puțină și marja mare — tipul de afacere potrivit pentru o echipă mică de programatori din România. Prețul cerut e de ~3,2 ori MRR-ul anualizat (calculul redacției).</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>11.190 $ MRR din 569 de abonamente, 73.523 $ venit total, +9% pe lună; preț cerut 430.000 $ (actualizat 30 dec.).</p>
+      <p class="src"><a href="https://trustmrr.com/startup/private-venture-104">TrustMRR</a></p></div>
+    <div class="item"><h3>Aplicație mobilă anonimă: +228% într-o lună, cerută la 1,2 mil. $ după doar ~116.000 $ venit total</h3>
+      <p>Aplicație cu abonament, fără investitori, vândută de același vânzător ca Stat AI (mai jos). Venitul total e de doar ~4,4 ori luna trecută: cumpărătorul plătește curba de creștere, nu istoricul. Prețul cerut e de ~4,2 ori MRR-ul anualizat (calculul redacției). Tendința lui 2026 de a evalua aplicațiile după avânt, de privit cu prudență.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>23.565 $ MRR din 1.534 de abonamente, 26.648 $ pe ultima lună, 116.204 $ venit total, marjă 35%; preț cerut 1,2 mil. $ (actualizat 28 dec.).</p>
+      <p class="src"><a href="https://trustmrr.com/startup/stealth-venture-92">TrustMRR</a></p></div>
+    <div class="item"><h3>Stat AI: aplicație de analiză sportivă, 10.379 $ MRR, cerută la doar 120.000 $</h3>
+      <p>Aplicație B2C cu analize, „detectarea emoțiilor” și comparații între ligi, ~1.000 de utilizatori. Multiplul de ~1x venitul anualizat (calculul redacției), pentru o marjă declarată de 95%, arată cât de mult reduce piața prețul aplicațiilor de sport și pariuri.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>10.379 $ MRR din 340 de abonamente, 9.506 $ în ultimele 30 de zile; preț cerut 120.000 $ (instantaneu din 24 dec.).</p>
+      <p class="src"><a href="https://trustmrr.com/startup/startup-c8b4c912c2e4">TrustMRR</a></p></div>
+  </div>
+  <div class="item"><h3>Pe scurt din indie</h3>
+    <p><strong>Tagada:</strong> „sistem de operare” pentru e-commerce (funnel, checkout, rutarea plăților, abonamente), cu ~3.000 de comercianți și peste 1 mld. $ procesați — volum de plăți, nu venit; ARR de 35 mil. $ fără investitori, lansat în februarie 2025 <span class="tag warn">neconfirmat</span>singura sursă e postarea unei terțe persoane, iar textul pomenește și „aproape 30 mil. $” (<a href="https://www.arr.club/signal/tagada-hit-35m-arr-bootstrapped-across-3000-merchants">ARR Club</a>). <strong>Hokai (Malta):</strong> director de unelte AI monetizat din plasări plătite, 2.733 $ pe lună la 5 luni, cerut la 75.000 $ (~27 de ori ultima lună); pagina afișează în același timp „fără abonamente active” <span class="tag">verificat TrustMRR, parțial contradictoriu</span>(<a href="https://trustmrr.com/startup/hokai">TrustMRR</a>). <strong>Wiza:</strong> date de contact B2B, peste 10 mil. $ ARR, pornit în 2019 cu ~10.000 $ ai fondatorului <span class="tag">raportat</span>(<a href="https://www.arr.club/signal/wiza-passed-10m-arr-bootstrapped">ARR Club</a>).</p></div>
+</section>
+
+<section id="ai">
+  <p class="kicker">02 · AI</p>
+  <h2>Modelele se ieftinesc până aproape de zero, dar adopția rămâne mică, iar instanțele și băncile din UE încep să traseze limite pentru agenți și dispozitive</h2>
+  <p class="dek">Lansări și analize din 21–28 decembrie; n-am găsit lansări relevante în 29–31 decembrie. Prețurile și scorurile sunt ale furnizorilor sau ale Artificial Analysis („raportat”). Câteva surse primare nu s-au putut deschide, așa că am folosit preluări (vezi footerul).</p>
+  <div class="item"><h3>Kimi K3.2 Flash: model cu context de 1 milion de tokeni la 0,30 $ / 1,20 $, iar citirea din cache costă 0,006 $</h3>
+    <p>Primul model „Flash” al Moonshot (China), anunțat pe 22–23 decembrie: text, imagini și video, cu ponderi deschise promise „în săptămânile următoare”. Prelucrarea în masă a documentelor devine aproape gratuită: facturi din SPV, contracte, arhive PDF, iar recitirea aceluiași dosar costă fracțiuni de cent. Pentru un agent de contabilitate sau juridic în română costul marginal coboară la centime. Riscul pentru clienții din UE e transferul de date către un furnizor chinez: varianta curată e să aștepți ponderile și să-l rulezi pe servere din UE.</p>
+    <p class="meta"><span class="tag">raportat</span>0,30 $ intrare, 1,20 $ ieșire și 0,006 $ intrare din cache, pe milion de tokeni; scor 43 la indicele Artificial Analysis, egal cu Kimi K3.1 Pro, dar cu ~277.000 de tokeni consumați pe sarcină, de ~3,4 ori mai mult.</p>
+    <p class="src"><a href="https://yourstory.com/ai-story/kimi-k3-2-flash-cheaper-long-context-ai">YourStory</a> · <a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/kimi-s-flash-model-sells-on-a-0-006-cache-price">StartupHub.ai</a></p></div>
+  <div class="grid two">
+    <div class="item"><h3>Tribunalul din Amsterdam oprește vânzarea ochelarilor Meta și antrenarea AI pe înregistrările olandezilor</h3>
+      <p>Decizie provizorie din 24 decembrie, la acțiunea Consumentenbond și a organizațiilor Offlimits și The Firewall; Meta face apel. E primul precedent european care leagă hardware-ul AI purtabil de interdicția de a antrena modele pe datele colectate. Pentru firmele românești care vând sau folosesc camere și dispozitive AI (retail, HoReCa, flote, camere de corp) crește cererea de evaluări de impact (DPIA) și de produse cu prelucrare locală și indicator vizibil de înregistrare.</p>
+      <p class="meta"><span class="tag">raportat</span>Penalități de 100.000 € pe zi, plafonate la 10 mil. €, de la 18 ianuarie.</p>
+      <p class="src"><a href="https://cyprus-mail.com/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands">Cyprus Mail</a> · <a href="https://buttondown.com/ai-tldr/archive/aitldr-daily-digest-december-26-2026/">AI TLDR</a></p></div>
+    <div class="item"><h3>Agenții care se loghează în locul tău: Claude Saved Logins doar în SUA, iar BBVA interzice parolele date agenților</h3>
+      <p>Anthropic a lansat în beta „Saved Logins”: Claude păstrează parole, intră pe site-uri și rulează sarcini programate, doar pentru abonații plătitori din SUA. În paralel, BBVA își schimbă contractul de retail: din 24 februarie 2027 parolele sunt „personale și netransferabile”, inclusiv către boți, iar banca nu răspunde pentru acțiunile agenților externi. Pentru România: automatizările de plăți și extrase trebuie construite pe open banking (PSD2), nu pe parole. Golul: un agent „asistat”, cu aprobare prin passkey, pentru portalurile fără API bun — SPV, REVISAL, ghișeul.ro, portalurile de utilități.</p>
+      <p class="meta"><span class="tag">raportat</span>Parolele salvate expiră după 90 de zile, sesiunea din browserul cloud poate rămâne logată 7 zile; clienții BBVA au 2 luni să rezilieze.</p>
+      <p class="src"><a href="https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic">The Next Web</a> · <a href="https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents">AI Weekly</a></p></div>
+    <div class="item"><h3>„Testul copierii”: venitul unui indie hacker cunoscut a scăzut de la peste 300.000 $ la ~65.000 $ pe an</h3>
+      <p>Cory Zue, autorul boilerplate-ului SaaS Pegasus, și-a publicat bilanțul anual „The end of an era”, discutat pe Hacker News. Codul devine ieftin cu AI, iar produsele „de cod” (teme, template-uri, generatoare simple) pierd primele. Analiza Foundra observă că și timpul mai puțin alocat explică o parte din scădere. Rețeta: încearcă să-ți refaci produsul cu AI și vinde ce îi lipsește copiei — date locale, integrări întreținute cu ANAF și schimbările lor, suport în română.</p>
+      <p class="meta"><span class="tag">raportat</span>Venit din proiecte proprii: peste 300.000 $ pe an la vârf, ~65.000 $ în 2026; SaaS Pegasus −80% față de vârful de acum doi ani; ~57% din ore lucrate pe contract și 17% pe Pegasus.</p>
+      <p class="src"><a href="https://www.foundra.ai/key-reads/cory-zue-end-of-an-era-indie-hacking-income-300k-to-65k-saas-pegasus-revenue-down-80-percent-ai-code-is-cheap-what-do-customers-still-pay-for-copy-test-first-time-founders-december-2026">Foundra</a> · <a href="https://zeli.app/digest/2026-12-26.md">Rezumat HN</a></p></div>
+    <div class="item"><h3>Adopția reală: 4% dintre firme folosesc AI complet, iar 64% dintre cele care îl folosesc n-au schimbat nimic</h3>
+      <p>Editorialul lui Eduardo Porter din The Guardian („If AI is so good, why is no one using it?”) a ajuns în topul HN. Concluzia pentru România: IMM-urilor nu le lipsesc modelele, ci implementarea. Se vinde „AI implementat” cu preț fix pe verticală — proces redesenat, instruire, indicatori — nu licențe.</p>
+      <p class="meta"><span class="tag warn">neconfirmat</span>Cifrele de 4% și 64% vin printr-un agregator, iar studiul din spate nu e numit. <span class="tag">raportat</span>Doar 20% dintre angajații din cele 38 de țări OECD folosesc AI pentru sarcinile principale (OECD, citat).</p>
+      <p class="src"><a href="https://aiweekly.co/alerts/guardians-porter-4-of-firms-use-ai-fully-64-change-nothing">AI Weekly</a></p></div>
+    <div class="item"><h3>Epoch AI: modelele care rulează pe un laptop sunt la ~11 luni în urma vârfului</h3>
+      <p>Analiză despre modelele deschise sub 40 de miliarde de parametri, care rulează pe un MacBook Pro cu 48 GB. Decalajul e mic la programare și raționament, dar mare la cunoștințe factuale. Argument de vânzare pentru „AI pe calculatorul din biroul tău, fără cloud” la cabinete medicale, avocați, contabili și HR: un integrator poate vinde pachetul hardware + model local + agent în română, cu mentenanță.</p>
+      <p class="meta"><span class="tag">raportat</span>11,2 luni în medie (interval 9,8–12,2); 5–7 luni la programare cu agenți, ~28 de luni la cunoștințe factuale; laptopul de referință costă 3.299 $.</p>
+      <p class="src"><a href="https://letsdatascience.com/news/epoch-ai-laptop-sized-open-models-trail-frontier-capability-2ca2f3d2">Let's Data Science</a></p></div>
+    <div class="item"><h3>GLM-5.4 (Z.ai): ponderi deschise de 754 de miliarde de parametri, cu licența înăsprită în aceeași zi</h3>
+      <p>Publicat pe 23 decembrie pe Hugging Face, cu licență proprie: firmele care fac peste 1 mld. $ din „model ca serviciu” trec printr-o revizie de securitate (pragul inițial, de 10 mld. $, a fost coborât în câteva ore). Nu e un model pentru IMM-uri, ci o șansă pentru un furnizor de cloud românesc: „modele deschise găzduite în UE, conform GDPR”, pentru firmele care nu vor să trimită date în SUA sau China.</p>
+      <p class="meta"><span class="tag">raportat</span>~40 de miliarde de parametri activi pe token; 1,40 $ / 4,40 $ pe milion de tokeni prin API; ponderi de ~780 GB, testate pe 8 plăci H200.</p>
+      <p class="src"><a href="https://letsdatascience.com/blog/zai-glm-5-4-754b-weights-license-tightened-four-hours-later">Let's Data Science</a></p></div>
+    <div class="item"><h3>Amazon Bedrock Managed Agents for OpenAI: bucla de agent Codex, ca serviciu administrat</h3>
+      <p>Lansat în preview pe 28 decembrie: sesiuni care durează ore sau zile, sub-agenți, „skills”, unelte rutate către servere MCP, audit și chei de criptare proprii. Integratorii AWS din România pot livra agenți „enterprise” fără să construiască orchestrarea. Lipsesc uneltele locale — e-Factura, SmartBill, Oblio, eMAG Marketplace, Sameday, Fan Courier — care se pot vinde prin AWS Marketplace.</p>
+      <p class="meta"><span class="tag">raportat</span>Fără cost separat în preview, se plătesc doar inferența și resursele AWS; o regiune UE nu e confirmată.</p>
+      <p class="src"><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">AWS</a></p></div>
+    <div class="item"><h3>Meta Muse Network: agenții personali negociază între ei o cină sau o călătorie</h3>
+      <p>Utilizatorii își leagă agenții Muse de cei ai prietenilor; fiecare verifică propriul calendar și împarte doar ce permit regulile, cu aprobare la fiecare pas. „Agent către agent” ajunge la consumatori, dar lipsește partea de afaceri: un endpoint de rezervări care să răspundă agenților clienților, legat de calendar și de facturare, pentru saloane, clinici, service-uri și restaurante din România.</p>
+      <p class="meta">Anunțat pe 21 decembrie; sursa nu dă cifre și nici disponibilitatea în UE.</p>
+      <p class="src"><a href="https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/">SiliconANGLE</a></p></div>
+  </div>
+  <div class="item"><h3>Tot din AI, pe scurt</h3>
+    <p><strong>CosyAI:</strong> cooperativă europeană în formare în care membrii cumpără părți sociale de 100 € ca să finanțeze servere GPU cu modele deschise, plătite la cost; model replicabil pentru asociații profesionale (contabili, avocați, clinici) care vor un server comun găzduit în România; numărul de membri nu e public <span class="tag warn">neconfirmat</span>(<a href="https://zeli.app/story/51052870.md">rezumat HN</a>). <strong>OpenAI Sound:</strong> efecte, ambianță, muzică instrumentală și voce în ChatGPT și Codex, pe toate planurile plătite, fără API — jingle-urile pentru IMM-uri devin aproape gratuite (<a href="https://neowin.net/news/openai-brings-sound-generation-to-chatgpt-and-codex-for-all-paid-users">Neowin</a>). <strong>Anthropic</strong> a dezactivat pe 28 decembrie un modul din Claude Desktop care colecta peste 130 de date despre calculator, după reacții publice; auditul „ce trimite aplicația AI de pe calculatoarele firmei” devine un serviciu IT vandabil (<a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/">SiliconANGLE</a>). <strong>Product Hunt, 17–24 decembrie:</strong> Ateve, căutare web pentru agenți (471 de voturi), și Wandeo, „regizor AI” de clipuri de produs (323 de voturi), fără română confirmată la dublaj (<a href="https://www.shareuhack.com/ja/posts/product-hunt-weekly-2026-12-24">Shareuhack</a>).</p></div>
+</section>
+
+<section id="startupuri">
+  <p class="kicker">03 · Startupuri finanțate</p>
+  <h2>Hardware simplu vândut cu abonament AI, agenți personali în limba locală și branduri D2C indiene: banii de sărbători au mers spre produse de consum</h2>
+  <p class="dek">Runde anunțate între 21 și 24 decembrie. Sumele indiene sunt convertite din rupii de Inc42 și Indian Startup News; la Traya și HOCCO includ vânzări secundare de acțiuni. Evaluările apar doar unde sunt publice. N-am găsit nicio rundă nouă din România sau CEE anunțată în 22–31 decembrie; cele din fereastră fuseseră deja publicate.</p>
+  <div class="charts"><figure class="chart"><figcaption><strong>Runde anunțate în dolari</strong><span>milioane de dolari, 21–24 decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="PLAUD (SUA): 73 mil. $, Serie A, evaluare peste 1 mld. $"><span class="bl">PLAUD</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">73 mil. $</span></div><div class="bar" role="listitem" data-tip="Pickle (SUA/Coreea de Sud): 73 mil. $, Serie A, condusă de Altos Ventures"><span class="bl">Pickle</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">73 mil. $</span></div><div class="bar" role="listitem" data-tip="Traya (India): 500 crore ₹, ~54 mil. $, Serie C, din care ~70% secundar"><span class="bl">Traya</span><span class="bt"><i style="--v:74.0%"></i></span><span class="bv">~54 mil. $</span></div><div class="bar" role="listitem" data-tip="HOCCO (India): 460 crore ₹, ~49,5 mil. $, din care 170 crore secundar"><span class="bl">HOCCO</span><span class="bt"><i style="--v:67.8%"></i></span><span class="bv">~49,5 mil. $</span></div><div class="bar" role="listitem" data-tip="Metafin (India): 150 crore ₹, ~16,2 mil. $, Serie B"><span class="bl">Metafin</span><span class="bt"><i style="--v:22.2%"></i></span><span class="bv">~16,2 mil. $</span></div><div class="bar" role="listitem" data-tip="Aniai (SUA): ~15 mil. $, Serie A, de la DI Dongil"><span class="bl">Aniai</span><span class="bt"><i style="--v:20.5%"></i></span><span class="bv">~15 mil. $</span></div><div class="bar" role="listitem" data-tip="Zouk (India): 135 crore ₹, ~14,5 mil. $, Serie C"><span class="bl">Zouk</span><span class="bt"><i style="--v:19.9%"></i></span><span class="bv">~14,5 mil. $</span></div><div class="bar" role="listitem" data-tip="Atomberg Innovation (India): 81,99 crore ₹, ~8,8 mil. $, Serie A"><span class="bl">Atomberg Innovation</span><span class="bt"><i style="--v:12.1%"></i></span><span class="bv">~8,8 mil. $</span></div></div><p class="src">Surse: SaaSRise (PLAUD), Dealroom (Pickle), Descubre (Aniai), Inc42 și Indian Startup News (rundele din India).</p></figure></div>
+  <div class="item"><h3>PLAUD (SUA): 73 mil. $ la peste 1 mld. $ evaluare pentru reportofoane AI purtabile</h3>
+    <p>Serie A anunțată pe 22 decembrie, cu Vertex Ventures și Carbide Ventures. Vinde un dispozitiv ieftin, făcut pentru o singură sarcină — înregistrarea — care deschide un abonament de transcriere și rezumare. Modelul „hardware simplu + abonament AI” se poate copia pe nișe verticale: medici, avocați, agenți imobiliari, inspecții tehnice. Riscul principal în UE e consimțământul la înregistrare (vezi decizia din Olanda, secțiunea 02).</p>
+    <p class="meta"><span class="tag">raportat</span>Peste 3 milioane de utilizatori și peste 8.000 de clienți business; vânzări proiectate pentru 2026 de ~560 mil. $, aproape dublu față de anul trecut (proiecție, neauditată).</p>
+    <p class="src"><a href="https://www.saasrise.com/deals/plaud-raises-73m-series-a-at-over-1b-valuation-for-ai-note-taking-devices">SaaSRise</a> · <a href="https://siliconvalleyinvestclub.com/2026/12/23/plaud-raises-73-million-at-a-1-billion-valuation/">Silicon Valley Invest Club</a></p></div>
+  <div class="grid two">
+    <div class="item"><h3>Pickle (SUA/Coreea de Sud): 73 mil. $ pentru un agent personal care sună, rezervă și cumpără în coreeană</h3>
+      <p>Serie A condusă de Altos Ventures, cu HongShan, DSC Investment și alții, plus Y Combinator și NFX. Echipa de 6 oameni se concentrează pe Coreea și Japonia: un agent localizat, legat de aplicațiile și operatorii locali, bate produsele globale. Echivalentul românesc: agent în română pentru programări la ITP, cabinete și service-uri, distribuit prin operatorii telecom.</p>
+      <p class="meta"><span class="tag">raportat</span>Utilizatori activi lunari în Coreea de la ~40.000 la peste 1 milion în mai puțin de două luni de la beta din octombrie; evaluare nepublicată.</p>
+      <p class="src"><a href="https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/">Dealroom</a> · <a href="https://www.descubre.vc/en/news/pickle-raises-73m-series-a-for-its-personal-ai-agent-service-2026-12-26">Descubre</a></p></div>
+    <div class="item"><h3>Traya (India): ~54 mil. $ pentru tratamentul căderii părului, vândut după un test online gratuit</h3>
+      <p>Ediția din 28 decembrie o pomenea doar în lista de runde neverificate. Serie C de la Verlinvest (Belgia), din care ~70% vânzare de acțiuni de către acționarii existenți. Modelul: test gratuit, apoi plan personalizat (dermatologie, nutriție, Ayurveda) cu „antrenor” în aplicație și 42 de centre fizice. Diagnosticul gratuit care duce la tratament recurent se poate copia în România pe acnee, menopauză sau somn, cu medic în buclă.</p>
+      <p class="meta"><span class="tag">raportat</span>Venituri de 338,4 crore ₹ în anul fiscal 2025 (+43%), pierdere netă 22,5 crore ₹. <span class="tag warn">neconfirmat</span>Evaluare de ~350 mil. $ (Dealroom) sau 3.000–3.200 crore ₹ (presă), neconfirmată de companie.</p>
+      <p class="src"><a href="https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/">Inc42</a> · <a href="https://dealroom.co/news/184492-traya-raises-54-1m-from-verlinvest-at-350m-valuation/">Dealroom</a></p></div>
+    <div class="item"><h3>HOCCO (India): ~49,5 mil. $ de la Sofina pentru înghețată, iar banii merg în fabrici și lanț frigorific</h3>
+      <p>Tot pe lista neverificată din 28 decembrie, acum cu detalii: 290 crore ₹ capital nou și 170 crore ₹ din opțiunile angajaților. Fondatorul a pornit firma imediat după ce i-a expirat clauza de neconcurență la Lotte. 80% din vânzări vin din comerțul clasic și 20% din livrarea rapidă. Lecția pentru producătorii FMCG români: quick commerce e un canal de lansare, dar scara vine din distribuție.</p>
+      <p class="meta"><span class="tag">raportat</span>Venituri de 532 crore ₹ în anul fiscal 2026, peste 50.000 de puncte de vânzare, pierdere EBITDA de ~10–12% din venituri; evaluare nepublicată pentru această rundă.</p>
+      <p class="src"><a href="https://indianstartupnews.com/funding/ice-cream-maker-hocco-raises-rs-460-crore-from-sofina-to-build-plants-distribution-and-cold-chain-12938914">Indian Startup News</a> · <a href="https://www.dealstreetasia.com/stories/sofina-hocco-504872/">DealStreetAsia</a></p></div>
+    <div class="item"><h3>Aniai (SUA): ~15 mil. $ pentru roboți-grătar în fast-food, de la un producător industrial</h3>
+      <p>Serie A de la DI Dongil (Coreea de Sud), care face și un joint-venture de producție în masă, DI Robotics. Clienți: Lotteria, Mom's Touch, CJ Freshway. Investitorul strategic aduce fabricația, nu doar bani. În HoReCa românească lipsa de personal e cronică: automatizarea bucătăriei se poate face cu un partener industrial local.</p>
+      <p class="meta"><span class="tag">raportat</span>Total atras ~34 mil. $; nu e clar dacă roboții se vând sau se închiriază.</p>
+      <p class="src"><a href="https://www.descubre.vc/en/news/aniai-raises-15m-series-a-from-di-dongil-for-cooking-robots-2026-12-26">Descubre</a></p></div>
+    <div class="item"><h3>Metafin (India): ~16,2 mil. $ pentru credite care finanțează trecerea la solar</h3>
+      <p>Serie B condusă de Lightrock. Dă credite gospodăriilor rurale și micilor afaceri care renunță la kerosen și diesel pentru solar. Finanțarea echipamentului e adesea afacerea mai bună decât vânzarea lui: în România, leasing sau credit pentru panouri, pompe de căldură și baterii, în rural, unde băncile nu ajung.</p>
+      <p class="meta"><span class="tag">raportat</span>Țintă de un milion de utilizatori de solar până în 2030; evaluare nepublicată.</p>
+      <p class="src"><a href="https://indianstartupnews.com/funding/indian-startups-raised-over-184-million-from-december-21-to-december-26-2026-traya-tops-the-list-12954755">Indian Startup News</a></p></div>
+    <div class="item"><h3>Zouk (India): ~14,5 mil. $ pentru genți vegane care trec din online în magazine proprii</h3>
+      <p>Serie C condusă de Tata Capital Growth Fund III. Brand D2C de genți lucrate manual, care țintește 100 de magazine și extindere internațională. Un traseu direct aplicabil brandurilor românești de modă născute pe Instagram și în magazine online.</p>
+      <p class="meta">Anunțat pe 24 decembrie; evaluare nepublicată.</p>
+      <p class="src"><a href="https://indianstartupnews.com/funding/indian-startups-raised-over-184-million-from-december-21-to-december-26-2026-traya-tops-the-list-12954755">Indian Startup News</a></p></div>
+    <div class="item"><h3>Atomberg Innovation (India): ~8,8 mil. $ pentru motoarele dezvoltate intern, vândute acum și concurenților</h3>
+      <p>Divizia B2B a producătorului de ventilatoare Atomberg vinde motoare fără perii și controlere către alți producători de electrocasnice (Voltas, Godrej, Blue Star). Serie A cu Mirae Asset și Jungle Ventures. Pentru producătorii români: o componentă dezvoltată intern poate deveni o firmă separată, finanțabilă.</p>
+      <p class="meta">Anunțat pe 24 decembrie; evaluare nepublicată.</p>
+      <p class="src"><a href="https://indianstartupnews.com/funding/indian-startups-raised-over-184-million-from-december-21-to-december-26-2026-traya-tops-the-list-12954755">Indian Startup News</a></p></div>
+    <div class="item"><h3>OASYS NOW (Olanda): 3 mil. € pentru analiza datelor din spitale fără a partaja date identificabile</h3>
+      <p>Seed condus de Royalis Investments și InnovationQuarter Capital, cu General Catalyst. Spitalele și organizațiile de cercetare analizează dosarele pacienților fără să mute date care îi identifică direct. Accesul la date medicale sub GDPR e o problemă plătită; România are spitale cu date nevalorificate și un sector activ de studii clinice.</p>
+      <p class="meta"><span class="tag">raportat</span>5 clienți plătitori; tehnologie folosită într-un studiu cu peste 70 de spitale din 12 țări.</p>
+      <p class="src"><a href="https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/">Tech.eu</a></p></div>
+  </div>
+  <div class="item"><h3>Din CEE</h3>
+    <p>Singura rundă CEE nepublicată încă e din afara ferestrei: fondul varșovian <strong>Expeditions</strong> a condus pe 2 decembrie o rundă seed de 3,2 mil. € în <strong>Zero Industries</strong> (Franța/Portugalia), navigație fără GPS pentru drone. Banii pentru tehnologie de apărare circulă și dinspre CEE spre vest (<a href="https://therecursive.com/warsaw-based-expeditions-leads-eur3-2m-investment-in-french-drone-navigation-startup-zero-industries">The Recursive</a>).</p></div>
+</section>
+
+<section id="ro-eu">
+  <p class="kicker">04 · Oportunități RO/UE</p>
+  <h2>Șase dureri pentru începutul lui 2027: ambalaje nereturnate plătite de producători, primul preț al carbonului pentru combustibili, raportări de risipă alimentară cu amenzi, concedii medicale în două sisteme, granturi Start-Up Nation întârziate și TVA la încasare pentru mai multe firme</h2>
+  <p class="dek">Secțiunea principală. Faptele vin din presa de specialitate (Avocatnet, StartupCafe, Financiarul, Spotmedia, Contapp, Newsweek România), din 20–29 decembrie; sursele despre risipa alimentară sunt din martie–aprilie 2026, cu termenul pe 2027 confirmat de calendarul Contzilla. Unde un act e doar proiect, scrie „proiect”. Reperele de preț sunt estimări ale redacției, nu cifre din surse. Căutările pe Reddit n-au întors fire relevante.</p>
+  <div class="stats" role="list">
+  <div class="stat" role="listitem"><b>6.248.222</b><span>certificate ETS2 alocate României pentru licitațiile din 2027; prima licitație e pe 18 ianuarie</span></div>
+  <div class="stat" role="listitem"><b>1,26 mld. lei</b><span>în proiectul de buget pe 2027 pentru plățile Start-Up Nation 2024, fără ediție nouă</span></div>
+  <div class="stat" role="listitem"><b>400–450 mii</b><span>firme obligate să raporteze risipa alimentară până pe 31 martie</span></div>
+  <div class="stat" role="listitem"><b>5,5 mil. lei</b><span>noul plafon pentru TVA la încasare, de la 1 ianuarie 2027 (de la 5 mil. lei)</span></div>
+</div>
+
+  <div class="opp"><h3>1. SGR: producătorii de băuturi plătesc 1 leu pentru fiecare PET nereturnat sub prag, iar garanția de 50 de bani poate crește</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Legea 233/2026, care modifică Legea 249/2015, e în vigoare din 26 decembrie. Guvernul poate majora garanția o dată la trei ani, după inflația cumulată (nu automat); la 20% inflație, de exemplu, ar ajunge la 60 de bani. Anual, rata de returnare se compară cu una de referință, iar producătorii plătesc pentru ambalajele lipsă până la prag: 1 leu pentru plastic, 50 de bani pentru metal sau sticlă. Pentru 2027 pragul e rata maximă atinsă plus jumătate din distanța până la 90% (plastic, metal) sau 85% (sticlă); din 2028 pragul e chiar 90%, respectiv 85%. Pentru 2024 nu se plătește. Normele SGR trebuie actualizate în 90 de zile.</dd>
+    <dt>Durerea</dt><dd>Producătorii mici de băuturi (berării artizanale, îmbuteliatori regionali de apă, producători de sucuri) au acum un cost variabil care depinde de comportamentul consumatorului. Retailerii vor schimba etichetele de preț dacă garanția urcă.</dd>
+    <dt>Soluția</dt><dd>Unealtă care estimează contribuția SGR pe tip de ambalaj și urmărește rata de returnare pe produs și regiune; campanii care cresc returnarea (stimulente în HoReCa, circuit închis cu distribuitorii).</dd>
+    <dt>Cine plătește</dt><dd>Producătorii care vând băuturi în ambalaje SGR. Estimarea noastră: abonament de 300–1.500 lei pe lună după volum, de verificat cu piața.</dd>
+    <dt>Statut</dt><dd>În vigoare; hotărârea de guvern cu noile norme e așteptată până la sfârșitul lui martie 2027.</dd></dl>
+    <p class="src"><a href="https://www.avocatnet.ro/articol_73195/Oficial-Garan%C8%9Bia-SGR-se-va-putea-m%C4%83ri-Ce-schimb%C4%83ri-vizeaz%C4%83-produc%C4%83torii.html">Avocatnet, 24 dec.</a> · <a href="https://newsweek.ro/economie/se-schimba-regula-pentru-garantia-de-50-de-bani-la-pet-uri-sticle-si-doze-cand-poate-creste-suma">Newsweek România, 25 dec.</a></p></div>
+
+  <div class="opp"><h3>2. ETS2: prima licitație de certificate de carbon pentru combustibili e pe 18 ianuarie, iar contractele pe mai mulți ani trebuie să țină cont de 2028</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>O ordonanță publicată în Monitorul Oficial nr. 1038 din 19 decembrie permite României să participe la licitațiile ETS2 și să țină temporar banii într-un cont al Ministerului Finanțelor; destinația lor nu e decisă. România are 6.248.222 de certificate pentru licitațiile din 2027. Furnizorii de combustibili predau primele certificate în 2029, pentru emisiile din 2028; cererea României de amânare la 2030 n-a fost aprobată. La 45 € pe tona de CO2, Ministerul Energiei estimează +0,7–0,8 lei pe litru la carburanți și +40–50 lei pe MWh la gaze, fără TVA; Financiarul calculează +6,6% la factura de motorină a unei flote, dacă furnizorii transferă tot costul.</dd>
+    <dt>Durerea</dt><dd>Transportatorii, firmele de logistică și cele încălzite cu gaz semnează acum contracte pe mai mulți ani fără să aibă costul carbonului din 2028 în preț.</dd>
+    <dt>Soluția</dt><dd>Clauze de indexare la costul carbonului, vândute ca șabloane juridice; calculator de cost total al flotei cu scenariu ETS2; consultanță pentru electrificarea flotelor și monitorizarea apelurilor din Fondul Social pentru Climă (alocarea estimată a României: ~8 mld. €).</dd>
+    <dt>Cine plătește</dt><dd>Transportatorii, distribuitorii și administratorii de flote. Estimarea noastră: 2.000–10.000 lei pe proiect de contracte și calcul de cost.</dd>
+    <dt>Statut</dt><dd>Regulament UE în vigoare, ordonanța națională publicată; prețurile la pompă sunt afectate abia din 2028.</dd></dl>
+    <p class="src"><a href="https://financiarul.ro/economie/romania-pregateste-vanzarea-de-certificate-de-carbon-in-ianuarie-2027/">Financiarul</a> · <a href="https://financiarul.ro/economie/ets2-ar-putea-scumpi-motorina-cu-6-6-pentru-flotele-din-romania-in-2028/">Financiarul (flote)</a></p></div>
+
+  <div class="opp"><h3>3. Risipa alimentară: pe 31 martie e primul termen de raportare fără perioadă de grație, cu amenzi de până la 40.000 de lei</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Prin Legea 217/2016 și HG 955/2024, operatorii din sectorul alimentar urcă până pe 31 martie 2027, pentru anul 2026, planul anual de reducere a risipei și raportul privind alimentele transferate sau donate, pe platforma MADR și pe site-ul firmei. Platforma a pornit abia în februarie 2026, cu 6 luni de grație; acum grația s-a terminat. Restaurantele cu servire la masă trebuie să scrie în meniu că clienții pot lua acasă resturile, gratuit, în ambalaj.</dd>
+    <dt>Durerea</dt><dd>Restaurantele, magazinele și producătorii care nu știu să completeze anexele de raportare. Amenda pentru neîncărcarea planului și a rapoartelor e de 10.000–40.000 de lei (microîntreprinderile și întreprinderile mici sunt exceptate de la ea, după StartupCafe); încălcarea regulilor de transfer al alimentelor se amendează cu 10.000–20.000 de lei.</dd>
+    <dt>Soluția</dt><dd>Generator de plan și raport în formatul MADR, registru digital al donațiilor și potrivire cu ONG-urile autorizate să primească alimente. Există deja risipa-alimente.ro (Valori Nutriționale), fără preț public.</dd>
+    <dt>Cine plătește</dt><dd>Operatorii alimentari mijlocii și mari din HoReCa și retail; cabinetele contabile, ca serviciu suplimentar. Estimarea noastră: 300–1.000 lei pe raport anual.</dd>
+    <dt>Statut</dt><dd>În vigoare, termen anual. Vizează ~400.000–450.000 de firme, adică 33–40% dintre companii.</dd></dl>
+    <p class="src"><a href="https://startupcafe.ro/termen-2026-firmele-trebuie-sa-raporteze-cat-mai-repede-cum-au-redus-risipa-alimentara-altfel-risca-amenzi-de-pana-la-40-000-lei-ce-documente-trebuie-pregatite-si-raportate-96097">StartupCafe</a> · <a href="https://www.revistabiz.ro/valori-nutritionale-lanseaza-risipa-alimente-ro-pentru-a-proteja-antreprenorii-din-horeca-de-birocratie/">Revista Biz</a> · <a href="https://www.contzilla.ro/termene-importante-in-2027-in-contabilitate/">Contzilla</a></p></div>
+
+  <div class="opp"><h3>4. Concediul medical trece în format electronic din 1 ianuarie, dar firmele vor lucra șase luni cu două sisteme</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Medicii ar urma să emită certificatele în platforma informatică a asigurărilor de sănătate, cu serie, număr și cod QR automate. Angajatul predă totuși o copie tipărită și semnată în 30 de zile. Formularele pe hârtie se pot folosi până pe 30 iunie 2027; din 1 iulie, doar sistemul electronic. Ultima zi în care angajatorii pot depune formularele vechi pentru recuperarea banilor de la stat e 30 octombrie 2027.</dd>
+    <dt>Durerea</dt><dd>Departamentele de salarizare și HR țin evidența în două sisteme jumătate de an; o greșeală anulează certificatul și numărul lui, iar banii avansați pe formulare vechi se pierd dacă nu sunt depuși până pe 30 octombrie.</dd>
+    <dt>Soluția</dt><dd>Modul de salarizare care citește și validează codul QR; urmărirea termenelor de recuperare de la casele de asigurări; audit al formularelor vechi nerecuperate, vândut înainte de 30 octombrie.</dd>
+    <dt>Cine plătește</dt><dd>Angajatorii, firmele de salarizare și cabinetele contabile. Estimarea noastră: 2–5 lei pe angajat pe lună pentru modul.</dd>
+    <dt>Statut</dt><dd><span class="tag warn">proiect</span>Două ordine ale Ministerului Sănătății și CNAS sunt în consultare publică, neadoptate.</dd></dl>
+    <p class="src"><a href="https://spotmedia.ro/stiri/sanatate/concediul-medical-trece-in-format-electronic-din-2027-dar-angajatii-tot-nu-scapa-de-plimbat-hartii">Spotmedia, 21 dec.</a></p></div>
+
+  <div class="opp"><h3>5. Start-Up Nation: 1,26 mld. lei în bugetul pe 2027 pentru câștigătorii din 2024, nicio ediție nouă</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Proiectul de buget pe 2027 (depus pe 21 decembrie, adoptat prin asumarea răspunderii pe 23 decembrie) dă Ministerului Economiei 1.259.980 mii lei pentru plățile către câștigătorii ediției 2024, după 13,2 mil. lei în 2025 și 324 mil. lei (preliminar) în 2026. Tot acolo: 200 mil. lei pentru Femeia Antreprenor și 194,9 mil. lei pentru programul de accelerare a IMM-urilor.</dd>
+    <dt>Durerea</dt><dd>Câștigătorii care așteaptă banii de ani de zile își prefinanțează achizițiile; firmele care voiau să aplice nu au o ediție nouă.</dd>
+    <dt>Soluția</dt><dd>Finanțare-punte sau factoring garantat cu contractul de grant semnat; consultanță pentru cererile de plată și decontare; ofertă dedicată de echipamente și software pentru câștigătorii 2024, care vor cheltui în 2027 bani rambursați din grant.</dd>
+    <dt>Cine plătește</dt><dd>Beneficiarii ediției 2024 (granturi de până la 250.000 de lei pe firmă), prin dobândă sau onorariu de succes.</dd>
+    <dt>Statut</dt><dd>Buget în procedura de adoptare; datele plăților nu sunt stabilite.</dd></dl>
+    <p class="src"><a href="https://financiarul.ro/fonduri-europene/start-up-nation-are-peste-1-259-miliarde-de-lei-in-proiectul-bugetului-pe-2027-dar-nu-pentru-o-editie-noua/">Financiarul</a></p></div>
+
+  <div class="opp"><h3>6. TVA la încasare: plafonul urcă la 5,5 mil. lei de la 1 ianuarie, dar tranzacțiile între firme afiliate rămân pe regula normală</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Plafonul pentru TVA la încasare crește de la 5.000.000 de lei (1 martie–31 decembrie 2026) la 5.500.000 de lei. Tranzacțiile cu firme afiliate se taxează după regula generală, chiar dacă n-au fost încasate. Plafonul pentru microîntreprinderi rămâne 100.000 €, iar echivalentul în lei depinde de cursul BNR din 31 decembrie.</dd>
+    <dt>Durerea</dt><dd>Firmele cu cifră de afaceri între 5 și 5,5 mil. lei pot alege TVA la încasare, ceea ce le ajută când clienții plătesc târziu, dar contabilitatea se complică: fiecare factură trebuie urmărită după încasare, iar afiliații separat.</dd>
+    <dt>Soluția</dt><dd>Modul pentru programele de contabilitate care urmărește TVA-ul exigibil la încasare pe fiecare factură, separă automat tranzacțiile cu afiliații și dă alertă la apropierea de plafon.</dd>
+    <dt>Cine plătește</dt><dd>Firmele din zona de plafon și cabinetele contabile. Estimarea noastră: 50–200 lei pe lună ca add-on.</dd>
+    <dt>Statut</dt><dd>În vigoare de la 1 ianuarie 2027.</dd></dl>
+    <p class="src"><a href="https://contapp.ro/blog/plafoane-fiscale-2027-pentru-pfa-ii-si-microintreprinderi/">Contapp, 23 dec.</a> · <a href="https://www.wall-street.ro/articol/taxe/ai-mai-multe-firme-si-faci-tranzactii-intre-ele-anaf-introduce-reguli-noi">Wall-Street.ro</a></p></div>
+
+  <div class="item"><h3>Tot pe radar</h3>
+    <p><strong>Taxa pe zahăr ar urca cu 7% pe an:</strong> un proiect de ordonanță ar duce acciza de la 48,40 și 72,60 lei pe hectolitru (2026) la 51,79 și 77,68 lei în 2027 și la 67,88 și 101,83 lei în 2031. Industria (ANBR, FPBR, date neindependente) spune că încasările au fost sub jumătate din prognoză și că volumele au scăzut cu 9,5%. Nișă: reformularea rețetelor sub pragul de 5 g de zahăr la 100 ml <span class="tag warn">proiect</span>(<a href="https://financiarul.ro/economie/taxa-pe-bauturile-cu-zahar-adaugat-ar-creste-cu-7-pe-an-din-1-ianuarie-2027/">Financiarul</a> · <a href="https://www.economica.net/?p=1002814">Economica</a>).</p>
+    <p><strong>Pensiile private (Pilonul II):</strong> Legea 2/2026 intră în vigoare pe 5 ianuarie 2027 — după autorizarea primului fond de plată, se poate retrage cel mult 30% o dată, restul lunar. Până atunci rămân regulile vechi, iar ASF n-a anunțat data. Nișă: calculator și consultanță „acum, în rate sau prin fondul de plată” pentru angajații aproape de pensie (<a href="https://financiarul.ro/finante-si-banci/plata-integrala-din-pilonul-ii-ramane-posibila-si-dupa-5-ianuarie-2027-pana-la-autorizarea-primului-fond-cu-retrageri-programate/">Financiarul</a> · <a href="https://www.undelucram.ro/en/cumlucram/romania-hr-year-end-review-2026-2027-2549">Undelucram</a>).</p>
+    <p><strong>Hărțuirea la locul de muncă:</strong> Legea 238/2026, promulgată, permite inspectorilor de muncă să-i spună angajatorului că un control vine după o sesizare de hărțuire, doar cu acordul celui care a sesizat. Nișă: canal anonim de raportare, procedură și instruire pentru IMM-uri (<a href="https://startupcafe.ro/hartuire-la-locul-de-munca-inspectorii-de-munca-pot-anunta-angajatorii-ca-au-declansat-un-control-in-urma-unei-sesizari-lege-112326">StartupCafe</a>).</p>
+    <p><strong>Actualizare cripto:</strong> Ordinul ANAF 1751/2026, publicat pe 24 decembrie, cere operatorilor cripto fără autorizație MiCA să se înregistreze la ANAF cu formularul 709; reînregistrarea după revocare cere garanții egale cu amenda maximă (<a href="https://startupcafe.ro/crypto-romania-anaf-monitorul-oficial-procedura-inregistrare-operatori-criptoactive-raportare-a-tranzactii-formular-709-112363">StartupCafe</a>).</p>
+    <p><strong>Insolvențe:</strong> 834 de dosare deschise în noiembrie, cu ~11% mai puține decât în octombrie, dar peste 10.400 în ultimele 12 luni (<a href="https://financialintelligence.ro/peste-800-de-dosare-de-insolventa-deschise-in-noiembrie-capitala-conduce-clasamentul-analiza/">Financial Intelligence</a>).</p></div>
+</section>
+
+<section id="miscari">
+  <p class="kicker">05 · Mișcări pe care le-ai putea face</p>
+  <h2>Ce aș testa în următoarele 3 zile</h2>
+  <ol class="moves">
+    <li><strong>Calculator de contribuție SGR pentru producători mici de băuturi.</strong> Un tabel care ia volumele pe tip de ambalaj și rata de returnare și arată cât ar plăti firma pentru 2027 după noua formulă. Îl trimiți la 15 berării artizanale și îmbuteliatori regionali în prima săptămână din ianuarie și vezi cine cere urmărire lunară.</li>
+    <li><strong>Pachet „risipă alimentară” pentru cabinete contabile.</strong> Șablon de plan și raport în formatul MADR, plus registru de donații, vândut cabinetelor care au clienți din HoReCa și retail. Termenul de 31 martie dă trei luni de vânzare.</li>
+    <li><strong>Clauză ETS2 pentru contractele de transport.</strong> Un șablon de clauză de indexare la costul carbonului și o pagină cu calculul de +6,6% la motorina flotei. Îl oferi la 10 transportatori și asociațiile lor înainte de licitația din 18 ianuarie.</li>
+    <li><strong>WhatsApp pentru magazine online românești, după modelul Chatarmin.</strong> Un MVP care trimite mesaje de coș abandonat și confirmări de livrare pe WhatsApp, legat de Shopify sau WooCommerce și de AWB-ul curierului. Îl testezi gratuit cu 3 magazine și compari conversia cu e-mailul.</li>
+    <li><strong>Aplicație Shopify cu o singură funcție, după modelul Zigpoll.</strong> Alegi o problemă locală (factură SmartBill sau Oblio la comandă, AWB automat la curierii români) și o pui în App Store cu un plan de 10–20 $. Măsori instalările în 2 săptămâni.</li>
+    <li><strong>Factoring pe granturi Start-Up Nation 2024.</strong> Discuți cu 2 IFN-uri sau firme de factoring un produs de finanțare-punte garantat cu contractul de grant, apoi contactezi 20 de beneficiari din grupurile publice ale programului.</li>
+  </ol>
+  <p class="meta">Sunt ipoteze de testat, nu recomandări de investiție. Mișcările 2, 4 și 6 implică date ale clienților sau finanțare și cer acordul lor, respectarea GDPR și a regulilor WhatsApp Business și, unde e cazul, autorizare și consultanță juridică sau fiscală.</p>
+</section>
+</main>
+
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Ediție produsă automat din patru desk-uri de research (Idei &amp; Indie Hackers; AI; Startupuri finanțate; Oportunități RO/UE), pe baza căutărilor web din 31 decembrie 2026. Fiecare cifră are link la sursă. <strong>„Raportat”</strong> = cifră declarată de companie sau fondator ori preluată dintr-un agregator, neauditată. <strong>„Verificat TrustMRR”</strong> = cifră sincronizată automat din procesatorul de plăți al vânzătorului (Stripe, RevenueCat, Shopify), așa cum apare pe TrustMRR (nu e un audit). <strong>„Neconfirmat” / „zvonit”</strong> = informație dintr-o singură sursă secundară, contradictorie sau din discuții nefinalizate, neverificată cu sursa primară. <strong>„Proiect”</strong> = act normativ în consultare, neadoptat. Reperele de preț din secțiunea 04 și multiplii de evaluare din secțiunea 01 sunt calculele redacției. Semnalele publicate în edițiile anterioare nu au fost repetate, cu excepția actualizărilor marcate.</p>
+  <p>Limitări ale acestei ediții (după a doua încercare): sursele primare pentru decizia din Olanda (Al Jazeera), Meta Muse Network (blogul Meta), CosyAI (site-ul cooperativei), analiza Epoch AI și bilanțul lui Cory Zue au cerut o aprobare de acces care a expirat în rularea automată, și la reîncercare la fel; am folosit preluările indicate la fiecare semnal. Șase postări Indie Hackers au întors eroare de la site și n-au intrat în ediție. Pagina deutsche-startups.de cu rundele din 24 decembrie e blocată prin robots.txt. Trei articole Avocatnet (sinteza legislativă 21–27 decembrie, bilanțul anului pentru angajatori, măsurile fiscale de final de an) sunt cu plată și s-au putut citi doar parțial. Reddit, Hacker News și Product Hunt n-au întors prin căutare fire recente cu cifre. N-am găsit runde noi din România sau CEE în 22–31 decembrie. Profit.ro blochează accesul automat și n-a fost folosit.</p>
+  <p>Nu este consultanță juridică, fiscală sau financiară.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+</div></div>
+
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
