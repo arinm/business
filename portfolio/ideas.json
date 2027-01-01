@@ -2,15 +2,15 @@
   {
     "slug": "menu-change-receipt-ro",
     "title": "Menu Change Receipt RO",
-    "score": 58,
-    "status": "Primul test manual Radar, fără avans confirmat",
+    "score": 55,
+    "status": "Semnal · primul test manual, avans și caz nedocumentate",
     "buyer": "Catering sau operator HoReCa cu meniu distribuit în mai multe canale.",
     "problem": "Versiunile PDF, QR, POS și print pot diverge după o modificare aprobată.",
     "wedge": "Fișă de distribuție pentru trei canale, cu aprobarea operatorului și dovada aplicării. Fără evaluarea ingredientelor, alergenilor sau conformității.",
     "test": "590 lei pilot, ipoteză, ofertă la 12 operatori.",
-    "gate": "149 lei avans, exemplu redactat de divergență și responsabil desemnat de același client.",
+    "gate": "Până la 2 ianuarie 2027, ora 09:25 (48 h de la publicarea Radar): avans de 149 lei, o divergență redactată și un responsabil de aprobare, toate de la același operator.",
     "risk": "Apicbase, meez, Menutech și instrumentele locale rezolvă o parte din flux; șabloanele interne pot fi suficiente.",
-    "next": "Validează manual înainte de cod.",
+    "next": "Testează o schimbare deja aprobată înainte de dezvoltare.",
     "tags": [
       "meniuri",
       "catering",
@@ -21,9 +21,10 @@
       "catering",
       "versiuni"
     ],
-    "scoreDate": "2026-12-31",
-    "lastCommitteeReview": null,
+    "scoreDate": "2027-01-01",
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html"
     ]
   },
@@ -31,7 +32,7 @@
     "slug": "expo-load-in-brief-ro",
     "title": "Expo Load-In Brief RO",
     "score": 54,
-    "status": "Watch · numai caz plătit",
+    "status": "Watch · fără organizator plătitor sau listă autorizată",
     "buyer": "Organizator independent de târg.",
     "problem": "Intervalele de descărcare și confirmările pot fi dispersate.",
     "wedge": "Fișă print/QR cu interval confirmat de operator și listă internă, fără rutare, pază sau control automat.",
@@ -50,8 +51,9 @@
       "descărcare"
     ],
     "scoreDate": "2026-12-31",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html"
     ]
   },
@@ -59,7 +61,7 @@
     "slug": "lesson-makeup-pass-ro",
     "title": "Lesson Makeup Pass RO",
     "score": 46,
-    "status": "Watch · fără dovadă de plată",
+    "status": "Watch · fără club plătitor și locuri verificate",
     "buyer": "Club de înot sau de activități cu ședințe plătite și posibilitate de recuperare.",
     "problem": "Personalul verifică disponibilitatea și regulile pentru ședințele ratate.",
     "wedge": "Confirmare administrativă aprobată de club, fără profiluri de copii ori reguli inventate.",
@@ -78,8 +80,9 @@
       "sport"
     ],
     "scoreDate": "2026-12-31",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html"
     ]
   },
@@ -87,7 +90,7 @@
     "slug": "nursery-offer-release-ro",
     "title": "Nursery Offer Release RO",
     "score": 40,
-    "status": "Respins generic",
+    "status": "Closed · flux de admitere acoperit de suite existente",
     "buyer": "Creșă privată cu propriul proces de înscriere.",
     "problem": "Confirmarea sau eliberarea locurilor poate folosi canale separate.",
     "wedge": "Bitacora deciziei luate de personal, fără selecție automată sau liste publice.",
@@ -106,8 +109,9 @@
       "educație"
     ],
     "scoreDate": "2026-12-31",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html"
     ]
   },
@@ -115,7 +119,7 @@
     "slug": "waste-change-card-ro",
     "title": "Waste Change Card RO",
     "score": 38,
-    "status": "Respins generic",
+    "status": "Closed · canale existente, cumpărător nedovedit",
     "buyer": "Asociație sau operator care comunică un calendar deja aprobat.",
     "problem": "O zi de colectare se poate muta după publicarea calendarului.",
     "wedge": "Card factual cu link la anunțul oficial și data, fără estimări.",
@@ -134,8 +138,9 @@
       "calendar"
     ],
     "scoreDate": "2026-12-31",
-    "lastCommitteeReview": null,
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html"
     ]
   },
@@ -143,14 +148,14 @@
     "slug": "crew-night-ledger-ro",
     "title": "Crew Night Ledger RO",
     "score": 52,
-    "status": "Watch · pierde prioritatea Radar; avans și lot nedocumentate",
+    "status": "Pause · gate expirat la 31 decembrie fără avans, lot și diferență documentate",
     "buyer": "Firmă de montaj sau mentenanță cu minimum doi furnizori de cazare și 30+ nopți pe lună.",
     "problem": "Nopțile și modificările aprobate pot să nu corespundă liniilor facturate.",
     "wedge": "Reconciliere factuală a două exporturi anonimizate, cu diferențe legate de sursă. Fără rezervări, contestații sau verdict fiscal.",
     "test": "Pilot ipotetic 490 lei către 12 firme.",
-    "gate": "Până la 31 decembrie 2026, 09:26 (ora României, 48 h de la publicarea Radar): avans de 149 lei, 20 de linii anonimizate și o diferență verificabilă confirmată de aceeași firmă.",
+    "gate": "Gate expirat la 31 decembrie 2026, 09:26. Redeschidere cu avans de 149 lei, 20 linii anonimizate și o diferență verificabilă de la aceeași firmă.",
     "risk": "Agenții și furnizori cu raportare proprie, lipsa referințelor comune, prea multă verificare manuală.",
-    "next": "Nu relua fără avans, 20 linii anonimizate și o diferență verificabilă.",
+    "next": "Oprește testul curent.",
     "aliases": [
       "cazare echipe",
       "decont",
@@ -162,8 +167,9 @@
       "reconciliere"
     ],
     "scoreDate": "2026-12-31",
-    "lastCommitteeReview": "2026-12-30",
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html",
       "radar/investment-committee-2026-12-30.html",
       "radar/oportunitati-2026-12-29.html"
@@ -3027,15 +3033,15 @@
   },
   {
     "title": "Dosar EPR ambalaje transfrontalier RO",
-    "score": 49,
-    "status": "Semnal · schimbare legislativă verificată, fără client plătitor",
+    "score": 39,
+    "status": "Pause · oferta pentru două țări, buget comercial nedovedit",
     "buyer": "Magazin online din România care vinde direct consumatorilor în Germania și Franța.",
     "problem": "Înscrierea și contribuțiile EPR rămân aplicabile, iar pașii diferă între piețe.",
     "wedge": "Serviciu manual cu stare vizibilă și preț fix pentru pregătirea a două dosare, cu validare locală.",
     "test": "Verifică procedura directă cu organismele locale și cere ultima factură de conformitate de la un magazin interesat.",
-    "gate": "La 15 ianuarie 2027: un magazin cu caz documentat, acces autorizat la factură sau dosar, și ofertă plătită pentru cele două piețe înainte de dezvoltare.",
+    "gate": "Redeschidere numai cu un magazin care documentează o problemă procedurală în Franța sau un caz complex în Germania și plătește pentru rezolvare.",
     "risk": "Suspendarea reprezentantului reduce bugetul adresabil. ecosistant și Amazon acoperă părți din flux; ghidul LUCID cere clarificare pentru cazurile acoperite de suspendare.",
-    "next": "Observă până la o discuție cu dosar și preț acceptat.",
+    "next": "Oprește pilotul generic Germania–Franța.",
     "tags": [
       "EPR",
       "ambalaje",
@@ -3049,9 +3055,11 @@
       "ecommerce",
       "PPWR"
     ],
-    "scoreDate": "2026-12-30",
-    "lastCommitteeReview": "2026-12-30",
+    "scoreDate": "2027-01-01",
+    "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/investment-committee-2027-01-01.html",
+      "briefings/2026-12-31.html",
       "radar/investment-committee-2026-12-30.html",
       "briefings/2026-12-30.html"
     ]
@@ -3116,6 +3124,122 @@
     "related": [
       "radar/investment-committee-2026-12-30.html",
       "briefings/2026-12-29.html"
+    ]
+  },
+  {
+    "title": "Diagnostic de transparență salarială RO",
+    "score": 43,
+    "status": "Semnal · vot confirmat, publicare și pilot nedovedite",
+    "buyer": "Director HR sau prestator de salarizare cu angajatori de cel puțin 100 de salariați.",
+    "problem": "Datele necesare răspunsurilor și raportării sunt dispersate între grile, posturi și salarizare.",
+    "wedge": "Diagnostic plătit al datelor disponibile și al excepțiilor, cu revizie HR și juridică.",
+    "test": "O singură organizație, cu set agregat sau anonimizat, și un diagnostic plătit. Preț de validat.",
+    "gate": "Text final publicat și calendar verificat, un angajator cu export autorizat și plată pentru diagnostic.",
+    "risk": "Furnizorii de salarizare au deja datele. Concurență locală și instrumente publice în UE; cadrul național poate întârzia.",
+    "next": "Verifică după publicare și numai pe un caz plătit.",
+    "tags": [
+      "transparență salarială",
+      "HR",
+      "salarizare"
+    ],
+    "slug": "transparenta-salariala-raport-ro",
+    "aliases": [
+      "transparență salarială",
+      "HR",
+      "salarizare"
+    ],
+    "scoreDate": "2027-01-01",
+    "lastCommitteeReview": "2027-01-01",
+    "related": [
+      "radar/investment-committee-2027-01-01.html",
+      "briefings/2027-01-01.html"
+    ]
+  },
+  {
+    "title": "Monitorizare mesaje SPV Inspecția Muncii RO",
+    "score": 36,
+    "status": "Watch · acces și procedură de comunicare nedocumentate",
+    "buyer": "Cabinet de salarizare care administrează mai multe firme.",
+    "problem": "Un al doilea canal de comunicare oficială ar cere monitorizare pe fiecare angajator.",
+    "wedge": "Confirmare de consultare și alocare internă, condiționate de o metodă de acces autorizată.",
+    "test": "Preț de descoperit după ordin și disponibilitatea fluxului autorizat.",
+    "gate": "Ordin aplicabil, acces delegat autorizat demonstrat și un cabinet cu pilot plătit.",
+    "risk": "Autoritatea poate oferi alerte suficiente, iar furnizorii de salarizare pot include serviciul.",
+    "next": "Ține în Watch până la ordin.",
+    "tags": [
+      "SPV-IM",
+      "Inspecția Muncii",
+      "salarizare"
+    ],
+    "slug": "spv-inspectia-muncii-ro",
+    "aliases": [
+      "SPV-IM",
+      "Inspecția Muncii",
+      "salarizare"
+    ],
+    "scoreDate": "2027-01-01",
+    "lastCommitteeReview": "2027-01-01",
+    "related": [
+      "radar/investment-committee-2027-01-01.html",
+      "briefings/2027-01-01.html"
+    ]
+  },
+  {
+    "title": "Dosar de tranziție pentru utilaje RO",
+    "score": 45,
+    "status": "Watch · expert, dosar autorizat și pilot nedovedite",
+    "buyer": "Integrator de automatizări sau producător mic care introduce un utilaj pe piață.",
+    "problem": "Tranziția de la directivă la regulament cere identificarea documentelor lipsă.",
+    "wedge": "Inventar documentar pentru un singur model, cu partener de conformitate care revizuiește tehnic.",
+    "test": "Verificare manuală a dosarului înainte de ofertă. Prețul local comparabil este nedescoperit.",
+    "gate": "Un integrator furnizează dosar autorizat, are un expert disponibil și plătește analiza.",
+    "risk": "TÜV și alte firme fac evaluări; răspundere tehnică la modificări și acces limitat la documentație.",
+    "next": "Ține în Watch până la expert și caz plătit.",
+    "tags": [
+      "utilaje",
+      "marcaj CE",
+      "regulament mașini"
+    ],
+    "slug": "dosar-tranzitie-utilaje-ro",
+    "aliases": [
+      "utilaje",
+      "marcaj CE",
+      "regulament mașini"
+    ],
+    "scoreDate": "2027-01-01",
+    "lastCommitteeReview": "2027-01-01",
+    "related": [
+      "radar/investment-committee-2027-01-01.html",
+      "businessradarclaude/analize/an-2027-01-01.html"
+    ]
+  },
+  {
+    "title": "Notificări WhatsApp pentru comenzi și AWB RO",
+    "score": 34,
+    "status": "Closed · integrare locală directă deja disponibilă",
+    "buyer": "Comerciant Gomag sau MerchantPro cu volum de notificări după comandă.",
+    "problem": "Starea livrării trebuie comunicată clienților prin canalul lor preferat.",
+    "wedge": "Oferta editorială presupunea o integrare cu actualizările comenzii și AWB.",
+    "test": "Preț editorial de 29 EUR/lună, ipoteză. Validarea ofertei generice se oprește.",
+    "gate": "Redeschidere doar pe o excepție plătită, demonstrată în integrarea existentă.",
+    "risk": "Whapi oferă integrare Gomag și notificări automate. Diferența rămasă poate fi doar tarifară.",
+    "next": "Închide oferta generică.",
+    "tags": [
+      "WhatsApp",
+      "AWB",
+      "Gomag"
+    ],
+    "slug": "whatsapp-awb-retail-ro",
+    "aliases": [
+      "WhatsApp",
+      "AWB",
+      "Gomag"
+    ],
+    "scoreDate": "2027-01-01",
+    "lastCommitteeReview": "2027-01-01",
+    "related": [
+      "radar/investment-committee-2027-01-01.html",
+      "businessradarclaude/analize/an-2026-12-31.html"
     ]
   }
 ]
