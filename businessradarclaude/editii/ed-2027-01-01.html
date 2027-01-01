@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Ediția 30 · 1 ianuarie 2027</title>
+<meta name="description" content="Briefing privat de business: idei bootstrapped, AI, startupuri finanțate și oportunități în România/UE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+<header class="masthead">
+  <div class="edline"><span>Ediția nr. 30</span><span>Vineri, 1 ianuarie 2027</span><span>Apare la 3 zile</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Briefing privat de business — idei, AI, capital și oportunități în România</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#pe-scurt">Pe scurt</a><a href="#idei">01 Idei</a><a href="#ai">02 AI</a><a href="#startupuri">03 Startupuri</a><a href="#ro-eu">04 RO/UE</a><a href="#miscari">05 Mișcări</a><a href="../index.html#arhiva">Arhivă</a>
+</nav>
+
+<main>
+<section id="pe-scurt" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Un agent care scrie în locul celor care își caută job ajunge la ~33.900 $ MRR în două luni, agenții produc deja trei sferturi din tokenii firmelor mari, iar în România ianuarie aduce trei termene: regulamentul UE pentru mașini, impozitul micro mutat cu cinci luni mai devreme și primul decont lunar de TVA pentru firmele crescute</h2>
+  <ul class="lead">
+    <li><strong>Indie:</strong> „The Anti Job Board” trimite e-mailuri personalizate către cei care angajează la startupuri și ajunge la 33.933 $ MRR verificat la două luni de la lansare; e scos la vânzare cu 600.000 $. Un CRM cu AI din Franța, cu ~704.000 $ încasați în total, se vinde în timp ce MRR-ul scade cu 21,6% într-o lună. Otterly.AI, unealtă de „vizibilitate în AI” pornită fără investitori, e cumpărată majoritar de team.blue.</li>
+    <li><strong>AI:</strong> OpenAI spune că 76% din tokenii de ieșire ai clienților enterprise vin de la agenți (3% acum un an). Vercel alege gratuit modelul după dificultatea cererii. Un atacator a emis o cheie LiteLLM cu buget de 1 mil. $ care a supraviețuit rotirii cheii master. Ant Group publică un model vocal deschis care poate fi întrerupt, dar doar în chineză și engleză.</li>
+    <li><strong>Capital:</strong> 2026 închide cu peste 800 mld. $ investiți în startupuri, din care peste 600 mld. $ în AI (Crunchbase). Sărbătorile au adus runde mici: Kauel (Chile) ia 28 mil. $ la 350 mil. $ evaluare pentru inspecția conductelor cu AI, Elixrbio 15 mil. $ pentru un ser anti-încărunțire vândut pe abonament. SAP e în negocieri exclusive pentru Pigment, la ~3 mld. $ (zvonit). N-am găsit nicio rundă nouă în România.</li>
+    <li><strong>România:</strong> Regulamentul UE 2023/1230 privind mașinile se aplică din 20 ianuarie, fără perioadă de tranziție. Microîntreprinderile plătesc impozitul pe T4 2026 până pe 25 ianuarie, nu în iunie. Firmele trecute de 100.000 € cifră de afaceri trec la TVA lunar. Bugetul pe 2027 taie investițiile publice cu 38,8 mld. lei.</li>
+    <li><strong>Termene:</strong> 5 ianuarie, legea nouă a pensiilor private (Pilon II). 20 ianuarie, Regulamentul UE privind mașinile. 25 ianuarie, impozitul micro pe T4 2026 și D100 pentru dividendele din 2026. 25 februarie, primul decont lunar de TVA. 1 aprilie, accizele noi (tutun, lichide de vape) și, dacă proiectul trece, prețul administrat nou la gaze pentru casnici.</li>
+  </ul>
+</section>
+
+<section id="idei">
+  <p class="kicker">01 · Idei &amp; Indie Hackers</p>
+  <h2>Listările de sărbători arată două fețe: agenți de consum care cresc în câteva săptămâni și SaaS-uri B2B mature care se vând sub de două ori venitul anual</h2>
+  <p class="dek">Semnale din 15–31 decembrie. „Verificat TrustMRR” înseamnă venit sincronizat automat din Stripe, Whop sau Dodo Payments pe TrustMRR (nu e un audit); descrierile și prețurile cerute sunt declarate de vânzători. Multiplii sunt calculele redacției, pe MRR × 12. Căutările pe Reddit, Hacker News, Product Hunt și Indie Hackers n-au întors postări din fereastră cu cifre de venit.</p>
+  <div class="charts"><figure class="chart"><figcaption><strong>Venit recurent lunar al afacerilor noi pe TrustMRR</strong><span>dolari pe lună (MRR), verificat TrustMRR, 29–31 decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Analytics și atribuire pentru e-commerce (anonim): 47.436 $ MRR; preț cerut 1,1 mil. $"><span class="bl">Analytics e-commerce</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">47.436 $</span></div><div class="bar" role="listitem" data-tip="The Anti Job Board (Marea Britanie): 33.933 $ MRR din 1.018 abonamente, +113,7% în 30 de zile; preț cerut 600.000 $"><span class="bl">The Anti Job Board</span><span class="bt"><i style="--v:71.5%"></i></span><span class="bv">33.933 $</span></div><div class="bar" role="listitem" data-tip="CRM cu AI (Franța, anonim): 20.308 $ MRR din 262 abonamente, −21,6% în 30 de zile; preț cerut 400.000 $"><span class="bl">CRM cu AI (Franța)</span><span class="bt"><i style="--v:42.8%"></i></span><span class="bv">20.308 $</span></div><div class="bar" role="listitem" data-tip="Suită pentru firme de servicii (anonim): 12.842 $ MRR, venit pe 30 de zile +83%; nu e la vânzare"><span class="bl">SaaS pentru servicii</span><span class="bt"><i style="--v:27.1%"></i></span><span class="bv">12.842 $</span></div><div class="bar" role="listitem" data-tip="qrcodestack: ~3.082 $ MRR din 387 abonamente; preț cerut 700.000 $"><span class="bl">qrcodestack</span><span class="bt"><i style="--v:6.5%"></i></span><span class="bv">3.082 $</span></div></div><p class="src">Sursă: paginile și lista TrustMRR (trustmrr.com/api/ai, /recent și paginile fiecărei afaceri), 29–31 decembrie. PolyPick nu apare în grafic: datele lui de venit sunt din septembrie.</p></figure></div>
+  <div class="item"><h3>„The Anti Job Board” (Marea Britanie): agent care scrie în locul candidatului, 33.933 $ MRR la două luni, cerut 600.000 $</h3>
+    <p>Aplicație de consum pentru cei care caută joburi la startupuri: găsește rolurile publicate de curând și trimite până la 10 e-mailuri personalizate pe zi lucrătoare către cei care decid angajarea, din contul Gmail al utilizatorului, semi-automat sau complet automat. Înființată pe 1 noiembrie 2026, fără investitori. Lecția e că un „agent” cu o singură sarcină clară se vinde ca abonament de consum. Piața românească are aceeași durere (candidați ignorați pe platformele de joburi), dar și o capcană: trimiterea automată de e-mailuri cere atenție la GDPR și la reputația domeniului. Prețul cerut e de ~1,5 ori MRR-ul anualizat (calculul redacției).</p>
+    <p class="meta"><span class="tag">verificat TrustMRR</span>33.933 $ MRR (+113,7% în 30 de zile), 21.087 $ încasați în ultimele 30 de zile, 33.387 $ în total, 1.018 abonamente; listat pe 29 dec., 457 de cumpărători interesați, 2 oferte. <span class="tag warn">de verificat</span>MRR-ul aproape egal cu tot venitul istoric: churn-ul nu e încă testat; marja de 70% e declarată.</p>
+    <p class="src"><a href="https://trustmrr.com/startup/the-anti-job-board-1.md">TrustMRR</a> · <a href="https://trustmrr.com/api/ai">TrustMRR (lista)</a></p></div>
+  <div class="grid two">
+    <div class="item"><h3>Analytics pentru magazine online (anonim): ~47.400 $ MRR, cerut 1,1 mil. $</h3>
+      <p>Unealtă SaaS de atribuire („de unde a venit vânzarea”) pentru e-commerce, cea mai mare listare nouă din ultima săptămână. Prețul cerut e de ~1,9 ori MRR-ul anualizat (calculul redacției): micro-SaaS-urile B2B cu venit verificat se vând sub 2x. O copie mai veche a paginii, din 19 noiembrie, arăta 50.211 $ MRR și 607 abonamente, deci posibil o ușoară scădere.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>47.436 $ MRR, preț cerut 1,1 mil. $ (30–31 dec.). <span class="tag warn">neconfirmat</span>tendința de scădere, dedusă din două instantanee.</p>
+      <p class="src"><a href="https://trustmrr.com/api/ai">TrustMRR</a> · <a href="https://trustmrr.com/startup/stealth-company-10.md">pagina listării</a></p></div>
+    <div class="item"><h3>CRM cu AI din Franța: ~704.000 $ încasați în patru ani, scos la vânzare când MRR-ul scade cu 21,6%</h3>
+      <p>Ține pipeline-ul la zi și scrie follow-up-uri pe e-mail, LinkedIn, WhatsApp și Telegram, cu înregistrare de apeluri, pentru fondatori, agenții și echipe mici de vânzări. Pornit în iulie 2022. Semnal despre presiunea pe CRM-urile mici cu AI, atacate acum de funcțiile incluse în CRM-urile mari. Cerut la ~1,6 ori MRR-ul anualizat (calculul redacției), fără nicio ofertă deocamdată.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>20.308 $ MRR (−21,6% în 30 de zile), 16.900 $ în ultimele 30 de zile, 262 de abonamente; preț cerut 400.000 $, listat pe 29 dec.</p>
+      <p class="src"><a href="https://trustmrr.com/startup/private-venture-136.md">TrustMRR</a></p></div>
+    <div class="item"><h3>Suită pentru firme mici de servicii: 12.842 $ MRR, venitul lunar +83%</h3>
+      <p>Devize, facturare, programări și aplicație pentru echipele din teren: SaaS vertical „plictisitor” pentru meseriași, cea mai bună creștere dintre intrările noi cu venit serios pe TrustMRR. Echivalentul românesc lipsește aproape complet: instalatorii, electricienii și firmele de renovări lucrează încă pe WhatsApp și Excel, iar facturarea trebuie legată de e-Factura.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR</span>12.842 $ MRR, 26.183 $ încasați în ultimele 30 de zile (+82,97%), 97.930 $ în total; nu e listată la vânzare (adăugată pe 31 dec.).</p>
+      <p class="src"><a href="https://trustmrr.com/api/ai/discovery">TrustMRR</a> · <a href="https://trustmrr.com/recent">TrustMRR (recente)</a></p></div>
+    <div class="item"><h3>Newoldstamp: fondatorul își cumpără înapoi aplicația de semnături de e-mail cu ~537.000 $</h3>
+      <p>Blackpearl Group, listată la bursa din Noua Zeelandă, vinde micro-SaaS-ul înapoi firmei fondatorului Volodymyr Zastavny, la patru ani după ce l-a cumpărat, ca să se concentreze pe date și modele proprii. Plată cash, fără condiții. Prețul echivalează cu ~30 de luni de surplus de cash (calculul redacției): un reper pentru cât valorează un SaaS mic, stabil, care nu mai crește.</p>
+      <p class="meta"><span class="tag">raportat</span>1 mil. NZ$ (~537.000 $); surplus net de cash mediu 33.400 NZ$ pe lună (apr.–nov. 2026); nu se dau MRR sau număr de clienți (anunț din 22 dec.).</p>
+      <p class="src"><a href="https://dealroom.co/news/183968-blackpearl-sells-newoldstamp-back-to-founder-for-537k/">Dealroom News</a></p></div>
+    <div class="item"><h3>Otterly.AI (Austria): team.blue cumpără majoritatea unei unelte de „vizibilitate în AI” crescute fără investitori</h3>
+      <p>Otterly măsoară cât de des apare un brand în răspunsurile ChatGPT, Claude sau Google AI. Firma are mai puțin de doi ani, lucrează remote, iar fondatorii rămân acționari și în conducere. Nișa de optimizare pentru motoarele AI produce primele exituri bootstrapped — dar vezi la secțiunea 02 cât de contradictorii sunt încă sfaturile din piață.</p>
+      <p class="meta"><span class="tag">raportat</span>venituri de 6 ori mai mari în 2026, peste 40.000 de utilizatori din marketing în peste 160 de țări, ~30 de angajați; valoarea tranzacției nu e publică (17 dec.).</p>
+      <p class="src"><a href="https://dealroom.co/news/182746-team-blue-buys-majority-stake-in-bootstrapped-ai-search-startup-otterly-/">Dealroom News</a></p></div>
+    <div class="item"><h3>PolyPick: abonament AI pentru piețe de predicții, cerut la 30.000 $ — un semnal de alarmă</h3>
+      <p>Analize, semnale de copiere a tranzacțiilor și scor de risc pentru cei care pariază pe Polymarket și Kalshi; 39 $ pe abonament sau 49 $ pe viață. Prețul cerut e de ~0,2 ori MRR-ul afișat (calculul redacției), iar ultima sincronizare a venitului e din 7 septembrie: fie vânzare forțată, fie cifre depășite. Exemplu util despre cum să citești listările cu MRR „mare” și preț mic.</p>
+      <p class="meta"><span class="tag">verificat TrustMRR, date vechi</span>11.214 $ MRR afișat, 7.727 $ în ultimele 30 de zile (−46,5%), 287 de abonamente; listat pe 31 dec., 60 de oferte.</p>
+      <p class="src"><a href="https://trustmrr.com/startup/polypick.md">TrustMRR</a></p></div>
+  </div>
+  <div class="item"><h3>Pe scurt din indie</h3>
+    <p><strong>SuperSaaS (Olanda):</strong> platformă de programări online pornită în 2007 fără capital extern, vândută după 19 ani către Occom Ventures, care cumpără afaceri software ca să le țină pe termen lung; planuri de la 9 $ pe lună, clienți în peste 100 de țări, preț nedezvăluit (<a href="https://dealroom.co/news/182035-occom-buys-dutch-booking-platform-supersaas-in-long-hold-deal/">Dealroom</a> · <a href="https://www.feinternational.com/blog/supersaas-acquisition-a-bootstrapped-saas-exit-case-study">FE International</a>). <strong>Micro-aplicații de sărbători:</strong> pe TrustMRR s-au listat pe 29–30 decembrie Bible Saga (povești biblice în clipuri verticale, 1.167 $ MRR, cerut 29.000 $), Reimagine (design interior din fotografii, 1.238 $ MRR, cerut 30.192 $), Cardentify (identificare de mașini din poze, 532 $ MRR, cerut 40.000 $) și qrcodestack (coduri QR dinamice, ~3.082 $ MRR, cerut 700.000 $, ~19 ori MRR-ul anualizat): prețurile cerute variază enorm de la o listare la alta <span class="tag">verificat TrustMRR, prețuri declarate</span>(<a href="https://trustmrr.com/recent">TrustMRR</a> · <a href="https://trustmrr.com/api/ai">TrustMRR</a>).</p></div>
+</section>
+
+<section id="ai">
+  <p class="kicker">02 · AI</p>
+  <h2>Agenții trec de la demo la volum în firmele mari, rutarea spre modele ieftine devine gratuită, iar securitatea cheilor și limba română rămân golurile de umplut</h2>
+  <p class="dek">Lansări, rapoarte și incidente din 15–29 decembrie. Cifrele sunt ale companiilor sau ale unei singure surse („raportat”). Raportul Anthropic Economic Index a fost citit printr-o preluare, pentru că pagina originală nu s-a deschis (vezi footerul).</p>
+  <div class="item"><h3>OpenAI, „Enterprise AI in 2027”: 76% din tokenii de ieșire ai firmelor mari vin deja de la agenți</h3>
+    <p>Produsele agentice (Codex, ChatGPT Work și altele) au generat 76% din tokenii de ieșire ai clienților enterprise la final de noiembrie, față de 38% cu șase luni înainte și 3% cu un an înainte. Distanța dintre firmele din top 10% și firma tipică a crescut de la 4,9x la 8,1x în șase luni. Oportunitatea pentru un antreprenor român nu e încă un model, ci implementarea: firma mediană a crescut consumul, dar nu și-a schimbat modul de lucru. Un abonament de tip „un flux automatizat pe lună” pentru IMM-uri e produsul evident.</p>
+    <p class="meta"><span class="tag">raportat</span>76% / 38% / 3%; decalaj 4,9x → 8,1x; firmele din top folosesc agenți care operează software de 7 ori mai des (raport OpenAI, date proprii, 15 dec.).</p>
+    <p class="src"><a href="https://openai.com/index/enterprise-ai-in-2027/">OpenAI</a></p></div>
+  <div class="grid two">
+    <div class="item"><h3>Vercel AI Gateway alege singur modelul după dificultatea cererii, fără taxă de rutare</h3>
+      <p>Din 26 decembrie, în beta publică: cererea trimisă la „vercel/auto” e încadrată de un model separat în patru niveluri (Light, Standard, Advanced, Frontier), iar gateway-ul alege modelul după capabilitate și preț, păstrând conversația pe același model cât timp cache-ul e cald. Rutarea ieftină devine funcție gratuită de platformă (și Cloudflare are una, în beta din septembrie). Pentru agențiile și SaaS-urile românești care plătesc facturi LLM mari, un audit de cost și o migrare pe gateway se pot vinde ca serviciu.</p>
+      <p class="meta"><span class="tag">raportat</span>4 niveluri, 0 taxă de rutare; se plătesc tokenii modelului care răspunde plus apelul de decizie, când rulează.</p>
+      <p class="src"><a href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway">Vercel</a> · <a href="https://runtimewire.com/article/vercel-s-ai-gateway-now-picks-your-model-by-difficulty-and-price-in-public-beta">RuntimeWire</a></p></div>
+    <div class="item"><h3>O cheie LiteLLM cu buget de 1 mil. $ rămâne activă și după ce firma schimbă cheia master</h3>
+      <p>Un atacator a exploatat vulnerabilitatea React2Shell în front-end-ul Next.js al unei firme din Turcia, a citit cheia master LiteLLM din variabilele de mediu și a emis o cheie virtuală cu buget de 1 mil. $, valabilă 30 de zile, cu un nume care să pară de audit. Lecția: rotirea cheii master nu revocă cheile virtuale deja emise. Multe agenții mici țin chei de la mai mulți furnizori în același gateway, deci un „audit de securitate pentru stack-ul AI” (inventar de chei, bugete pe aplicație, patch-uri, alerte de consum) se poate vinde la preț fix.</p>
+      <p class="meta"><span class="tag">raportat</span>buget de 1 mil. $, 9 chei valide de la furnizori (Anthropic, OpenAI, Gemini, Replicate, ElevenLabs); singura sursă e firma de securitate Lupovis, iar victima nu e numită (raport din 21 dec.).</p>
+      <p class="src"><a href="https://www.beri.net/article/litellm-master-key-theft-react2shell-1-million-virtual-key-survives-rotation-lupovis-cve-2026-42208-salt-key-attacker-key-hunt-checklist">Beri</a> · <a href="https://aiweekly.co/ai-news-today/edition/2026-12-29">AI Weekly</a></p></div>
+    <div class="item"><h3>Anthropic Economic Index: utilizatorii cred că AI poate face singur 44% din sarcinile lor</h3>
+      <p>Sondajul pe ~17.650 de utilizatori angajați arată o creștere de la 36% în aprilie; în joburile expuse, cei care spun că AI le-a crescut „mult” productivitatea urcă de la 73% la 84%. Pe API crește munca de recepție și birou: programări, verificare de formulare. Nișă clară pentru AI vertical local: programări pentru clinici, service-uri auto și saloane, verificarea dosarelor. Raportul nu vede încă efecte asupra șomajului sau salariilor.</p>
+      <p class="meta"><span class="tag">raportat</span>~17.650 de respondenți; 44% față de 36%; 73% → 84% (15 dec., citit prin preluare).</p>
+      <p class="src"><a href="https://aiagentstore.ai/ai-agent-news/topic/workforce-impact-business-side/2026-12-15/detailed">AI Agent Store (preluare)</a></p></div>
+    <div class="item"><h3>LLaDA3.0-Live (Ant Group): model vocal deschis care ascultă în timp ce vorbește — dar nu știe română</h3>
+      <p>Model full-duplex sub licență Apache 2.0, cu 7,9 mld. de parametri din care 1,3 mld. activi, care rulează pe un singur GPU de peste 24 GB și deleagă căutările și acțiunile către agenți externi. Rețeta unui agent vocal telefonic găzduit local, fără cost pe minut, e acum publică. Golul: suportă doar chineză și engleză. Un strat de voce în română pentru programări și call-center la IMM-uri ar avea avantaj de limbă și de date ținute în UE.</p>
+      <p class="meta"><span class="tag">raportat</span>reia vorbirea la 0,99 s după întrerupere; scor 94,3 pe Conversational Dynamics; 53% la delegarea sarcinilor față de 60% pentru GPT-Realtime (măsurători ale autorilor, 29 dec.).</p>
+      <p class="src"><a href="https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/">Neurohive</a></p></div>
+    <div class="item"><h3>Codex Cloud: aplicații pentru iPhone descrise în ChatGPT și văzute rulând live</h3>
+      <p>Din 28 decembrie, abonații Plus, Pro și Business cu acces la Codex Cloud descriu o aplicație iOS și o văd rulând lângă chat; previzualizarea acceptă doar o parte din SwiftUI, iar pentru publicare e nevoie tot de Mac și Xcode. Android e anunțat „în curând”. Prototipul mobil devine aproape gratuit: o agenție mică poate vinde „prototip funcțional în 48 de ore” ca etapă de validare pentru clienți locali, apoi finalizarea și publicarea.</p>
+      <p class="meta">Fără cifre de preț sau adopție în sursă.</p>
+      <p class="src"><a href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/">SiliconANGLE</a></p></div>
+    <div class="item"><h3>Google Cloud șterge un articol care recomanda llms.txt și pagini Markdown pentru crawlerele AI</h3>
+      <p>Articolul din 15 decembrie spunea că „mult mai puțini oameni dau click” spre surse și recomanda fișiere llms.txt; după reacții, a fost șters, iar documentația Google Search spune că Search nu folosește aceste fișiere. Piața de „optimizare pentru AI” e plină de sfaturi contradictorii: pachetele „llms.txt” vândute de consultanți pot fi fără efect. Mai solidă e măsurarea reală a traficului și a citărilor din asistenții AI.</p>
+      <p class="meta">Ștergerea a fost raportată pe 22 dec.; fără cifre noi.</p>
+      <p class="src"><a href="https://www.androidheadlines.com/2026/12/google-admits-ai-search-fewer-clicks-deletes-post.html">Android Headlines</a> · <a href="https://www.marketingprofs.com/opinions/2026/56528/ai-update-december-24-2026-ai-news-and-views-from-the-past-week">MarketingProfs</a></p></div>
+    <div class="item"><h3>Cofetarii refuză torturi „imposibile” desenate cu AI: un gol pentru ofertarea la comandă</h3>
+      <p>Clienții aduc imagini generate cu AI care nu se pot executa: un cofetar din Ohio a primit cererea unui tort-cutie muzicală cu ~12 componente și lumini, la un buget de 75 $, pentru care estimează „câteva mii de dolari”. Produs vertical posibil: imaginea clientului devine o variantă fezabilă plus un deviz automat cu manoperă și materiale, pentru cofetării, tâmplării, florării și croitorii din România, vândut ca abonament mic sau widget pe site.</p>
+      <p class="meta"><span class="tag">raportat</span>buget de 75 $ față de „câteva mii de dolari”; o cofetăreasă din Melbourne estimează că ~90% din inspirațiile aduse de clienți sunt acum generate cu AI (o singură persoană, citată de AI Weekly din The Guardian).</p>
+      <p class="src"><a href="https://digitaltrends.com/computing/ai-generated-cake-designs-frustrate-bakers">Digital Trends</a> · <a href="https://aiweekly.co/ai-news-today/edition/2026-12-29">AI Weekly</a></p></div>
+    <div class="item"><h3>Reverse API Engineer: orice site devine un client API tipizat, gratuit și open-source</h3>
+      <p>Înregistrează traficul de rețea al unui site, iar un agent scrie clientul API în 10 limbaje. Integrarea cu portaluri fără API (curierat, rezervări, portaluri de furnizori românești) se face în zile. Riscurile sunt reale: termeni de utilizare încălcați, cookie-uri expuse în fișierele de trafic și endpoint-uri care se schimbă fără avertisment; unde există API oficial, acela rămâne varianta corectă. Aceeași idee fusese deja vândută ca produs de un startup YC: acum e gratuită.</p>
+      <p class="meta"><span class="tag">raportat</span>~6.900 de stele pe GitHub, 726 de fork-uri; locul 5 pe Product Hunt pe 27 dec., cu 123 de voturi.</p>
+      <p class="src"><a href="https://explainx.ai/blog/reverse-api-engineer-github-trending-website-to-typed-api-client-har-agent-risks-december-2026">ExplainX</a> · <a href="https://aitoolly.com/producthunt-daily/2026-12-27">AIToolly</a></p></div>
+    <div class="item"><h3>ChatGPT for Financial Services: doar pentru bănci mari, fără date românești</h3>
+      <p>Anunțat pe 22 decembrie: index de rapoarte financiare și transcrieri, filtrare de companii, add-in-uri pentru Excel, Word și PowerPoint, conectori la date de consens și despre firme private, vândut doar prin echipele enterprise. Datele acoperă companiile mari, listate internațional. Golul local: un asistent de analiză pe bilanțurile publice ale firmelor românești și pe companiile de la BVB, cu add-in Excel, pentru contabili, brokeri și analiști de credit.</p>
+      <p class="meta"><span class="tag">raportat</span>scor mediu de 50,9% pe 56 de sarcini interne de investment banking (OpenAI, citat de Tech Noisy); fără preț public.</p>
+      <p class="src"><a href="https://www.techrepublic.com/article/openai-expands-chatgpts-financial-tools-with-gpt-6-3-astra/">TechRepublic</a> · <a href="https://tech-noisy.com/2026/12/28/ai-weekly-news-2026-12-21-2026-12-27/">Tech Noisy</a></p></div>
+  </div>
+  <div class="item"><h3>Pe scurt din AI</h3>
+    <p><strong>Anthropic oprește un test de verificare a dispozitivelor în Claude Desktop:</strong> între 15 și 27 decembrie, pe sub 10% din conturi, aplicația a colectat amprente ale dispozitivului ca să depisteze conturile create în masă și revândute. Testul a fost oprit, iar datele vor fi șterse, spune compania. Pentru firme: conturile AI cumpărate la mâna a doua pot fi blocate peste noapte; conturile de business pe numele firmei sunt varianta sigură <span class="tag">raportat</span>(<a href="https://letsdatascience.com/news/anthropic-turns-off-claude-desktop-device-check-test-aimed-a-f680914c">Let's Data Science</a>).</p></div>
+</section>
+
+<section id="startupuri">
+  <p class="kicker">03 · Startupuri finanțate</p>
+  <h2>Un an record închis cu runde mici de sărbători: AI industrial profitabil, biotech vândut direct pe abonament și tot mai multă datorie în loc de capital</h2>
+  <p class="dek">Runde și tranzacții anunțate între 14 și 29 decembrie, plus bilanțurile anului 2026. Conversiile în dolari sunt ale surselor (SiliconANGLE, Dealroom). Rundele de datorie (Einride, Kintai) și achiziția zvonită SAP–Pigment nu apar în grafic. N-am găsit nicio rundă nouă din România anunțată în 24 decembrie–1 ianuarie.</p>
+  <div class="charts"><figure class="chart"><figcaption><strong>Runde de capital anunțate în dolari</strong><span>milioane de dolari, 22–29 decembrie 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Deployable Energy (SUA): 40,1 mil. $, formular Form D la SEC, fără comunicat de presă"><span class="bl">Deployable Energy</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">40,1 mil. $</span></div><div class="bar" role="listitem" data-tip="Kauel (Chile/SUA): 28 mil. $, Seria B, la 350 mil. $ evaluare post-money (declarată)"><span class="bl">Kauel</span><span class="bt"><i style="--v:69.8%"></i></span><span class="bv">28 mil. $</span></div><div class="bar" role="listitem" data-tip="Elixrbio (Israel/SUA): 15 mil. $, seed, condusă de Point72"><span class="bl">Elixrbio</span><span class="bt"><i style="--v:37.4%"></i></span><span class="bv">15 mil. $</span></div><div class="bar" role="listitem" data-tip="BionIT Labs (Italia): 6,7 mil. € (~7,2 mil. $), Seria A prin SAFE"><span class="bl">BionIT Labs</span><span class="bt"><i style="--v:18.0%"></i></span><span class="bv">~7,2 mil. $</span></div><div class="bar" role="listitem" data-tip="Masai School (India): 37,22 crore ₹ (~3,98 mil. $), evaluare estimată ~1.050 crore ₹"><span class="bl">Masai School</span><span class="bt"><i style="--v:9.9%"></i></span><span class="bv">~4 mil. $</span></div></div><p class="src">Surse: Crowdfund Insider (Deployable Energy), Diario Financiero și Enter.co (Kauel), Calcalist (Elixrbio), SiliconANGLE (BionIT Labs), Entrackr și Dealroom (Masai School).</p></figure></div>
+  <div class="item"><h3>Kauel (Chile): 28 mil. $ la 350 mil. $ evaluare pentru inspecția conductelor și rețelelor electrice cu AI</h3>
+    <p>Platforma combină imagini de la drone, sateliți, camere și senzori și detectează scurgeri de metan, coroziune și izolatori defecți. Operatorii plătesc o taxă de implementare, apoi un abonament lunar; clienți în Chile: ENAP, Enel, Antofagasta Minerals. Banii, de la fonduri americane (A4X4, Portfolia), merg în intrarea pe piața conductelor din Texas. Model replicabil în România, unde rețelele de gaze, petrol și electricitate trebuie inspectate periodic, iar investițiile în rețele sunt finanțate din fonduri UE.</p>
+    <p class="meta"><span class="tag">raportat</span>28 mil. $ pentru ~8% din companie, evaluare post-money 350 mil. $ (față de 200 mil. $ în 2024); profitabilă, ~60 mil. $ venituri (declarat de CEO, neauditat; 29 dec.).</p>
+    <p class="src"><a href="https://www.df.cl/df-lab/tech-empresas/kauel-tecnologica-chilena-que-vigila-oleoductos-con-ia-cierra-ronda-para">Diario Financiero</a> · <a href="https://www.enter.co/startups/kauel-levanta-28-millones-serie-b/">Enter.co</a></p></div>
+  <div class="grid two">
+    <div class="item"><h3>Elixrbio (Israel/SUA): 15 mil. $ seed pentru un ser anti-încărunțire vândut pe abonament</h3>
+      <p>Un biotech care ocolește ruta clinică: serul „Prologue” e vândut drept cosmetic, direct consumatorului, pe abonament, deci nu trece prin aprobarea FDA. Lansat în SUA în noiembrie. Investitori: Point72, Red Sea Ventures, Vine Ventures și Unilever Ventures. Modelul „știință + D2C + abonament” merge și pentru branduri mici de cosmetice din UE, cu atenție la regulile de afirmații cosmetice.</p>
+      <p class="meta"><span class="tag">raportat</span>15 mil. $ seed; 115 $ pe lună sau 515 $ pentru 6 luni (22 dec.).</p>
+      <p class="src"><a href="https://www.calcalistech.com/ctechnews/article/bywgtspwml">Calcalist</a></p></div>
+    <div class="item"><h3>BionIT Labs (Italia): 6,7 mil. € ca să-și transforme mâinile bionice în componente pentru roboți</h3>
+      <p>Producătorul de proteze pentru membrul superior se extinde ca furnizor de mâini robotice pentru brațe industriale și umanoizi, cu un mecanism brevetat cu un singur motor; a semnat un memorandum cu STMicroelectronics pentru senzori optici. Exemplu de medtech care își refolosește tehnologia pentru valul umanoizilor.</p>
+      <p class="meta"><span class="tag">raportat</span>6,7 mil. € (~7,2 mil. $), Seria A prin SAFE, de la Eureka! Venture, RIF-T, investitori din grupul Faro și acționari existenți (CDP Venture Capital, Simest) (23 dec.).</p>
+      <p class="src"><a href="https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/">SiliconANGLE</a> · <a href="https://startuprise.co.uk/bionit-labs-raises-e6-7mn/">StartupRise</a></p></div>
+    <div class="item"><h3>Masai School (India): cursuri tech orientate spre angajare, evaluare estimată de 2,5 ori mai mare</h3>
+      <p>Rundă „în sus” într-un sector, edtech-ul indian, aflat în criză din 2022: veniturile s-au dublat într-un an, iar pierderea a scăzut. Masai vinde programe de programare și analiză de date legate de angajare. Piața românească de reconversie în IT are aceeași întrebare: cine plătește — cursantul, angajatorul sau statul prin vouchere.</p>
+      <p class="meta"><span class="tag">raportat</span>37,22 crore ₹ (~3,98 mil. $, conversia Dealroom); venituri 129,5 crore ₹ în anul fiscal 2026, față de 59,5; pierdere 37,8 crore ₹. <span class="tag warn">neconfirmat</span>evaluarea de ~1.050 crore ₹ e estimată de Entrackr din documente (29 dec.).</p>
+      <p class="src"><a href="https://entrackr.com/exclusive/exclusive-masai-school-valuation-surges-25x-to-rs-1050-cr-in-new-round-12960280">Entrackr</a> · <a href="https://dealroom.co/news/185421-masai-school-raises-3-98m-as-valuation-jumps-2-5x-to-1-050-crore/">Dealroom</a></p></div>
+    <div class="item"><h3>Lingting Robotics (China): ~100 mil. yuani pentru roboți umanoizi mici, de consum</h3>
+      <p>Banii merg în livrare, o fabrică proprie și produse dezvoltate cu personaje licențiate. În aceeași zi, Hangzhou Zinian (roboți-personaj „Awaken”) a luat „câteva zeci de milioane de yuani” de la Shunwei Capital. Capitalul chinez intră în roboți de consum construiți pe personaje, nu doar în umanoizi industriali.</p>
+      <p class="meta"><span class="tag">raportat</span>„aproape 100 mil. yuani”, pre-Seria A, de la West Lake Sci-Tech și Qingzhi Capital (28 dec.).</p>
+      <p class="src"><a href="https://eu.36kr.com/en/newsflashes/4131165482608130">36Kr</a> · <a href="https://eu.36kr.com/de/newsflashes/4131291987502600">36Kr (Zinian)</a></p></div>
+    <div class="item"><h3>SAP, în negocieri exclusive pentru Pigment (Franța), la ~3 mld. $</h3>
+      <p>Pigment vinde planificare financiară și operațională cu agenți AI, pe abonament, către clienți ca Uber, Siemens și Unilever. Ar fi cea mai mare achiziție a SAP sub Christian Klein și un exit important pentru SaaS-ul european, la ~30% peste evaluarea din octombrie. Finalizarea e estimată în prima jumătate a lui 2027.</p>
+      <p class="meta"><span class="tag warn">în negociere/zvonit</span>~3 mld. $ raportat de CNBC; termenii nu sunt publici; ARR de peste 100 mil. $ (22 dec.).</p>
+      <p class="src"><a href="https://stockanalysis.com/news/sap-pigment-exclusive-talks-acquisition/">Stock Analysis</a> · <a href="https://news.bgov.com/mergers-and-acquisitions/sap-in-exclusive-talks-to-buy-french-excel-challenger-pigment">Bloomberg Government</a></p></div>
+    <div class="item"><h3>Kintai (Spania): linie de credit de până la 250 mil. € pentru finanțarea facturilor IMM-urilor</h3>
+      <p>Creditează capitalul de lucru al IMM-urilor pe baza datelor din open banking, contabilitate și fisc, prin brokeri și credit integrat direct în software-ul altor firme. Fintech-urile de creditare se finanțează acum cu datorie mare de la fonduri, nu cu capital. În România, unde termenul mediu de încasare trece de 46 de zile (vezi 04), modelul e direct relevant.</p>
+      <p class="meta"><span class="tag">raportat</span>până la 250 mil. € de la Pollen Street Capital, 50 mil. € angajați inițial; peste 200 mil. € acordați de la lansare (18–23 dec.).</p>
+      <p class="src"><a href="https://ibsintelligence.com/ibsi-news/kintai-secures-e250m-facility-from-pollen-street-to-expand-sme-lending/">IBS Intelligence</a> · <a href="https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/">Tech.eu</a></p></div>
+    <div class="item"><h3>Hedepy (Cehia) cumpără Mental Health Helpline (Polonia), cu bani împrumutați</h3>
+      <p>Platformă B2B de sănătate mintală plătită de angajatori pentru angajați: terapie online, psihiatrie, nutriție și analize de wellbeing pentru HR. A doua achiziție în Polonia în doi ani, finanțată din datoria de creștere luată cu o lună înainte. Consolidarea prin achiziții cu datorie ajunge și în CEE; în România, beneficiile de sănătate mintală pentru angajați sunt încă o piață fragmentată.</p>
+      <p class="meta"><span class="tag">raportat</span>preț „de ordinul sutelor de mii de euro”; ~100 mil. CZK (~4 mil. €) datorie de la Orbit Capital; Hedepy: 9 țări, peste 300 de companii-client (14 dec.).</p>
+      <p class="src"><a href="https://therecursive.com/czech-mental-health-platform-hedepy-acquires-polands-helpline">The Recursive</a> · <a href="https://cc.cz/pred-mesicem-na-akvizice-ziskali-sto-milionu-ted-uz-cesi-hlasi-ze-nakupovali-v-polsku-ve-dvou-letech-podruhe/">CzechCrunch</a></p></div>
+  </div>
+  <div class="item"><h3>Pe scurt din capital</h3>
+    <p><strong>2026 în cifre:</strong> peste 800 mld. $ investiți în startupuri la nivel global, record, din care peste 600 mld. $ în AI; cea mai mare rundă, OpenAI, 122 mld. $; 429 de runde seed sau early-stage de peste 100 mil. $ (<a href="https://valueaddvc.com/pulse/startup-funding-800b-record-2026-openai-122b-crunchbase">Value Add VC, după Crunchbase</a>). India: 11,9 mld. $, la fel ca în 2025, dar cu 38% mai puține runde, iar runda medie crește cu 62% (<a href="https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts">YourStory, după Tracxn</a>). Israel: peste 17 mld. $, față de 15,6 mld. $ (<a href="https://www.calcalistech.com/ctechnews/article/bjryrlubxx">Calcalist</a>). <strong>Einride (Suedia):</strong> peste 20 mil. $ finanțare fără acțiuni noi, garantată de un contract cu un client, pentru camioane electrice și autonome vândute ca „capacitate de transport ca serviciu” (<a href="https://www.morningstar.com/news/globe-newswire/1001329425/einride-secures-more-than-20-million-in-non-dilutive-financing-backed-by-a-customer-contract">Morningstar/GlobeNewswire</a>). <strong>Deployable Energy (SUA):</strong> 40,1 mil. $ într-un formular depus la SEC, de la 60 de investitori, fără comunicat și fără detalii despre afacere <span class="tag warn">neconfirmat</span>(<a href="https://www.crowdfundinsider.com/filings/deployable-energy-raises-40-1m-reg-d/">Crowdfund Insider</a>).</p></div>
+</section>
+
+<section id="ro-eu">
+  <p class="kicker">04 · Oportunități RO/UE</p>
+  <h2>Șase dureri pentru ianuarie 2027: utilaje care trebuie aduse la noul regulament UE, impozitul micro plătit cu cinci luni mai devreme, TVA lunar pentru firmele crescute, investiții publice tăiate, RCA scump pentru flote și o procedură nouă de control ANPC</h2>
+  <p class="dek">Secțiunea principală. Faptele vin din presa de specialitate (HotNews, StartupCafe, Forbes România, Economica, Gândul, Financiarul), din Monitorul Oficial și din surse de specialitate pentru regulamentul UE, în principal din 21–29 decembrie. Unde un act e doar proiect, scrie „proiect”. Reperele de preț sunt estimări ale redacției, nu cifre din surse. Căutările pe Reddit n-au întors fire relevante.</p>
+  <div class="stats" role="list">
+  <div class="stat" role="listitem"><b>20 ianuarie</b><span>de când se aplică Regulamentul UE 2023/1230 privind mașinile, fără perioadă de tranziție</span></div>
+  <div class="stat" role="listitem"><b>25 ianuarie</b><span>noul termen pentru impozitul micro pe T4 2026, în loc de 25 iunie</span></div>
+  <div class="stat" role="listitem"><b>−38,8 mld. lei</b><span>investiții publice în bugetul pe 2027 față de 2026 (130,5 mld. lei, de la 169,3)</span></div>
+  <div class="stat" role="listitem"><b>5,4</b><span>daune RCA la 100 de vehicule pe an în România, de 2,5 ori mai multe decât în Ungaria</span></div>
+</div>
+
+  <div class="opp"><h3>1. Regulamentul UE privind mașinile se aplică din 20 ianuarie, iar cine modifică substanțial o mașină devine legal producătorul ei</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Regulamentul (UE) 2023/1230 înlocuiește Directiva 2006/42/CE. Software-ul intră în definiția componentelor de siguranță, protecția funcțiilor de siguranță împotriva atacurilor cibernetice devine obligatorie, iar AI, IoT și robotica sunt tratate explicit ca factori de risc. Pentru șase categorii de mașini cu risc ridicat, evaluarea de către un organism terț devine obligatorie chiar dacă se aplică standardele armonizate. Instrucțiunile și declarația de conformitate pot fi digitale, dar trebuie date pe hârtie la cererea clientului. Industria a cerut o perioadă de tranziție, dar sectorul mașinilor a fost singurul lăsat pe dinafară în pachetul Omnibus IV.</dd>
+    <dt>Durerea</dt><dd>Producătorii mici de utilaje, integratorii de linii automatizate, fabricile care își adaptează singure liniile și importatorii de utilaje din Asia. Cine face o „modificare substanțială” preia toate obligațiile producătorului, adesea fără să știe.</dd>
+    <dt>Soluția</dt><dd>Analiză de diferențe „directivă → regulament” pentru integratori; generator de documentație tehnică digitală (instrucțiuni și declarații cu cod QR); listă de verificare pentru „modificarea substanțială”; audit al securității cibernetice a automatizărilor.</dd>
+    <dt>Cine plătește</dt><dd>Producătorii IMM, integratorii și importatorii de utilaje. Estimarea noastră: 1.500–5.000 € pe audit, 50–200 € pe lună pentru documentația digitală.</dd>
+    <dt>Statut</dt><dd>Regulament UE direct aplicabil din 20 ianuarie 2027. Sursele nu dau numărul de firme afectate din România.</dd></dl>
+    <p class="src"><a href="https://www.pilz.com/en-PL/support/law-standards-norms/manufacturer-machine-operators/machinery-regulation">Pilz</a> · <a href="https://euverify.com/resource/eu-uk-compliance-deadlines-2027/">EUverify</a> · <a href="https://fem-eur.com/joint-press-release-machinery-sector-only-industry-excluded-from-transition-period-in-omnibus-iv/">FEM/CEMA</a></p></div>
+
+  <div class="opp"><h3>2. Microîntreprinderile plătesc impozitul pe ultimul trimestru din 2026 până pe 25 ianuarie, cu cinci luni mai devreme</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Până acum, impozitul micro pe trimestrul IV se plătea odată cu termenul impozitului pe profit, pe 25 iunie. Pentru 2026, termenul devine 25 ianuarie 2027, imediat după sărbători. Tot pe 25 ianuarie se depune declarația 100 pentru dividendele distribuite în 2026 și neplătite până la final de an.</dd>
+    <dt>Durerea</dt><dd>Microîntreprinderile care contau pe banii respectivi până în vară. Contextul e tensionat: 50,1% dintre firme spun că tocmai costurile sunt o problemă (BNR), iar în primele opt luni din 2026 au intrat în insolvență 4.782 de firme și PFA-uri.</dd>
+    <dt>Soluția</dt><dd>„Calendar fiscal cu sume”: reamintire plus estimarea impozitului din facturile din SPV, trimisă patronului cu o săptămână înainte; opțional, finanțare-punte pentru plata taxelor, prin parteneriat cu un IFN sau o bancă.</dd>
+    <dt>Cine plătește</dt><dd>Microîntreprinderile direct sau cabinetele contabile ca serviciu pentru clienți. Estimarea noastră: 10–25 lei pe lună sau comision la finanțare.</dd>
+    <dt>Statut</dt><dd>În vigoare; primul termen nou pe 25 ianuarie 2027.</dd></dl>
+    <p class="src"><a href="https://hotnews.ro/ghid-de-supravietuire-fiscala-in-2027-sapte-reguli-care-te-pot-costa-scump-daca-le-ignori-2444504">HotNews, 29 dec.</a> · <a href="https://www.contzilla.ro/termene-importante-in-2027-in-contabilitate/">Contzilla</a> · <a href="https://financiarul.ro/companii/firmele-din-romania-sub-presiune-la-intrarea-in-2027/">Financiarul</a></p></div>
+
+  <div class="opp"><h3>3. TVA lunar din 2027 pentru firmele care au trecut de 100.000 € cifră de afaceri în 2026, avansurile incluse</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Plătitorii de TVA trimestrial care au depășit 100.000 € în 2026 trec la decont lunar din ianuarie; avansurile facturate intră în calcul. În cursul anului, trecerea la lunar se face imediat doar dacă firma face o achiziție intracomunitară de bunuri; altfel, din anul următor.</dd>
+    <dt>Durerea</dt><dd>12 deconturi pe an în loc de 4, TVA plătit mai devreme, presiune pe cash-flow și onorarii contabile mai mari. Multe firme află abia la primul termen, pe 25 februarie.</dd>
+    <dt>Soluția</dt><dd>Alertă automată de depășire a plafonului calculată din e-Factura și SPV, cu avansurile incluse, plus un tablou de cash-flow pentru TVA lunar; vândut ca modul în programele de facturare sau, sub marca proprie, prin cabinetele contabile.</dd>
+    <dt>Cine plătește</dt><dd>Cabinetele contabile (estimarea noastră: 5–15 lei pe client pe lună) sau IMM-urile direct (30–80 lei pe lună).</dd>
+    <dt>Statut</dt><dd>În vigoare; primul decont lunar se depune pe 25 februarie 2027. Sursele nu dau numărul firmelor afectate.</dd></dl>
+    <p class="src"><a href="https://hotnews.ro/ghid-de-supravietuire-fiscala-in-2027-sapte-reguli-care-te-pot-costa-scump-daca-le-ignori-2444504">HotNews</a> · <a href="https://startupcafe.ro/lista-unui-expert-contabil-7-aspecte-fiscale-si-contabile-de-care-sa-tina-cont-firmele-in-2027-112449">StartupCafe</a></p></div>
+
+  <div class="opp"><h3>4. Bugetul pe 2027 taie investițiile publice cu 38,8 mld. lei, iar constructorii și furnizorii statului riscă plăți întârziate</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Legea bugetului a fost promulgată după ce Curtea Constituțională a respins sesizarea, pe 29 decembrie. Investițiile publice scad la 130,5 mld. lei (5,7% din PIB), de la 169,3 mld. lei în 2026; deficitul țintă e 5,3% din PIB, cu o creștere estimată de 1,9%.</dd>
+    <dt>Durerea</dt><dd>Constructorii, subcontractorii și furnizorii de materiale care depind de contracte publice. Termenul mediu de încasare între firme trece deja de 46 de zile, iar în construcții de 60 (Sierra Quadrant, mai 2026).</dd>
+    <dt>Soluția</dt><dd>Monitorizarea expunerii la clienți publici (ce autorități plătesc târziu, din date publice de execuție bugetară și SEAP); factoring pe creanțe asupra autorităților, prin parteneriat; recuperarea dobânzilor penalizatoare datorate de autorități după Legea 72/2013.</dd>
+    <dt>Cine plătește</dt><dd>IMM-urile din construcții și furnizorii lor. Estimarea noastră: 50–150 € pe lună pentru monitorizare, 1–3% din creanță pentru factoring, onorariu de succes pentru recuperare.</dd>
+    <dt>Statut</dt><dd>Lege promulgată.</dd></dl>
+    <p class="src"><a href="https://www.forbes.ro/presedintele-nicusor-dan-a-promulgat-legea-bugetului-de-stat-pentru-2027-dupa-ce-curtea-constitutionala-a-respins-sesizarea-depusa-de-aur-539823">Forbes România, 29 dec.</a> · <a href="https://www.economica.net/criza-firmelor-din-romania-romanii-renunta-la-srl-si-trec-pe-pfa-risc-urias-din-cauza-socurilor-de-lichiditate-din-cauza-neplatilor-facturilor-intre-companii-lista-rosie-a-companiilor-in-cel-ma_937355.html">Economica</a></p></div>
+
+  <div class="opp"><h3>5. RCA pentru autoturisme: +25% într-un singur trimestru, iar ASF vrea bonus-malus legat de șofer</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Vicepreședintele ASF exclude dublarea prețurilor în 2027 și estimează scumpiri de sub 10%, dar RCA-ul pentru mașinile persoanelor fizice a crescut cu 25% în trimestrul III din 2026, iar prima medie a ajuns la 2.093 de lei în trimestrul II (+21% într-un an). România are 5,4 daune la 100 de vehicule pe an, de 2,5 ori mai multe decât Ungaria; după ASF, o frecvență a daunelor cu 25% mai mică ar reduce prima cu ~20%. ASF propune bonus-malus legat de conducătorul auto, programe de prevenție pentru flote și o hartă a drumurilor cu risc.</dd>
+    <dt>Durerea</dt><dd>Firmele cu flote mici (curierat, service, agenți de vânzări) plătesc prime mari fără să poată arăta asigurătorului că șoferii lor conduc prudent.</dd>
+    <dt>Soluția</dt><dd>Telematică și scor de condus pentru flote IMM, cu un raport pe care firma îl duce la asigurător în negocierea primei; alertă de expirare a RCA pentru toate vehiculele flotei.</dd>
+    <dt>Cine plătește</dt><dd>Firmele cu 5–100 de vehicule și brokerii de asigurări. Estimarea noastră: 5–10 € pe vehicul pe lună.</dd>
+    <dt>Statut</dt><dd><span class="tag warn">propunere</span>Măsurile ASF nu sunt încă legislație; cifrele de piață sunt oficiale.</dd></dl>
+    <p class="src"><a href="https://www.gandul.ro/actualitate/ce-se-va-intampla-cu-tarifele-rca-in-2027-ce-spune-vicepresedintele-asf-sorin-mititelu-21097487/amp">Gândul, 23 dec.</a> · <a href="https://www.stiripesurse.ro/scumpiri-rca-preturi-dublate-ianuarie-ancheta-cotar_3935406">Știripesurse</a> · <a href="https://financiarul.ro/finante-si-banci/tarifele-rca-se-dubleaza-in-piata-crestere-oficiala-de-12-raportata-de-asf/">Financiarul</a></p></div>
+
+  <div class="opp"><h3>6. ANPC controlează după o procedură nouă din 1 ianuarie, cu înregistrări video și „cazier comercial” centralizat</h3><dl>
+    <dt>Ce s-a întâmplat</dt><dd>Ordinul ANPC 803/2026, publicat în Monitorul Oficial nr. 1058 din 28 decembrie, înlocuiește procedura din 2024. Acoperă controalele operative, tematice, pe reclamații și de verificare a măsurilor, inclusiv online și în vamă. Inspectorii folosesc înregistrări audio-video și trec fiecare act de control în platforma „cazier comercial” până la ora 9:00 a zilei următoare.</dd>
+    <dt>Durerea</dt><dd>Magazinele online mici și medii, HoReCa și retailul: nu apar amenzi noi, dar istoricul de sancțiuni devine urmărit și centralizat, deci o a doua abatere costă mai mult.</dd>
+    <dt>Soluția</dt><dd>„Pre-control ANPC”: listă de verificare pentru prețuri, etichetare, retur, garanții și termeni și condiții; dosar de conformitate gata de prezentat la control; reverificare trimestrială.</dd>
+    <dt>Cine plătește</dt><dd>Magazinele online și fizice. Estimarea noastră: 150–500 lei pe audit sau 30–100 lei pe lună pentru reverificare.</dd>
+    <dt>Statut</dt><dd>În vigoare din 1 ianuarie 2027. <span class="tag warn">neconfirmat</span>dacă firmele își vor putea consulta propriul „cazier comercial”.</dd></dl>
+    <p class="src"><a href="https://alba24.ro/wp-content/uploads/2026/12/Ordinul-presedintelui-ANPC-nr.-803.pdf">Ordinul ANPC 803/2026 (PDF, Alba24)</a></p></div>
+
+  <div class="item"><h3>Tot pe radar</h3>
+    <p><strong>Gaze pentru casnici până în martie 2028, firmele mici pe piața liberă:</strong> un proiect de ordonanță al Ministerului Energiei (24 decembrie) prevede un preț administrat al gazului de 120 lei/MWh între 1 aprilie 2027 și 31 martie 2028, cu un preț final mediu estimat de ~276,66 lei/MWh, doar pentru casnici și energia termică pentru populație. Brutăriile, restaurantele și atelierele nu sunt incluse. Nișă: agregarea consumului IMM-urilor și negocierea contractelor de gaz, cu onorariu din economie <span class="tag warn">proiect</span>(<a href="https://www.economica.net/protectia-pentru-consumatorii-de-gaze-se-prelungeste-pana-in-2028-cat-ar-urma-sa-plateasca-romanii-pe-mwh-din-aprilie-2027_1008064.html/amp">Economica</a>).</p>
+    <p><strong>Actualizare, Pilonul II:</strong> legea nouă intră în vigoare pe 5 ianuarie, dar plățile după regulile noi (cel mult 30% deodată, restul lunar) încep abia după autorizarea primului fond de plată, estimată spre finalul lui 2027. Sumele sub ~15.372 de lei se pot lua integral sau în cel mult 12 luni. Un simulator „regula veche vs. regula nouă” trebuie să evite recomandarea individualizată, care poate cădea sub reglementarea ASF (<a href="https://hotnews.ro/din-5-ianuarie-noi-reguli-pentru-pensiile-private-ale-românilor-2432696">HotNews</a>).</p></div>
+</section>
+
+<section id="miscari">
+  <p class="kicker">05 · Mișcări pe care le-ai putea face</p>
+  <h2>Ce aș testa în următoarele 3 zile</h2>
+  <ol class="moves">
+    <li><strong>Listă de verificare „Regulamentul mașini” pentru integratori.</strong> Un document de două pagini cu diferențele față de directivă și testul „modificării substanțiale”, trimis la 20 de integratori de automatizări și producători de utilaje înainte de 20 ianuarie. Cine răspunde primește ofertă de audit.</li>
+    <li><strong>Alertă „25 ianuarie + TVA lunar” pentru cabinete contabile.</strong> Un tabel care ia cifra de afaceri din 2026 (cu avansuri) și impozitul micro estimat și produce mesajul pentru fiecare client. Îl oferi gratuit la 10 cabinete și vezi câte vor versiunea automată legată de SPV.</li>
+    <li><strong>Pre-control ANPC pentru magazine online.</strong> O listă de 30 de verificări (prețuri, retur, garanții, termeni) aplicată pe 5 magazine WooCommerce sau Shopify românești; trimiți fiecăruia raportul gratuit și propui reverificare trimestrială.</li>
+    <li><strong>Audit de securitate pentru stack-ul AI al agențiilor.</strong> Inventar de chei, bugete pe aplicație și verificarea patch-urilor Next.js, pornind de la cazul LiteLLM. Preț fix, oferit la 10 agenții web care vând produse cu AI.</li>
+    <li><strong>„De la imaginea AI la deviz” pentru cofetării și tâmplării.</strong> Un formular în care clientul încarcă imaginea, iar atelierul primește o variantă fezabilă și un deviz estimativ. Testezi cu 3 cofetării din oraș care primesc deja astfel de cereri.</li>
+    <li><strong>Agent de căutare de job pentru piața românească, după modelul Anti Job Board.</strong> Un MVP care găsește rolurile noi de la firmele locale și scrie e-mailuri pe care candidatul le aprobă înainte de trimitere. Îl testezi cu 20 de utilizatori la 10–20 € pe lună.</li>
+  </ol>
+  <p class="meta">Sunt ipoteze de testat, nu recomandări de investiție. Mișcările 2, 4 și 6 implică date ale clienților sau trimiteri de e-mailuri în numele lor și cer acordul lor și respectarea GDPR; mișcarea 1 nu înlocuiește evaluarea unui organism notificat sau consultanța juridică.</p>
+</section>
+</main>
+
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Ediție produsă automat din patru desk-uri de research (Idei &amp; Indie Hackers; AI; Startupuri finanțate; Oportunități RO/UE), pe baza căutărilor web din 1 ianuarie 2027. Fiecare cifră are link la sursă. <strong>„Raportat”</strong> = cifră declarată de companie sau fondator ori preluată dintr-un agregator, neauditată. <strong>„Verificat TrustMRR”</strong> = cifră sincronizată automat din procesatorul de plăți al vânzătorului (Stripe, Whop, Dodo Payments), așa cum apare pe TrustMRR (nu e un audit). <strong>„Neconfirmat” / „zvonit” / „în negociere”</strong> = informație dintr-o singură sursă secundară, contradictorie sau din discuții nefinalizate. <strong>„Proiect” / „propunere”</strong> = act normativ sau măsură în consultare, neadoptată. Reperele de preț din secțiunea 04 și multiplii de evaluare din secțiunea 01 sunt calculele redacției. Semnalele publicate în edițiile anterioare nu au fost repetate, cu excepția actualizărilor marcate.</p>
+  <p>Limitări ale acestei ediții (după a doua încercare): raportul original Anthropic Economic Index (anthropic.com) și interviul Trending Topics despre Otterly.AI au cerut o aprobare de acces care a expirat în rularea automată, și la reîncercare la fel; am folosit preluările indicate la fiecare semnal. Pagina de pe TrustMRR a unei listări anonime și pagina vcbacked.co cu rundele din 29 decembrie n-au putut fi deschise; lista Sifted cu cele mai mari 20 de runde europene din 2026 e cu plată și s-a putut citi doar introducerea. Firul „Ask HN” din decembrie e prea lung pentru citire completă; prima treime nu conține cifre de venit. Reddit, Hacker News, Product Hunt și Indie Hackers n-au întors prin căutare fire recente cu cifre. N-am găsit runde noi din România în 24 decembrie–1 ianuarie. Profit.ro blochează accesul automat și n-a fost folosit.</p>
+  <p>Nu este consultanță juridică, fiscală sau financiară.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+
+</div></div>
+
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
