@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Radar — Analiză de piață · 1 ianuarie 2027</title>
+<meta name="description" content="Trei idei din ediția nr. 30 a Business Radar, verificate pe piețele din România, Europa și Asia (Japonia).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f1ea;--paper:#fffdf8;--card:#ffffff;--ink:#1c1a17;--muted:#655e54;--rule:#e2dbcd;--accent:#b3261e;--accent-soft:#f6e4e0;--tag:#efe9dd;--link:#8a1c15;--bar:#b3261e;--track:#efe9dd;--focus:#1d5fd1;--shadow:0 1px 2px rgba(40,30,20,.06),0 4px 14px rgba(40,30,20,.05);--nav-h:52px;--serif:"Newsreader",Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121110;--paper:#181715;--card:#1f1e1b;--ink:#ece7de;--muted:#a59d90;--rule:#34302a;--accent:#ef6b5f;--accent-soft:#3a2522;--tag:#2a2824;--link:#f39a90;--bar:#d9574b;--track:#2a2824;--focus:#7fb0ff;--shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--link);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:6px;font-family:var(--sans);font-size:14px}
+.skip:focus{left:8px}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(var(--p,0));z-index:30;pointer-events:none}
+.sans,.kicker,.meta,.tag,nav.toc,.src,footer,.masthead .edline,.tools,.totop,.chart,.stats{font-family:var(--sans)}
+.wrap{max-width:1360px;margin:0 auto}
+.paper{padding:8px 16px 32px}
+/* masthead */
+.masthead{text-align:center;border-bottom:3px double var(--ink);padding:18px 0 14px;grid-area:head}
+.masthead .edline{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:12px}
+.masthead h1{font-size:clamp(42px,9vw,84px);line-height:1;margin:6px 0 6px;font-weight:700;letter-spacing:-.025em}
+.masthead h1 a{color:inherit;text-decoration:none}
+.masthead .tagline{font-style:italic;color:var(--muted);margin:0 auto;max-width:none}
+/* navigare: pastile pe mobil, coloană laterală pe ecrane mari */
+nav.toc{grid-area:nav;position:sticky;top:0;z-index:20;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;font-size:14px;font-weight:500;margin:0 -16px;padding:8px 16px;background:var(--paper);border-bottom:1px solid var(--rule);min-height:var(--nav-h);align-items:center}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:0 0 auto;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;white-space:nowrap;background:var(--tag);border:1px solid transparent;transition:background .15s,color .15s}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc a.active{background:var(--accent);color:var(--paper);font-weight:700}
+.tools{grid-area:tools;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;color:var(--muted);padding:14px 0 0}
+.tools button{font:inherit;font-weight:600;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:9px 16px;cursor:pointer;min-height:42px;box-shadow:var(--shadow)}
+.tools button::before{content:"☰  "}
+.tools button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+main{grid-area:main;min-width:0}
+footer{grid-area:foot}
+/* secțiuni */
+section{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.kicker{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin:0 0 10px}
+h2{font-size:clamp(24px,3.2vw,36px);line-height:1.18;margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance;max-width:34em}
+.dek{color:var(--muted);font-style:italic;margin:0 0 18px;font-size:16px;max-width:52em}
+h3{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.005em}
+p{max-width:44em}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0 0 14px;box-shadow:var(--shadow)}
+.item p{margin:6px 0}
+.meta{font-size:13.5px;color:var(--muted);line-height:1.6}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;background:var(--tag);color:var(--muted);padding:2px 7px;border-radius:4px;margin-right:4px;vertical-align:1px}
+.tag.warn{background:var(--accent-soft);color:var(--accent)}
+.src{font-size:13px;color:var(--muted);word-break:break-word;line-height:1.7;margin-top:8px!important}
+.src a{padding:2px 0}
+code{font-size:.85em;background:var(--tag);padding:1px 5px;border-radius:4px}
+/* Pe scurt */
+.brief .lead{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:1fr;gap:12px;font-size:17px}
+.brief .lead li{background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow);margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:0 16px}
+.grid>.item{margin-bottom:14px}
+/* oportunități */
+.opp{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--accent);padding:16px 18px;margin:0 0 16px;border-radius:12px;box-shadow:var(--shadow)}
+.opp h3{margin-bottom:8px}
+.opp dl{margin:0;display:grid;grid-template-columns:1fr;gap:2px}
+.opp dt{font-family:var(--sans);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-top:10px}
+.opp dd{margin:0;font-size:17px}
+ol.moves{padding-left:0;list-style:none;counter-reset:mv;display:grid;grid-template-columns:1fr;gap:12px}
+ol.moves li{counter-increment:mv;position:relative;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px 14px 58px;box-shadow:var(--shadow);margin:0}
+ol.moves li::before{content:counter(mv);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.radar-list li{margin:6px 0}
+/* grafice: bare orizontale, o singură serie, valori etichetate direct */
+.charts{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 18px}
+.chart{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 18px;margin:0;box-shadow:var(--shadow)}
+.chart figcaption{margin:0 0 12px}
+.chart figcaption strong{display:block;font-size:15px;color:var(--ink)}
+.chart figcaption span{display:block;font-size:12.5px;color:var(--muted)}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(84px,32%) 1fr auto;align-items:center;gap:10px;font-size:13px;padding:3px 4px;border-radius:6px}
+.bar:hover{background:var(--tag)}
+.bar .bl{color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .bt{height:14px;background:var(--track);border-radius:0 4px 4px 0;overflow:hidden}
+.bar .bt i{display:block;height:100%;width:var(--v);background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bar .bv{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right;min-width:64px}
+.chart .src{margin-top:10px!important}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.charttip{position:fixed;z-index:40;pointer-events:none;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:12.5px;padding:6px 9px;border-radius:6px;max-width:260px;opacity:0;transition:opacity .1s}
+/* arhivă */
+.archive ul{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:1fr;gap:10px}
+.archive li{background:var(--card);border:1px solid var(--rule);border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 16px;box-shadow:var(--shadow)}
+.archive li a{display:block;padding:14px 0;flex:1 1 auto;text-decoration:none;font-weight:600}
+.archive li a:hover{text-decoration:underline}
+.archive li .meta{white-space:nowrap}
+.archive li:first-child{border-color:var(--accent)}
+.archive li:first-child a::after{content:"Nou";font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--accent);color:var(--paper);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:2px}
+footer{font-size:13.5px;color:var(--muted);padding:20px 0 8px;border-top:3px double var(--ink);margin-top:14px}
+footer h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 4px;color:var(--ink)}
+footer p{margin:6px 0;max-width:none}
+.backlink{font-size:14px;text-align:center;padding:12px 0 0}
+.backlink a{display:inline-block;padding:8px 12px}
+/* tabletă */
+@media (min-width:720px){
+  .paper{padding:8px 28px 40px}
+  nav.toc{margin:0 -28px;padding:8px 28px}
+  .grid.two{grid-template-columns:1fr 1fr}
+  .brief .lead{grid-template-columns:1fr 1fr}
+  .brief .lead li:last-child:nth-child(odd){grid-column:1/-1}
+  .charts{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .opp dl{grid-template-columns:140px 1fr;gap:8px 14px}.opp dt{margin-top:4px}
+  ol.moves{grid-template-columns:1fr 1fr}
+  .archive ul{grid-template-columns:1fr 1fr}
+}
+/* desktop: cuprins lateral fix, conținut lat */
+@media (min-width:1100px){
+  .paper{display:grid;grid-template-columns:210px minmax(0,1fr);grid-template-areas:"head head" "nav tools" "nav main" "nav foot";column-gap:40px;padding:8px 40px 48px}
+  nav.toc{flex-direction:column;align-items:stretch;align-self:start;top:16px;margin:24px 0 0;padding:14px 10px;gap:4px;background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);overflow:visible;grid-row:2/5}
+  nav.toc::before{content:"Cuprins";font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 12px 8px}
+  nav.toc a{background:transparent;border-radius:8px;padding:10px 12px;border-left:3px solid transparent}
+  nav.toc a:hover{background:var(--tag);border-color:transparent;border-left-color:var(--accent)}
+  nav.toc a.active{background:var(--accent-soft);color:var(--accent);border-left-color:var(--accent)}
+  .grid.two{grid-template-columns:repeat(3,1fr)}
+  #ro-eu{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;align-items:start}
+  #ro-eu>:not(.opp){grid-column:1/-1}
+  #ro-eu>.kicker{justify-self:start}
+  .opp dl{grid-template-columns:1fr;gap:2px}.opp dt{margin-top:10px}
+  ol.moves{grid-template-columns:repeat(3,1fr)}
+  .archive ul{grid-template-columns:repeat(3,1fr)}
+  .brief .lead{grid-template-columns:repeat(3,1fr)}
+  .brief .lead li:last-child:nth-child(odd){grid-column:auto}
+}
+/* mod „doar titluri” */
+body.skim .item>p:not(.meta),body.skim .item>.src,body.skim .item .meta,body.skim .opp>dl,body.skim .opp>.src,body.skim .dek{display:none}
+body.skim .item.open>p,body.skim .item.open>.src,body.skim .item.open .meta,body.skim .opp.open>.src{display:block}
+body.skim .opp.open>dl{display:grid}
+body.skim .item,body.skim .opp{padding-top:12px;padding-bottom:12px}
+body.skim .item h3,body.skim .opp h3{cursor:pointer;position:relative;padding-right:28px;margin:0}
+body.skim .item h3::after,body.skim .opp h3::after{content:"+";position:absolute;right:0;top:0;color:var(--accent);font-family:var(--sans);font-weight:700;font-size:20px;line-height:1.2}
+body.skim .open h3::after{content:"–"}
+body.skim .open h3{margin-bottom:6px}
+.totop{position:fixed;right:16px;bottom:16px;z-index:25;width:48px;height:48px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+@media print{nav.toc,.progress,.totop,.tools,.skip{display:none!important}body{background:#fff}.paper{display:block}.item,.opp,.chart,.stat{box-shadow:none}}
+</style>
+<body>
+<div class="wrap"><div class="paper">
+
+
+
+<header class="masthead">
+  <div class="edline"><span>Business Radar · Analiză de piață</span><span>Vineri, 1 ianuarie 2027</span><span>Ediția analizată: nr. 30</span></div>
+  <h1><a href="../index.html">Business Radar</a></h1>
+  <p class="tagline">Trei idei din ediția nr. 30, verificate pe piețele din România, Europa și Asia (accent pe Japonia)</p>
+</header>
+
+<nav class="toc" aria-label="Cuprins">
+  <a href="#verdict">Pe scurt</a><a href="#idee-1">Ideea 1</a><a href="#idee-2">Ideea 2</a><a href="#idee-3">Ideea 3</a><a href="../editii/ed-2027-01-01.html">Ediția analizată</a>
+</nav>
+
+<main>
+<section id="verdict" class="brief">
+  <p class="kicker">Pe scurt</p>
+  <h2>Devizul din imaginea AI pentru cofetării are loc liber în România: n-am găsit niciun produs local. Piața e însă mică, ~7.000 de firme, iar nimeni n-a dovedit încă că ar plăti. Conformarea la Regulamentul UE privind mașinile are nevoia cea mai clară și un termen fix, 20 ianuarie, dar merge doar ca nișă ieftină, în română, lângă TÜV și SGS. Agentul de căutare de job e deja aglomerat în Europa de Vest și în Japonia și rămâne o nișă locală</h2>
+  <div class="stats" role="list">
+    <div class="stat" role="listitem"><b>Nișă (RO, Est)</b><span>Conformare la Regulamentul UE 2023/1230 privind mașinile, pentru integratori, producători mici și importatori de utilaje</span></div>
+    <div class="stat" role="listitem"><b>Nișă (RO)</b><span>Agent AI de căutare de job pentru România, cu e-mailuri aprobate de candidat</span></div>
+    <div class="stat" role="listitem"><b>Loc liber (RO)</b><span>„De la imaginea AI la deviz” pentru cofetării și ateliere care lucrează la comandă</span></div>
+  </div>
+  <ul class="lead">
+    <li><strong>Regulamentul mașini:</strong> în România există ~1.420 de firme care fabrică mașini (Eurostat, 2024), iar 9,5% din importurile de utilaje vin din China. TÜV SÜD, TÜV Rheinland și SGS vând servicii pentru noul regulament, dar fără prețuri publice. N-am găsit niciun consultant mic cu pachete la preț fix în română. În vest piața e plină de software (Safexpert, CE-Copilot, AFRY). În Asia, un jucător român ar avea o șansă doar ca reprezentant autorizat ieftin în UE pentru producătorii chinezi.</li>
+    <li><strong>Agentul de job:</strong> pe eJobs s-au trimis 10,4 milioane de aplicări în primele nouă luni din 2026, ~65 pe anunț. Durerea e reală. CareerBoom.ai are deja interfață în română și auto-aplicare, iar HiringCafe oferă gratuit un agent similar. Cadrul legal e strict: LinkedIn interzice mesajele automate, iar trimiterea în volum se lovește de Legea 506/2004 și de GDPR. Produsul trebuie să scrie ciorne, pe care candidatul le trimite el. Japonia nu e o piață realistă.</li>
+    <li><strong>Devizul din imagine:</strong> un tort cu decor 3D costă 180–250 lei/kg. În România n-am găsit nicio unealtă care să transforme poza clientului în deviz, doar platforma de cereri de ofertă Brig. În SUA și Filipine există deja Outside Agent și Genie.ph. Uneltele de calcul al costului pentru cofetari costă 9–18 $ pe lună. Plafonul estimat în România e de ~1.000–3.200 € pe lună, deci ideea se poate testa ieftin, dar nu face o afacere mare fără extindere în regiune.</li>
+  </ul>
+</section>
+
+<section id="idee-1">
+  <p class="kicker">Ideea 1</p>
+  <h2>Conformare la Regulamentul UE 2023/1230 privind mașinile pentru integratori, producători mici și importatori de utilaje</h2>
+  <p class="dek">Pachetul conține o analiză de diferențe „directivă → regulament”, o listă de verificare pentru „modificarea substanțială” (cine modifică substanțial o mașină devine legal producătorul ei), instrucțiuni și declarații de conformitate digitale, cu cod QR, și un audit al securității cibernetice pentru funcțiile de siguranță. Plătesc producătorii IMM, integratorii de automatizări, importatorii de utilaje din Asia și fabricile care își modifică singure liniile. Ideea vine din semnalul „Regulamentul UE privind mașinile se aplică din 20 ianuarie, iar cine modifică substanțial o mașină devine legal producătorul ei” (secțiunea 04) și din mișcarea „Listă de verificare «Regulamentul mașini» pentru integratori” (secțiunea 05) din <a href="../editii/ed-2027-01-01.html">ediția din 1 ianuarie</a>.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>TÜV SÜD România are o pagină dedicată Regulamentului 2023/1230, cu instruire, evaluare ca organism notificat, securitate cibernetică și AI. TÜV Rheinland România vinde siguranță funcțională pentru utilaje, iar SGS România vinde conformitate pentru mașini. Niciunul nu publică prețuri. Pagina de marcaj CE a TÜV SÜD citează încă Directiva 2006/42/CE. ISCIR acoperă doar echipamentele sub presiune și de ridicat. N-am găsit consultanți mici sau software românesc pentru marcajul CE al mașinilor. Asta nu înseamnă că nu există, pentru că multe firme mici nu apar în căutări.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>În 2024 erau ~1.420 de firme active în fabricarea de mașini (diviziunea C28), cu o producție de ~5,7 mld. € (Eurostat, citat de GTAI). Din importurile de mașini și echipamente, 26% vin din Germania, 9,5% din China și 7,2% din Italia (UN Comtrade, 2024). Dacă 5–10% dintre producători cumpără un audit de 1.500 €, rezultă ~100–200 de audituri, adică ~105–215 mii € (estimare), fără integratori și fabricile care își modifică liniile.</dd>
+    <dt>Prețuri</dt><dd>Nu există prețuri publice în România. Reperul din ediție, 1.500–5.000 € pe audit, se potrivește cu prețurile europene (vezi mai jos).</dd>
+    <dt>Bariere</dt><dd>Consultanța nu cere acreditare. Pentru cele șase categorii de mașini cu risc ridicat, însă, evaluarea o poate face doar un organism notificat. Răspunderea profesională e reală și cere asigurare. Clienții au încredere în marca TÜV, iar mulți vor spune că „se ocupă furnizorul”.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: marii jucători sunt prezenți, dar scumpi și fără pachete fixe. Unghiul liber sunt verificările cu preț fix, în română, pentru firme cu 5–50 de angajați și pentru importatori.</dd></dl>
+    <p class="src"><a href="https://www.tuvsud.com/ro-ro/industrii/industrie-si-fabricatie/linii-automatizate-si-robotizate/regulamentul-privind-masini">TÜV SÜD România · regulament</a> · <a href="https://www.tuvsud.com/ro-ro/industrii/industrie-si-fabricatie/machinery-safety/marcaj-ce-pentru-echipamente-industriale">TÜV SÜD · marcaj CE</a> · <a href="https://tuv.com/ro-ro/ciclul-de-viata-industrial/etapele-ciclului-de-viata/inginerie-si-proiectare/siguranta-functionala-a-utilajelor">TÜV Rheinland România</a> · <a href="https://www.sgs.com/en-ro/service-groups/machinery-compliance">SGS România</a> · <a href="https://technical-regulation-information-system.ec.europa.eu/sl/notification/27870/print">TRIS · ISCIR</a> · <a href="https://www.rubinian.com/regulamentul-2023-1230-masini">Rubinian · textul regulamentului</a> · <a href="https://www.gtai.de/de/trade/rumaenien-wirtschaft/maschinen-anlagenbau">GTAI · construcția de mașini în România</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat în vest, nișă în est</h3><dl>
+    <dt>Cine o face deja</dt><dd>Pilz, Bureau Veritas, Intertek și UL vând servicii pentru 2023/1230, inclusiv analize de securitate cibernetică (IEC 62443, IEC/TS 63074). La software există Safexpert (Austria), CE-Copilot (Germania), AFRY (Suedia) și CE Gate. Conformitatea de produs atrage bani: Certivity a luat 13,3 mil. € (iulie 2025), Complir 11 mil. $ (septembrie 2026), CRACI 1,4 mil. € pentru Cyber Resilience Act (mai 2026).</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Regulamentul se aplică direct în toată UE, fără perioadă de tranziție. Marea Britanie a decis pe 25 februarie 2026 să recunoască în continuare marcajul CE și să-și actualizeze regulile „similar” cu UE, dar nu identic. Cerințele de securitate cibernetică se suprapun cu Cyber Resilience Act și cu AI Act.</dd>
+    <dt>Prețuri</dt><dd>CE Gate: analiză de diferențe de la 290 €, dosar tehnic de la 900 €. Consultanță CE: 800–5.000 € pe produs (Compliancegate). Safexpert: licențe de la 1.155 € la 5.633 €. CE-Copilot: 99–359 € pe lună la plata anuală, 155–519 € fără angajament (toate raportate; la Safexpert, potrivirea preț–pachet e dedusă dintr-un PDF amestecat).</dd>
+    <dt>Bariere</dt><dd>În vest concurezi cu mărci consacrate și cu software matur. În est nu am date despre ofertele locale.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în Europa de Vest. În Europa de Est există o nișă posibilă pe limbă și preț, dar doar ca observație: n-am găsit oferte locale cu prețuri publice, iar date despre cerere nu am.</dd></dl>
+    <p class="src"><a href="https://www.pilz.com/en-INT/services/ce-marking/index.html">Pilz</a> · <a href="https://cybersecurity.bureauveritas.com/uploads/factsheets/Machinery-Regulation-Services-Bureau-Veritas-Cybersecurity-EN-1.0.pdf">Bureau Veritas</a> · <a href="https://www.intertek.com/industrial-equipment/machinery-regulation">Intertek</a> · <a href="https://www.ibf-solutions.com/fileadmin/dateidownloads/safexpert-preisliste-2026-en.pdf">Safexpert · listă de prețuri 2026</a> · <a href="https://omr.com/en/reviews/product/ce-copilot-de/pricing">OMR · CE-Copilot</a> · <a href="https://cegate.pages.dev/pricing.html">CE Gate</a> · <a href="https://afry.com/en/service/ce-marking-subscription">AFRY</a> · <a href="https://www.compliancegate.com/ce-marking-cost/">Compliancegate</a> · <a href="https://www.htgf.de/en/certivity-series-a/">HTGF · Certivity</a> · <a href="https://tech.eu/2026/09/16/copenhagens-complir-raises-11m-to-tackle-product-compliance-bottlenecks/">Tech.eu · Complir</a> · <a href="https://tech.eu/2026/05/19/craci-raises-eur14m-for-eu-cybersecurity-compliance-platform">Tech.eu · CRACI</a> · <a href="https://www.gov.uk/government/calls-for-evidence/machinery-safety-legislation-call-for-evidence/outcome/government-response-to-the-call-for-evidence-on-machinery-safety-legislation">GOV.UK</a> · <a href="https://blog.se.com/industry/machine-and-process-management/2026/05/14/from-compliance-to-capability-how-europes-cyber-regulations-are-reshaping-machinery-engineering/">Schneider · CRA și AI Act</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: loc pentru nișă (reprezentant în UE), nu în Japonia direct</h3><dl>
+    <dt>Cine o face deja</dt><dd>TÜV SÜD Japonia a fost primul organism notificat din lume pentru noul regulament. TÜV Rheinland Japonia vinde siguranța mașinilor și securitate cibernetică pentru sistemele industriale. JETRO publică un ghid de autodeclarare CE, realizat de VDE Japan. Consultanți mici japonezi: QSES, 海外認証PRO (Tender Loving Care Service, cu un ghid „de la directivă la regulament”) și AssistCE.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Orice producător asiatic care vinde utilaje în UE trebuie să se conformeze. Pentru unul din afara UE, rolul de reprezentant autorizat în UE e explicit în regulament (JETRO).</dd>
+    <dt>Prețuri</dt><dd>În Japonia: ~150.000 ¥ pe om-zi de consultanță, ~4,5 mil. ¥ pentru un proiect complet (blog de consultant, 2020) și un cost total al marcajului CE de 1–20 mil. ¥ (AssistCE). Reprezentant autorizat în UE: de la 1.500 € pe an, iar pentru mașini industriale de la 3.500 € pe familie de modele pe an (ecocomply). Un ghid Alibaba pentru exportatorii chinezi dă 5.000–20.000 € pentru consultanța completă (anecdotic). Toate sunt raportate.</dd>
+    <dt>Bariere</dt><dd>Limba japoneză, relațiile locale și reputația TÜV în Japonia. Rolul de reprezentant autorizat sau de importator aduce răspundere legală în UE.</dd>
+    <dt>Verdict</dt><dd>În Japonia piața e deservită de TÜV și de consultanți locali. Pentru o firmă din România, șansa realistă e să fie reprezentantul autorizat ieftin în UE al producătorilor mici din China, asigurat corespunzător.</dd></dl>
+    <p class="src"><a href="https://www.tuvsud.com/ja-jp/press-and-media/2024/september/tuev-sued-becomes-the-worlds-first-notified-body-for-the-new-machinery-regulation">TÜV SÜD Japonia</a> · <a href="https://tuv.com/jp-ja/industrial-machinery-components/machine-safety">TÜV Rheinland Japonia</a> · <a href="https://www.Jetro.go.jp/ext_images/_Reports/02/2023/34c198d9628fe97f/202310.pdf">JETRO · ghid CE</a> · <a href="https://mono.ipros.com/product/detail/2000063386">QSES</a> · <a href="https://mono.ipros.com/product/detail/2001487333">海外認証PRO</a> · <a href="https://assistce.co.jp/columns/ce%E3%83%9E%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E3%81%AB%E3%81%84%E3%81%8F%E3%82%89%E3%81%8B%E3%81%8B%E3%82%8B%EF%BC%81%EF%BC%9F/">AssistCE · costuri</a> · <a href="https://msdco.hatenablog.com/entry/2020/10/04/154949">blog msdco · tarif pe om-zi</a> · <a href="https://ecocomply.ai/blog/preview-refresh-2-eu-authorised-representative-ar-complete-guide-for-non-eu-manufacturers">ecocomply · reprezentant autorizat</a> · <a href="https://seller.alibaba.com/blogs/2026/southeast-asia/machinery-equipment/ce-machinery-directive-2027-regulation-compliance-alibaba-exporter-guide">Alibaba · ghid pentru exportatori</a></p>
+  </div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> o pagină în română, „Verificare Regulament 2023/1230 în 48 de ore, 290–490 € preț fix” (preț de testat, aliniat la CE Gate), cu o listă de verificare gratuită pentru „modificarea substanțială”, descărcabilă în schimbul adresei de e-mail. Trimiți 50 de mesaje pe LinkedIn și pe e-mail către integratori și producători C28 (lista din ONRC sau din anuare) și postezi în 2–3 grupuri de automatizări. Ții un webinar gratuit de 30 de minute, „Ce se schimbă pe 20 ianuarie”, înainte de termen. Distribuitorii de componente de siguranță și firmele de SSM pot fi parteneri care te recomandă.</p>
+    <p><strong>Ce măsori:</strong> cel puțin 3 apeluri de calificare și cel puțin o comandă fermă sau un avans plătit.</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 5 descărcări și niciun apel; răspunsul dominant e „se ocupă furnizorul” sau „lucrăm cu TÜV”; clienții spun că mașinile lor sunt deja conforme, pentru că regulamentul nu atinge mașinile introduse pe piață înainte de 20 ianuarie 2027.</p>
+  </div>
+</section>
+
+<section id="idee-2">
+  <p class="kicker">Ideea 2</p>
+  <h2>Agent AI de căutare de job pentru România, cu e-mailuri către cei care angajează, aprobate de candidat</h2>
+  <p class="dek">Agentul găsește rolurile noi de la firmele românești și scrie e-mailuri personalizate către cei care decid angajarea. Candidatul aprobă fiecare e-mail înainte să plece. Plătește candidatul, pe un abonament de consum de 10–20 € pe lună. Ideea vine din semnalul „«The Anti Job Board» (Marea Britanie): agent care scrie în locul candidatului, 33.933 $ MRR la două luni, cerut 600.000 $” (secțiunea 01) și din mișcarea „Agent de căutare de job pentru piața românească, după modelul Anti Job Board” (secțiunea 05) din <a href="../editii/ed-2027-01-01.html">ediția din 1 ianuarie</a>. <strong>Precizare față de ediție:</strong> cercetarea n-a putut reconfirma cifrele TrustMRR. Pe Peerlist, produsul apare lansat în săptămâna 9 din 2026, nu pe 1 noiembrie, cu prețuri de 9 $, 19 $ și 199 $ pe lună și fără MRR. Verifică direct pagina TrustMRR înainte să folosești reperul.</p>
+
+  <div class="opp"><h3>România: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>eJobs, BestJobs și LinkedIn sunt platforme pasive de anunțuri. CareerBoom.ai are interfață în română, prețuri în lei, plan gratuit și auto-aplicare prin Greenhouse, Lever și Workday, cu aprobare opțională, dar nu acoperă explicit eJobs sau BestJobs. Startupurile românești cu AI din recrutare, ca Recrutopia (Neurony), lucrează pentru angajator. N-am găsit niciun produs românesc care să scrie direct celui care angajează.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Șomajul BIM a fost 6,3% în octombrie 2026 (524.300 de persoane), iar la tinerii de 15–24 de ani 26,1% în trimestrul III (INS). ANOFM avea 282.167 de șomeri înregistrați în noiembrie. Între ianuarie și august 2026 au fost 10.451 de concedieri colective, cu 26,7% mai multe decât în aceeași perioadă din 2025. Pe eJobs s-au publicat 160.000 de joburi noi în primele nouă luni din 2026 (în scădere) și s-au trimis 10,4 milioane de aplicări (+27%), deci ~65 pe anunț și peste 90 în IT și retail (raportat). 1.000 de abonați la 15 € ar aduce ~15.000 € MRR (estimare).</dd>
+    <dt>Prețuri</dt><dd>Date insuficiente: n-am găsit prețul public al abonamentelor pentru candidați pe eJobs și BestJobs, nici LinkedIn Premium în lei. Prețul de 10–20 € e sub cel practicat în vest, de 28–40 $ (vezi graficul).</dd>
+    <dt>Bariere</dt><dd>LinkedIn interzice mesajele automate în masă și scrapingul. Legea 506/2004 cere consimțământ pentru comunicările comerciale prin e-mail, inclusiv către firme. O candidatură individuală probabil nu e „comercială”, dar volumul automatizat riscă să fie tratat ca spam (interpretarea noastră). Adresele managerilor găsite automat cer un temei legal conform GDPR și informarea lor. Reputația contului Gmail al candidatului limitează trimiterea la 5–10 e-mailuri pe zi.</dd>
+    <dt>Verdict</dt><dd>Loc pentru nișă: „ciorne către cine angajează, pe care le trimiți tu”, legate de anunțurile românești, pentru juniori IT, oameni în reconversie și diaspora care se întoarce. Candidații au însă bugete mici.</dd></dl>
+    <p class="src"><a href="https://www.wall-street.ro/articol/social/rata-somajului-a-scazut-la-63-in-octombrie-2026">Wall-Street.ro · INS</a> · <a href="https://economedia.ro/rata-somajului-a-crescut-in-noiembrie-2026-peste-282-000-de-romani-sunt-fara-loc-de-munca.html">Economedia · ANOFM</a> · <a href="https://financiarul.ro/recesiune/concedierile-in-romania-au-crescut-cu-26-in-primele-zece-luni-din-2026-fata-de-aceleasi-luni-din-2025/">Financiarul · concedieri</a> · <a href="https://www.zf.ro/zf-24/piata-muncii-sub-presiune-160-000-de-joburi-noi-postate-pe-ejobs-ro-in-scadere-si-un-record-de-10-4-milioane-de-aplicari-in-crestere-cu-27-23260663">ZF · eJobs</a> · <a href="https://www.capital.ro/tot-mai-multi-romani-isi-cauta-un-loc-de-munca-peste-130-000-de-candidati-noi-s-au-inscris-pe-ejobs-de-la-inceputul-anului.html">Capital · eJobs</a> · <a href="https://careerboom.ai/ro/ro/functionalitati/aplicare-automata">CareerBoom.ai</a> · <a href="https://www.revistabiz.ro/recrutopia-platforma-romaneasca-de-ai-pentru-recrutare-estimeaza-venituri-de-6-milioane-de-euro-in-acest-an/">Revista Biz · Recrutopia</a> · <a href="https://support.bestjobs.eu/en/knowledge/what-are-the-benefits-of-being-a-premium-talent-subscriber">BestJobs</a> · <a href="https://dev.to/dspv/linkedin-automation-is-it-legal-terms-of-service-explained-2026-46e1">dev.to · termenii LinkedIn (rezumat)</a> · <a href="https://www.avocatnet.ro/articol_53860/Comunic%C4%83rile-comerciale-prin-po%C8%99t%C4%83-electronic%C4%83-Probleme-juridice-asociate.html">Avocatnet · Legea 506/2004</a> · <a href="https://peerlist.io/tannishtha/project/the-anti-job-board">Peerlist · The Anti Job Board</a> · <a href="https://index.dodopayments.com/the-anti-job-board">Dodo · The Anti Job Board</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: aglomerat în engleză, nișă în limbile mici</h3><dl>
+    <dt>Cine o face deja</dt><dd>Jack &amp; Jill (Marea Britanie) a luat o rundă Series A de 40 mil. $, 60 mil. $ în total, și spune că a aranjat 25.000 de interviuri. HiringCafe a luat 6,8 mil. $ pre-seed în septembrie 2026 pentru un agent gratuit pentru candidați și raporta 2,45 mil. de utilizatori activi lunar în noiembrie. Mai există JobCopilot, AIApply, Teal, Jobright și Loopcv (Grecia). Sonara s-a închis, iar activele au ajuns la BOLD.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Șomajul în UE era 6,2% în octombrie 2026, adică 13,9 mil. de persoane (Eurostat, prin Destatis).</dd>
+    <dt>Prețuri</dt><dd>JobCopilot ~28–31,50 $, AIApply Pro 29 $ (auto-aplicarea se plătește separat, în credite), Teal+ 29 $, Jobright Turbo 39,99 $, Loopcv de la 9,99 € pe lună (raportat).</dd>
+    <dt>Bariere</dt><dd>Obligațiile AI Act pentru sistemele de recrutare cu risc ridicat au fost amânate la 2 decembrie 2027 și privesc în principal angajatorii și uneltele lor de selecție. O unealtă folosită de candidat probabil nu intră aici (estimare). Faptul că un jucător finanțat oferă agentul gratuit împinge prețurile în jos.</dd>
+    <dt>Verdict</dt><dd>Aglomerat în engleză. Piețele mici cu limbă și anunțuri proprii (România, Bulgaria, Ungaria, Cehia, Grecia) par prost acoperite de uneltele americane, dar e o estimare: n-am găsit un studiu care s-o confirme.</dd></dl>
+    <p class="src"><a href="https://siliconangle.com/2026/09/16/jack-jill-raises-40m-to-change-the-face-of-job-hunting-with-ai-agents/">SiliconANGLE · Jack &amp; Jill</a> · <a href="https://thenextweb.com/news/hiringcafe-6-8m-pre-seed-ai-talent-agent">TNW · HiringCafe</a> · <a href="https://fastcompany.com/91662446/this-startup-founder-thinks-job-seekers-are-looking-in-the-wrong-places">Fast Company · HiringCafe</a> · <a href="https://blog.loopcv.pro/what-happened-to-sonara/">Loopcv · Sonara</a> · <a href="https://blog.loopcv.pro/jobcopilot-review/">Loopcv · JobCopilot</a> · <a href="https://checkthat.ai/brands/aiapply/pricing">CheckThat · AIApply</a> · <a href="https://frontdeskreview.com/software/resume-builders/teal/">FrontDeskReview · Teal</a> · <a href="https://6figr.com/blog/?p=810">6figr · Jobright</a> · <a href="https://blog.loopcv.pro/loopcv-free-vs-paid/">Loopcv · prețuri</a> · <a href="https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Labour-market/EULabourMarketCrisis.html">Destatis · șomaj UE</a> · <a href="https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo">Lewis Silkin · AI Act</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: aglomerat</h3><dl>
+    <dt>Cine o face deja</dt><dd>Piața e dominată de agenți umani de recrutare, gratuiți pentru candidat și plătiți de angajator: Recruit Agent, cu ~820.000 de joburi publice, și doda, cu peste 200.000. Merge și modelul „scout”, în care angajatorul îl contactează pe candidat (BizReach). Startupurile locale cu AI lucrează pe ambele părți. AVACAREER, de exemplu, a strâns 50 mil. ¥ seed pentru un avatar AI al candidatului și un intervievator AI pentru companii.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>3,30 mil. de japonezi și-au schimbat jobul în 2025, iar 10,23 mil. vor să și-l schimbe (Statistics Bureau). Piața plasării de personal pentru posturi de birou a fost ~490 mld. ¥ în anul fiscal 2025, +5,8% (Yano). Toate cifrele sunt raportate.</dd>
+    <dt>Prețuri</dt><dd>BizReach Premium costă 5.478 ¥ pe 30 de zile, ~36 $ (raportat; conversia e estimarea noastră).</dd>
+    <dt>Bariere</dt><dd>Candidații sunt obișnuiți cu servicii gratuite. E-mailurile reci către manageri nu sunt o practică obișnuită, iar eticheta de business cere o japoneză impecabilă.</dd>
+    <dt>Verdict</dt><dd>Aglomerat și nerealist pentru un jucător din România.</dd></dl>
+    <p class="src"><a href="https://www.stat.go.jp/info/mail/pdf/20260213_no1836.pdf">Statistics Bureau of Japan</a> · <a href="https://www.yano.co.jp/press-release/show/press_id/4211">Yano Research</a> · <a href="https://miralab.co.jp/media/ai-career-change-agents/">MiraLab · agenți și BizReach</a> · <a href="https://thebridge.jp/2026/08/nexusadvisors-raises-seed-funding-for-avacareer">The Bridge · AVACAREER</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă un agent AI de căutare de job</strong><span>dolari pe lună, planul plătit principal, 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Jobright Turbo: 39,99 $ pe lună (raportat)"><span class="bl">Jobright</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">40 $</span></div><div class="bar" role="listitem" data-tip="BizReach Premium (Japonia): 5.478 ¥ pe 30 de zile, ~36 $ (conversie estimată la 150 ¥/$)"><span class="bl">BizReach (JP)</span><span class="bt"><i style="--v:91.3%"></i></span><span class="bv">~36 $</span></div><div class="bar" role="listitem" data-tip="AIApply Pro: 29 $ pe lună; auto-aplicarea se plătește separat, în credite (raportat)"><span class="bl">AIApply</span><span class="bt"><i style="--v:72.5%"></i></span><span class="bv">29 $</span></div><div class="bar" role="listitem" data-tip="Teal+: 29 $ pe lună (raportat, date din iunie 2026)"><span class="bl">Teal+</span><span class="bt"><i style="--v:72.5%"></i></span><span class="bv">29 $</span></div><div class="bar" role="listitem" data-tip="JobCopilot: ~28–31,50 $ pe lună (raportat); afișat capătul de jos"><span class="bl">JobCopilot</span><span class="bt"><i style="--v:70.0%"></i></span><span class="bv">~28 $</span></div><div class="bar" role="listitem" data-tip="The Anti Job Board: planul de mijloc, 19 $ pe lună (Peerlist; există și 9 $ și 199 $)"><span class="bl">Anti Job Board</span><span class="bt"><i style="--v:47.5%"></i></span><span class="bv">19 $</span></div><div class="bar" role="listitem" data-tip="Loopcv: de la 9,99 € pe lună, ~11 $ (conversie estimată la 1,10 $/€)"><span class="bl">Loopcv</span><span class="bt"><i style="--v:27.5%"></i></span><span class="bv">~11 $</span></div></div><p class="src">Surse: <a href="https://6figr.com/blog/?p=810">6figr</a> · <a href="https://miralab.co.jp/media/ai-career-change-agents/">MiraLab</a> · <a href="https://checkthat.ai/brands/aiapply/pricing">CheckThat</a> · <a href="https://frontdeskreview.com/software/resume-builders/teal/">FrontDeskReview</a> · <a href="https://blog.loopcv.pro/jobcopilot-review/">Loopcv (JobCopilot)</a> · <a href="https://peerlist.io/tannishtha/project/the-anti-job-board">Peerlist</a> · <a href="https://blog.loopcv.pro/loopcv-free-vs-paid/">Loopcv</a>. Conversiile valutare sunt aproximative.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> în ziua 1 faci o pagină în română, „10 e-mailuri personalizate pe săptămână către managerii firmelor care angajează acum; le aprobi tu”, cu precomandă de 49 de lei pentru prima lună. O listă de așteptare gratuită nu contează ca semnal. În zilele 2–6 postezi în 5–8 grupuri de juniori IT, reconversie și diaspora și trimiți ~30 de mesaje directe celor care au postat „caut job”. Lucrezi manual, fără cod: scrii e-mailurile cu ChatGPT, iar candidatul le trimite din contul lui de Gmail.</p>
+    <p><strong>Ce măsori:</strong> cel puțin 10 precomenzi plătite la 300–500 de vizitatori și o rată de răspuns a managerilor de cel puțin 10% (ținte estimate).</p>
+    <p><strong>Ce ar invalida ideea:</strong> sub 3 plătitori; managerii răspund la mai puțin de 5% din e-mailuri; candidații vor doar varianta gratuită sau vor să plătească doar la angajare; destinatarii reclamă spam sau invocă GDPR.</p>
+  </div>
+</section>
+
+<section id="idee-3">
+  <p class="kicker">Ideea 3</p>
+  <h2>„De la imaginea AI la deviz” pentru cofetării și ateliere care lucrează la comandă</h2>
+  <p class="dek">Clientul încarcă imaginea printr-un formular pe site sau printr-un link din Instagram ori WhatsApp. Atelierul primește o variantă realizabilă, un deviz estimativ (manoperă, materiale, kilograme, etaje) și un filtru pentru cererile nerealiste. Plătește cofetăria sau atelierul, pe un abonament mic. Ideea vine din semnalul „Cofetarii refuză torturi «imposibile» desenate cu AI: un gol pentru ofertarea la comandă” (secțiunea 02) și din mișcarea „«De la imaginea AI la deviz» pentru cofetării și tâmplării” (secțiunea 05) din <a href="../editii/ed-2027-01-01.html">ediția din 1 ianuarie</a>. Semnalul e confirmat: tortul din Ohio, cu buget de 75 $, și estimarea cofetăresei din Melbourne, „90% din inspirații sunt acum AI”, apar în The Guardian (28 decembrie). Sunt declarații ale cofetarilor.</p>
+
+  <div class="opp"><h3>România: loc liber (cu risc mare pe dispoziția de plată)</h3><dl>
+    <dt>Cine o face deja</dt><dd>N-am găsit niciun instrument românesc care să facă deviz din imagine. Brig.ro e o platformă de cereri de ofertă cu asistent AI, pentru torturi și mobilă la comandă. Configuratoarele existente sunt făcute de fiecare brand pentru el: Cupcake Philosophy are unul din 2016, iar pentru mobilă există configuratorul Blum. Odoo are un modul generic pentru cofetării. Despre configuratoare online la Ana Pan sau Dulce Magia n-am găsit date.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>6.661 de firme au ca activitate principală CAEN 1071 (pâine și produse proaspete de patiserie, deci și brutăriile) și 354 au CAEN 1072 (termene.ro, fără să se precizeze câte sunt active). ZF număra în 2022 ~8.600 de cofetării, covrigării și patiserii, din care 1.100 în București. Dacă 1–3% din ~7.000 de firme ar plăti 15 € pe lună, rezultă 70–210 clienți, adică ~1.000–3.200 € pe lună (estimare).</dd>
+    <dt>Prețuri</dt><dd>Un tort la comandă costă 130–250 lei/kg în 2026, iar unul cu decor 3D 180–250 lei/kg (Brig, raportat). N-am găsit unelte românești cu care să compar prețul.</dd>
+    <dt>Bariere</dt><dd>Cofetarii mici s-ar putea să nu plătească nici un abonament mic. Presupunem că mulți iau comenzile pe WhatsApp, dar n-am putut confirma asta cu date. Imaginile cu fețe cad sub GDPR.</dd>
+    <dt>Verdict</dt><dd>Loc liber: n-am găsit concurent direct. Nu există însă nicio dovadă de cerere plătită, iar plafonul estimat e mic.</dd></dl>
+    <p class="src"><a href="https://www.archyde.com/bakers-worldwide-report-cake-design-stress-impossible-briefs/">Archyde (după The Guardian)</a> · <a href="https://digitaltrends.com/computing/ai-generated-cake-designs-frustrate-bakers">Digital Trends</a> · <a href="https://termene.ro/cod_caen/1071">termene.ro · CAEN 1071</a> · <a href="https://termene.ro/cod_caen/1072">termene.ro · CAEN 1072</a> · <a href="https://www.zf.ro/companii/harta-cofetariilor-si-patiseriilor-din-romania-la-fiecare-2-200-de-20954164">ZF · harta cofetăriilor</a> · <a href="https://brig.ro/cat-costa/tort-la-comanda">Brig · prețuri torturi</a> · <a href="https://brig.ro/serviciu/tort-la-comanda">Brig · serviciu</a> · <a href="https://www.wall-street.ro/articol/Companii/205722/gateste-online-un-cupcake-primul-configurator-pentru-clienti.html">Wall-Street.ro · Cupcake Philosophy</a> · <a href="https://blum.com/ro/ro/services/planning-construction-product-selection/cabinet-configurator">Blum</a> · <a href="https://www.odoo.com/ro_RO/industries/cake-store-features">Odoo</a></p>
+  </div>
+
+  <div class="opp"><h3>Europa: loc pentru nișă sau diferențiere</h3><dl>
+    <dt>Cine o face deja</dt><dd>Partea de calcul al costului și de comenzi e plină de aplicații ieftine: CakeCost, Bakesy, Cost A Cake, CakeBoss, Confita. Cotarea pornind de la imagine e abia la început și vine din afara Europei: Outside Agent (SUA) face un concept, un interval de preț și o verificare de capacitate, pe care cofetarul le aprobă; Genie.ph (Filipine) dă o estimare de preț clientului final. Lola (Orientul Mijlociu și Africa de Nord) a luat 3 mil. $ seed în aprilie 2026 pentru torturi personalizate. Castiron a luat 6 mil. $ seed în 2022 și a fost apoi cumpărată.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Date insuficiente pentru o cifră pe Europa.</dd>
+    <dt>Prețuri</dt><dd>CakeCost Premium 8,99 $, Bakesy 9,99 $ și 17,99 $, Outside Agent 15 $ pe lună plus consum (furnizorul estimează 40–85 $ în total). CakeBoss costă 149 $ o singură dată. Cost A Cake Pro și CakeUlator costă 4,99 £ și 2,99 £ o singură dată (raportat; vezi graficul).</dd>
+    <dt>Bariere</dt><dd>GDPR pentru imaginile cu fețe. Dreptul de autor protejează imaginile AI în UE doar dacă există o contribuție creativă umană (Praga 2023, München februarie 2026). Riscul practic mai mare sunt personajele protejate din imagini (Disney, anime).</dd>
+    <dt>Verdict</dt><dd>Nișă: calculul de cost e aglomerat, dar n-am găsit o unealtă europeană localizată care să pornească de la imaginea clientului. Europa Centrală și de Est pare neacoperită, pentru că toate uneltele găsite sunt în engleză și cu prețuri în dolari sau lire (estimare).</dd></dl>
+    <p class="src"><a href="https://outsideagent.ai/agents/cake-quote-from-photo">Outside Agent</a> · <a href="https://genie.ph/chatgpt-cake-design-quote">Genie.ph</a> · <a href="https://findhomegrown.com/blog/bakesy-pricing-standard-vs-premium">FindHomegrown · Bakesy</a> · <a href="https://apps.apple.com/us/app/cakecost/id1555897547">App Store · CakeCost</a> · <a href="https://confita.app/features/custom-order-quotes/">Confita</a> · <a href="https://www.sourceforge.net/software/compare/Bakesy-vs-CakeBoss">SourceForge · CakeBoss</a> · <a href="https://apps.apple.com/gb/app/cost-a-cake-pro/id615555385">App Store · Cost A Cake Pro</a> · <a href="https://www.cakeflix.com/?p=10358036">CakeFlix · CakeUlator</a> · <a href="https://lucidityinsights.com/news/lola-raises-3m-seed">Lucidity · Lola</a> · <a href="https://techcrunch.com/2022/01/18/castiron-serves-up-a-6m-seed-round-to-support-food-artisans">TechCrunch · Castiron</a> · <a href="https://castiron.helpscoutdocs.com/article/160-castiron-acquisition">Castiron · achiziție</a> · <a href="https://www.dlapiper.com/en-ma/insights/publications/2026/04/ai-and-copyright-major-issues-and-direction-of-travel-in-the-uk-eu-and-china-in-q2-2026/can-ai-generated-content-be-protected-by-copyright">DLA Piper · drept de autor și AI</a></p>
+  </div>
+
+  <div class="opp"><h3>Asia / Japonia: date insuficiente</h3><dl>
+    <dt>Cine o face deja</dt><dd>Cake.jp domină comenzile online de torturi, cu ~2 milioane de membri, 1.700 de cofetării afiliate și peste 8.000 de produse (raportat, octombrie 2025). Cofetăriile iau comenzile personalizate adesea prin conturi LINE. Articolele japoneze găsite vorbesc despre cofetari care folosesc ei înșiși AI pentru schițe, nu despre clienți care vin cu imagini AI.</dd>
+    <dt>Cât de mare e nevoia</dt><dd>Piața dulciurilor japoneze și occidentale și a deserturilor a fost 2.424,8 mld. ¥ în anul fiscal 2023, din care 4,8% online (Yano, raportat). N-am găsit date despre cererile cu imagini AI.</dd>
+    <dt>Prețuri</dt><dd>Uneltele AI de design pentru cofetari costă 5.000–20.000 ¥ pe lună (un singur articol de blog, fără surse, raportat).</dd>
+    <dt>Bariere</dt><dd>Limba japoneză, relațiile comerciale prin LINE și un agregator dominant.</dd>
+    <dt>Verdict</dt><dd>Date insuficiente pentru nevoie. Un jucător din România are șanse realiste mici.</dd></dl>
+    <p class="src"><a href="https://speakerdeck.com/cakejpcorp/cake-dot-jp-company-deck-2025-dot-10">Cake.jp · prezentarea companiei</a> · <a href="https://netshop.impress.co.jp/node/13958">Netshop (după Yano)</a> · <a href="https://atsoho.com/blog/patissier-ai-cake-design-tools">@SOHO · unelte AI</a> · <a href="https://page.line.me/417sokzc">exemplu de cofetărie pe LINE</a> · <a href="https://cake.jp">Cake.jp</a></p>
+  </div>
+
+  <div class="charts"><figure class="chart"><figcaption><strong>Cât costă uneltele de cotare și comenzi pentru cofetari</strong><span>dolari pe lună, abonament, 2026</span></figcaption><div class="bars" role="list"><div class="bar" role="listitem" data-tip="Bakesy Premium: 17,99 $ pe lună, 30 de zile gratuit (raportat)"><span class="bl">Bakesy Premium</span><span class="bt"><i style="--v:100.0%"></i></span><span class="bv">18 $</span></div><div class="bar" role="listitem" data-tip="Outside Agent, cotare din poză: 15 $ pe lună plus consum; furnizorul estimează 40–85 $ în total"><span class="bl">Outside Agent</span><span class="bt"><i style="--v:83.4%"></i></span><span class="bv">15 $ + consum</span></div><div class="bar" role="listitem" data-tip="Bakesy Standard: 9,99 $ pe lună (raportat)"><span class="bl">Bakesy Standard</span><span class="bt"><i style="--v:55.5%"></i></span><span class="bv">10 $</span></div><div class="bar" role="listitem" data-tip="CakeCost Premium: 8,99 $ pe lună; calculul de cost e gratuit (raportat)"><span class="bl">CakeCost Premium</span><span class="bt"><i style="--v:50.0%"></i></span><span class="bv">9 $</span></div></div><p class="src">Surse: <a href="https://findhomegrown.com/blog/bakesy-pricing-standard-vs-premium">FindHomegrown (Bakesy)</a> · <a href="https://outsideagent.ai/agents/cake-quote-from-photo">Outside Agent</a> · <a href="https://apps.apple.com/us/app/cakecost/id1555897547">App Store (CakeCost)</a>. Outside Agent e singurul care pornește de la imagine.</p></figure></div>
+
+  <div class="item"><h3>Testul de 7 zile</h3>
+    <p><strong>Ce faci:</strong> în zilele 1–2 faci o pagină în română, „Trimite poza AI și primești în 24 de ore varianta realizabilă și prețul”, cu un formular Tally sau Google în spate. Devizul îl faci manual, cu ChatGPT și un tabel de prețuri pe kilogram. În zilele 2–5 scrii personal, pe Instagram, la 50 de cofetării cu torturi personalizate din 2–3 orașe. Le oferi 14 zile gratuit: dau linkul clienților lor, iar tu faci devizele. Întrebi în 2–3 grupuri de cofetari câte poze AI primesc pe săptămână. În zilele 6–7 ceri o plată simbolică, de exemplu 49 de lei pentru prima lună.</p>
+    <p><strong>Ce măsori:</strong> cel puțin 10 răspunsuri din 50, cel puțin 5 cofetării care folosesc linkul cu clienți reali, cel puțin 2 care plătesc și poze AI reale primite de la cofetari.</p>
+    <p><strong>Ce ar invalida ideea:</strong> cofetarii primesc doar câteva imagini AI pe lună; preferă să răspundă direct pe WhatsApp cu „nu se poate, costă X”; nimeni nu plătește nici 49 de lei; devizele estimate diferă cu peste ±30% de prețul pe care l-ar cere cofetarul.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h4>Surse și metodologie</h4>
+  <p>Analiză produsă automat pe 1 ianuarie 2027, din trei cercetări web paralele, câte una pentru fiecare idee, pe trei piețe: România, Europa (UE și Marea Britanie) și Asia, cu accent pe Japonia. Ideile au fost alese din ediția nr. 30 după raportul dintre potențial și efortul unui antreprenor mic, cu buget redus, și verificate față de analizele anterioare; niciuna nu fusese analizată. Au fost lăsate deoparte: pre-controlul ANPC (apropiat de registrul de termene ANPC analizat pe 22 decembrie), alerta pentru impozitul micro și TVA lunar (apropiată de uneltele fiscale pentru cabinete deja analizate), auditul de securitate pentru stack-ul AI (apropiat de auditul de cost AI din 4 decembrie și de scannerul pentru fișierele agenților din 16 decembrie), telematica pentru flote și RCA (cere hardware și parteneriate cu asigurători) și suita pentru meseriași (efort de produs mare). Verdictele: „loc liber” = n-am găsit concurenți direcți; „loc pentru nișă sau diferențiere” = există concurenți, dar rămâne un segment sau un unghi neacoperit; „aglomerat” = concurenți mulți sau bine finanțați pe exact aceeași nevoie; „date insuficiente” = sursele nu permit o concluzie. „Raportat” = cifră declarată de companie, fondator, presă sau o singură sursă, neauditată. „Estimare” = calculul nostru, pe baza cifrelor citate. Conversiile valutare sunt aproximative (~150 ¥/$, ~1,10 $/€).</p>
+  <p>Limitări: două pagini au cerut o aprobare de acces care a expirat în rularea automată, și la reîncercare la fel: ghidul japonez 海外認証PRO „de la directivă la regulament” (kaigai-ninsho.tenderlove.co.jp) și statistica NapoleonCat despre utilizatorii LinkedIn din Japonia, care lipsește. Pagina LinkedIn despre automatizare n-a putut fi citită (robots.txt), așa că am folosit un rezumat terț. Paginile de prețuri LinkedIn Premium, BizReach și Loopcv s-au deschis, dar fără sume, iar pagina de prețuri LazyApply a fost goală. O pagină Law360 despre drepturile de autor pentru imaginile AI a întors eroare. Cifrele TrustMRR pentru The Anti Job Board, citate în ediție, n-au putut fi reconfirmate, iar data de lansare diferă între surse. Rămân neverificate: prețul pentru candidați pe eJobs și BestJobs, LinkedIn Premium în lei, numărul de firme active CAEN 1071/1072, existența consultanților români mici pentru marcaj CE, oferta din Europa de Est pentru Regulamentul mașini, prețurile Massive, Simplify și Careerflow. Profit.ro blochează accesul automat și n-a fost folosit.</p>
+  <p>Nu este consultanță juridică, fiscală sau de investiții. Ideile sunt ipoteze de testat. La ideea 1, lista de verificare și auditul nu înlocuiesc evaluarea unui organism notificat acolo unde regulamentul o cere, iar consultantul are nevoie de asigurare de răspundere profesională. La ideea 2, e-mailurile trebuie aprobate și trimise de candidat, cu respectarea GDPR, a Legii 506/2004 și a termenilor platformelor. La ideea 3, imaginile primite de la clienți cer temei legal și reguli de păstrare conform GDPR, iar personajele protejate din imagini pot ridica probleme de drept de autor.</p>
+  <p class="backlink"><a href="../index.html">← Coperta și arhiva</a></p>
+</footer>
+
+
+
+
+</div></div>
+<script>
+/* Business Radar UX: progres de citire, meniu activ, timp de citire, mod „doar titluri”, buton sus. Pagina funcționează și fără acest script. */
+(function(){
+  var d=document,b=d.body;
+  var bar=d.createElement('div');bar.className='progress';bar.setAttribute('aria-hidden','true');b.insertBefore(bar,b.firstChild);
+  var top=d.createElement('button');top.className='totop';top.type='button';top.setAttribute('aria-label','Înapoi sus');top.textContent='↑';b.appendChild(top);
+  top.addEventListener('click',function(){window.scrollTo({top:0});});
+  var main=d.querySelector('main'),nav=d.querySelector('nav.toc'),masthead=d.querySelector('.masthead');
+  if(main&&!main.id)main.id='continut';
+  if(main){var sk=d.createElement('a');sk.className='skip';sk.href='#'+main.id;sk.textContent='Sari la conținut';b.insertBefore(sk,b.firstChild);}
+  /* timp de citire */
+  var line=d.querySelector('.masthead .edline');
+  if(main&&line){var w=(main.innerText||'').split(/\s+/).length,m=Math.max(1,Math.round(w/220));var s=d.createElement('span');s.textContent='~'+m+' min de citit';line.appendChild(s);}
+  /* bara de unelte: mod „doar titluri” */
+  var skimKey='br-skim',skim=false;try{skim=localStorage.getItem(skimKey)==='1'}catch(e){}
+  if(nav&&main){
+    var tools=d.createElement('div');tools.className='tools';
+    var n=d.querySelectorAll('main .item h3, main .opp h3').length;
+    var info=d.createElement('span');info.textContent=n+' semnale în această ediție';
+    var btn=d.createElement('button');btn.type='button';btn.textContent='Doar titluri';
+    function setSkim(v){skim=v;b.classList.toggle('skim',v);btn.setAttribute('aria-pressed',v?'true':'false');try{localStorage.setItem(skimKey,v?'1':'0')}catch(e){}}
+    btn.addEventListener('click',function(){setSkim(!skim)});
+    tools.appendChild(info);tools.appendChild(btn);nav.parentNode.insertBefore(tools,nav.nextSibling);setSkim(skim);
+    main.addEventListener('click',function(e){
+      if(!b.classList.contains('skim'))return;
+      var h=e.target.closest('h3');if(!h||e.target.closest('a'))return;
+      var box=h.parentNode;if(box.classList.contains('item')||box.classList.contains('opp'))box.classList.toggle('open');
+    });
+  }
+  /* tooltip pentru barele din grafice (data-tip) */
+  var tip=d.createElement('div');tip.className='charttip';tip.setAttribute('role','tooltip');b.appendChild(tip);
+  [].forEach.call(d.querySelectorAll('.bar[data-tip]'),function(el){
+    el.addEventListener('mousemove',function(e){tip.textContent=el.getAttribute('data-tip');tip.style.opacity=1;var x=Math.min(e.clientX+14,window.innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+14)+'px'});
+    el.addEventListener('mouseleave',function(){tip.style.opacity=0});
+  });
+  /* linkurile externe se deschid în tab nou */
+  [].forEach.call(d.querySelectorAll('a[href^="http"]'),function(a){a.target='_blank';a.rel='noopener'});
+  /* meniu activ + progres + buton sus */
+  var links=nav?[].slice.call(nav.querySelectorAll('a[href^="#"]')):[];
+  var secs=links.map(function(a){return d.getElementById(a.getAttribute('href').slice(1))});
+  var ticking=false;
+  function onScroll(){
+    var y=window.scrollY,h=d.documentElement.scrollHeight-window.innerHeight;
+    bar.style.setProperty('--p',h>0?Math.min(1,y/h):0);
+    top.classList.toggle('show',y>900);
+    var cur=-1;for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].getBoundingClientRect().top<120)cur=i}
+    links.forEach(function(a,i){var on=i===cur;if(a.classList.contains('active')!==on){a.classList.toggle('active',on);if(on&&a.scrollIntoView&&nav.scrollWidth>nav.clientWidth){nav.scrollTo({left:a.offsetLeft-40})}}});
+    ticking=false;
+  }
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
