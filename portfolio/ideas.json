@@ -1,5 +1,142 @@
 [
   {
+    "slug": "tool-return-ro",
+    "title": "Tool Return RO",
+    "score": 58,
+    "status": "Semnal · primul test Radar, fără dovadă de plată",
+    "buyer": "Operator independent AV/scule cu retururi recurente",
+    "problem": "Starea și accesoriile la predare și retur sunt greu de comparat când pozele și fișele sunt separate.",
+    "wedge": "Două fișe foto și un export pe același kit, fără schimbarea sistemului de rezervări.",
+    "test": "490 lei pilot manual la un lot de 10 firme; ipoteză.",
+    "gate": "149 lei avans, două perechi cu date mascate și o excepție verificabilă sau 5 minute economisite pe retur de la același operator.",
+    "risk": "MyRentals are deja poze la predare/retur, iar HireCheck oferă raport separat.",
+    "next": "Propune pilotul manual în 48 h; nu scrie cod fără dovadă.",
+    "tags": [
+      "închirieri",
+      "scule",
+      "AV",
+      "retur"
+    ],
+    "aliases": [
+      "închirieri",
+      "scule",
+      "AV",
+      "retur"
+    ],
+    "scoreDate": "2027-01-02",
+    "related": [
+      "radar/oportunitati-2027-01-02.html"
+    ]
+  },
+  {
+    "slug": "dosar-bunuri-ro",
+    "title": "Dosar Bunuri RO",
+    "score": 52,
+    "status": "Watch · diferențiere mică",
+    "buyer": "Broker de locuințe",
+    "problem": "După daună trebuie strânse poze și uneori etichete ale bunurilor.",
+    "wedge": "Fișă foto portabilă la reînnoire, fără trimitere la asigurător.",
+    "test": "Expune doar ideea până la dovadă de plată și avantaj măsurat.",
+    "gate": "Un broker plătește pentru economie față de Collectalia și flux propriu.",
+    "risk": "Collectalia acoperă deja inventar în română și flux de broker.",
+    "next": "Nu construi inventar generic.",
+    "tags": [
+      "locuință",
+      "asigurare",
+      "inventar"
+    ],
+    "aliases": [
+      "locuință",
+      "asigurare",
+      "inventar"
+    ],
+    "scoreDate": "2027-01-02",
+    "related": [
+      "radar/oportunitati-2027-01-02.html"
+    ]
+  },
+  {
+    "slug": "repair-intake-ro",
+    "title": "Repair Intake RO",
+    "score": 52,
+    "status": "Watch · suite locale disponibile",
+    "buyer": "Atelier neintegrat de electrocasnice",
+    "problem": "Starea, accesoriile și aprobarea devizului se pot dispersa.",
+    "wedge": "Fișă de intrare și confirmare, fără CRM complet.",
+    "test": "Nu este testul prioritar.",
+    "gate": "Un atelier arată cazuri reale și cumpără fluxul separat.",
+    "risk": "Dianys CRM și MyRepair au ofertă de service localizată.",
+    "next": "Pauză dacă fișa existentă rezolvă suficient.",
+    "tags": [
+      "service",
+      "reparații",
+      "electrocasnice"
+    ],
+    "aliases": [
+      "service",
+      "reparații",
+      "electrocasnice"
+    ],
+    "scoreDate": "2027-01-02",
+    "related": [
+      "radar/oportunitati-2027-01-02.html"
+    ]
+  },
+  {
+    "slug": "memorial-qr-ro",
+    "title": "Memorial QR RO",
+    "score": 41,
+    "status": "Closed · ofertă generică duplicată",
+    "buyer": "Furnizor de servicii memoriale",
+    "problem": "Familiile pot dori un loc permanent pentru amintiri.",
+    "wedge": "Pagină memorială plus QR, ipoteză.",
+    "test": "Fără test activ.",
+    "gate": "Redeschidere doar pe nișă neacoperită și plată.",
+    "risk": "Omagium și Remember Me există; mentenanță și moderare pe termen lung.",
+    "next": "Nu dezvolta generic.",
+    "tags": [
+      "memorial",
+      "QR",
+      "familie"
+    ],
+    "aliases": [
+      "memorial",
+      "QR",
+      "familie"
+    ],
+    "scoreDate": "2027-01-02",
+    "related": [
+      "radar/oportunitati-2027-01-02.html"
+    ]
+  },
+  {
+    "slug": "pet-lost-kit-ro",
+    "title": "Pet Lost Kit RO",
+    "score": 39,
+    "status": "Closed · problema distribuției",
+    "buyer": "Proprietari de animale sau cabinete veterinare",
+    "problem": "Semnalarea pierderii unui animal cere distribuție rapidă.",
+    "wedge": "Kit de afișe și link, fără bază de date de potrivire.",
+    "test": "Fără test activ.",
+    "gate": "Redeschidere doar cu partener local care dovedește distribuție și plată.",
+    "risk": "PetRadar și portalurile locale au deja rețea și listări.",
+    "next": "Nu dezvolta un nou marketplace.",
+    "tags": [
+      "animale",
+      "afiș",
+      "distribuție"
+    ],
+    "aliases": [
+      "animale",
+      "afiș",
+      "distribuție"
+    ],
+    "scoreDate": "2027-01-02",
+    "related": [
+      "radar/oportunitati-2027-01-02.html"
+    ]
+  },
+  {
     "slug": "menu-change-receipt-ro",
     "title": "Menu Change Receipt RO",
     "score": 55,
@@ -24,6 +161,7 @@
     "scoreDate": "2027-01-01",
     "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/oportunitati-2027-01-02.html",
       "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html"
     ]
@@ -169,6 +307,7 @@
     "scoreDate": "2026-12-31",
     "lastCommitteeReview": "2027-01-01",
     "related": [
+      "radar/oportunitati-2027-01-02.html",
       "radar/investment-committee-2027-01-01.html",
       "radar/oportunitati-2026-12-31.html",
       "radar/investment-committee-2026-12-30.html",
